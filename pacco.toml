@@ -1,0 +1,9 @@
+[package]
+name = "number-format"
+version = "1.0.0"
+description = "Numbers, money and percentages as written in 700 locales, reading them back, exact rounding, currency digits"
+license = "GPL-2.0"
+keywords = ["number", "format", "locale", "currency", "money", "cldr", "i18n", "percent", "rounding", "parse"]
+owners = ["mjflick"]
+
+[dependencies]

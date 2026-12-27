@@ -1,0 +1,3151 @@
+# LOCALE KIND VALUE TEXT, from Intl.NumberFormat of ICU 78.2, CLDR 48.0
+ar-EG	number	0	٠
+ar-EG	number	-1	؜-١
+ar-EG	number	1234.5	١٬٢٣٤٫٥
+ar-EG	number	-1234567.895	؜-١٬٢٣٤٬٥٦٧٫٨٩٥
+ar-EG	number	99999999999999999999.995	٩٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٫٩٩٥
+ar-EG	percent	0	٠٪؜
+ar-EG	percent	-1	؜-١٠٠٪؜
+ar-EG	percent	1234.5	١٢٣٬٤٥٠٪؜
+ar-EG	percent	-1234567.895	؜-١٢٣٬٤٥٦٬٧٨٩٫٥٪؜
+ar-EG	percent	99999999999999999999.995	٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٬٩٩٩٫٥٪؜
+ar-EG	symbol USD	0	‏٠٫٠٠ US$
+ar-EG	symbol USD	-1	؜-‏١٫٠٠ US$
+ar-EG	symbol USD	1234.5	‏١٬٢٣٤٫٥٠ US$
+ar-EG	symbol USD	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ US$
+ar-EG	symbol USD	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ US$
+ar-EG	narrow USD	0	‏٠٫٠٠ US$
+ar-EG	narrow USD	-1	؜-‏١٫٠٠ US$
+ar-EG	narrow USD	1234.5	‏١٬٢٣٤٫٥٠ US$
+ar-EG	narrow USD	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ US$
+ar-EG	narrow USD	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ US$
+ar-EG	code USD	0	‏٠٫٠٠ USD
+ar-EG	code USD	-1	؜-‏١٫٠٠ USD
+ar-EG	code USD	1234.5	‏١٬٢٣٤٫٥٠ USD
+ar-EG	code USD	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ USD
+ar-EG	code USD	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ USD
+ar-EG	accounting USD	0	‏٠٫٠٠ US$
+ar-EG	accounting USD	-1	؜-‏١٫٠٠ US$
+ar-EG	accounting USD	1234.5	‏١٬٢٣٤٫٥٠ US$
+ar-EG	accounting USD	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ US$
+ar-EG	accounting USD	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ US$
+ar-EG	symbol EUR	0	‏٠٫٠٠ €
+ar-EG	symbol EUR	-1	؜-‏١٫٠٠ €
+ar-EG	symbol EUR	1234.5	‏١٬٢٣٤٫٥٠ €
+ar-EG	symbol EUR	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ €
+ar-EG	symbol EUR	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ €
+ar-EG	narrow EUR	0	‏٠٫٠٠ €
+ar-EG	narrow EUR	-1	؜-‏١٫٠٠ €
+ar-EG	narrow EUR	1234.5	‏١٬٢٣٤٫٥٠ €
+ar-EG	narrow EUR	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ €
+ar-EG	narrow EUR	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ €
+ar-EG	code EUR	0	‏٠٫٠٠ EUR
+ar-EG	code EUR	-1	؜-‏١٫٠٠ EUR
+ar-EG	code EUR	1234.5	‏١٬٢٣٤٫٥٠ EUR
+ar-EG	code EUR	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ EUR
+ar-EG	code EUR	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ EUR
+ar-EG	accounting EUR	0	‏٠٫٠٠ €
+ar-EG	accounting EUR	-1	؜-‏١٫٠٠ €
+ar-EG	accounting EUR	1234.5	‏١٬٢٣٤٫٥٠ €
+ar-EG	accounting EUR	-1234567.895	؜-‏١٬٢٣٤٬٥٦٧٫٩٠ €
+ar-EG	accounting EUR	99999999999999999999.995	‏١٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٬٠٠٠٫٠٠ €
+ar-MA	number	0	0
+ar-MA	number	-1	‎-1
+ar-MA	number	1234.5	1.234,5
+ar-MA	number	-1234567.895	‎-1.234.567,895
+ar-MA	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+ar-MA	percent	0	0‎%‎
+ar-MA	percent	-1	‎-100‎%‎
+ar-MA	percent	1234.5	123.450‎%‎
+ar-MA	percent	-1234567.895	‎-123.456.789,5‎%‎
+ar-MA	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5‎%‎
+ar-MA	symbol EUR	0	‏0,00 €
+ar-MA	symbol EUR	-1	‏‎-1,00 €
+ar-MA	symbol EUR	1234.5	‏1.234,50 €
+ar-MA	symbol EUR	-1234567.895	‏‎-1.234.567,90 €
+ar-MA	symbol EUR	99999999999999999999.995	‏100.000.000.000.000.000.000,00 €
+ar-MA	narrow EUR	0	‏0,00 €
+ar-MA	narrow EUR	-1	‏‎-1,00 €
+ar-MA	narrow EUR	1234.5	‏1.234,50 €
+ar-MA	narrow EUR	-1234567.895	‏‎-1.234.567,90 €
+ar-MA	narrow EUR	99999999999999999999.995	‏100.000.000.000.000.000.000,00 €
+ar-MA	code EUR	0	‏0,00 EUR
+ar-MA	code EUR	-1	‏‎-1,00 EUR
+ar-MA	code EUR	1234.5	‏1.234,50 EUR
+ar-MA	code EUR	-1234567.895	‏‎-1.234.567,90 EUR
+ar-MA	code EUR	99999999999999999999.995	‏100.000.000.000.000.000.000,00 EUR
+ar-MA	accounting EUR	0	؜0,00€
+ar-MA	accounting EUR	-1	(؜1,00€)
+ar-MA	accounting EUR	1234.5	؜1.234,50€
+ar-MA	accounting EUR	-1234567.895	(؜1.234.567,90€)
+ar-MA	accounting EUR	99999999999999999999.995	؜100.000.000.000.000.000.000,00€
+ar-MA	symbol EUR	0	‏0,00 €
+ar-MA	symbol EUR	-1	‏‎-1,00 €
+ar-MA	symbol EUR	1234.5	‏1.234,50 €
+ar-MA	symbol EUR	-1234567.895	‏‎-1.234.567,90 €
+ar-MA	symbol EUR	99999999999999999999.995	‏100.000.000.000.000.000.000,00 €
+ar-MA	narrow EUR	0	‏0,00 €
+ar-MA	narrow EUR	-1	‏‎-1,00 €
+ar-MA	narrow EUR	1234.5	‏1.234,50 €
+ar-MA	narrow EUR	-1234567.895	‏‎-1.234.567,90 €
+ar-MA	narrow EUR	99999999999999999999.995	‏100.000.000.000.000.000.000,00 €
+ar-MA	code EUR	0	‏0,00 EUR
+ar-MA	code EUR	-1	‏‎-1,00 EUR
+ar-MA	code EUR	1234.5	‏1.234,50 EUR
+ar-MA	code EUR	-1234567.895	‏‎-1.234.567,90 EUR
+ar-MA	code EUR	99999999999999999999.995	‏100.000.000.000.000.000.000,00 EUR
+ar-MA	accounting EUR	0	؜0,00€
+ar-MA	accounting EUR	-1	(؜1,00€)
+ar-MA	accounting EUR	1234.5	؜1.234,50€
+ar-MA	accounting EUR	-1234567.895	(؜1.234.567,90€)
+ar-MA	accounting EUR	99999999999999999999.995	؜100.000.000.000.000.000.000,00€
+bg	number	0	0
+bg	number	-1	-1
+bg	number	1234.5	1234,5
+bg	number	-1234567.895	-1 234 567,895
+bg	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+bg	percent	0	0%
+bg	percent	-1	-100%
+bg	percent	1234.5	123 450%
+bg	percent	-1234567.895	-123 456 789,5%
+bg	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+bg	symbol JPY	0	0,00 JPY
+bg	symbol JPY	-1	-1,00 JPY
+bg	symbol JPY	1234.5	1234,50 JPY
+bg	symbol JPY	-1234567.895	-1 234 567,90 JPY
+bg	symbol JPY	99999999999999999999.995	100 000 000 000 000 000 000,00 JPY
+bg	narrow JPY	0	0,00 ¥
+bg	narrow JPY	-1	-1,00 ¥
+bg	narrow JPY	1234.5	1234,50 ¥
+bg	narrow JPY	-1234567.895	-1 234 567,90 ¥
+bg	narrow JPY	99999999999999999999.995	100 000 000 000 000 000 000,00 ¥
+bg	code JPY	0	0,00 JPY
+bg	code JPY	-1	-1,00 JPY
+bg	code JPY	1234.5	1234,50 JPY
+bg	code JPY	-1234567.895	-1 234 567,90 JPY
+bg	code JPY	99999999999999999999.995	100 000 000 000 000 000 000,00 JPY
+bg	accounting JPY	0	0,00 JPY
+bg	accounting JPY	-1	(1,00 JPY)
+bg	accounting JPY	1234.5	1234,50 JPY
+bg	accounting JPY	-1234567.895	(1 234 567,90 JPY)
+bg	accounting JPY	99999999999999999999.995	100 000 000 000 000 000 000,00 JPY
+bg	symbol EUR	0	0,00 €
+bg	symbol EUR	-1	-1,00 €
+bg	symbol EUR	1234.5	1234,50 €
+bg	symbol EUR	-1234567.895	-1 234 567,90 €
+bg	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+bg	narrow EUR	0	0,00 €
+bg	narrow EUR	-1	-1,00 €
+bg	narrow EUR	1234.5	1234,50 €
+bg	narrow EUR	-1234567.895	-1 234 567,90 €
+bg	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+bg	code EUR	0	0,00 EUR
+bg	code EUR	-1	-1,00 EUR
+bg	code EUR	1234.5	1234,50 EUR
+bg	code EUR	-1234567.895	-1 234 567,90 EUR
+bg	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+bg	accounting EUR	0	0,00 €
+bg	accounting EUR	-1	(1,00 €)
+bg	accounting EUR	1234.5	1234,50 €
+bg	accounting EUR	-1234567.895	(1 234 567,90 €)
+bg	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+bn	number	0	০
+bn	number	-1	-১
+bn	number	1234.5	১,২৩৪.৫
+bn	number	-1234567.895	-১২,৩৪,৫৬৭.৮৯৫
+bn	number	99999999999999999999.995	৯,৯৯,৯৯,৯৯,৯৯,৯৯,৯৯,৯৯,৯৯,৯৯৯.৯৯৫
+bn	percent	0	০%
+bn	percent	-1	-১০০%
+bn	percent	1234.5	১২৩,৪৫০%
+bn	percent	-1234567.895	-১২৩,৪৫৬,৭৮৯.৫%
+bn	percent	99999999999999999999.995	৯,৯৯৯,৯৯৯,৯৯৯,৯৯৯,৯৯৯,৯৯৯,৯৯৯.৫%
+bn	symbol CHF	0	০.০০ CHF
+bn	symbol CHF	-1	-১.০০ CHF
+bn	symbol CHF	1234.5	১,২৩৪.৫০ CHF
+bn	symbol CHF	-1234567.895	-১২,৩৪,৫৬৭.৯০ CHF
+bn	symbol CHF	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০ CHF
+bn	narrow CHF	0	০.০০ CHF
+bn	narrow CHF	-1	-১.০০ CHF
+bn	narrow CHF	1234.5	১,২৩৪.৫০ CHF
+bn	narrow CHF	-1234567.895	-১২,৩৪,৫৬৭.৯০ CHF
+bn	narrow CHF	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০ CHF
+bn	code CHF	0	০.০০ CHF
+bn	code CHF	-1	-১.০০ CHF
+bn	code CHF	1234.5	১,২৩৪.৫০ CHF
+bn	code CHF	-1234567.895	-১২,৩৪,৫৬৭.৯০ CHF
+bn	code CHF	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০ CHF
+bn	accounting CHF	0	০.০০ CHF
+bn	accounting CHF	-1	(১.০০ CHF)
+bn	accounting CHF	1234.5	১,২৩৪.৫০ CHF
+bn	accounting CHF	-1234567.895	(১২,৩৪,৫৬৭.৯০ CHF)
+bn	accounting CHF	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০ CHF
+bn	symbol EUR	0	০.০০€
+bn	symbol EUR	-1	-১.০০€
+bn	symbol EUR	1234.5	১,২৩৪.৫০€
+bn	symbol EUR	-1234567.895	-১২,৩৪,৫৬৭.৯০€
+bn	symbol EUR	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০€
+bn	narrow EUR	0	০.০০€
+bn	narrow EUR	-1	-১.০০€
+bn	narrow EUR	1234.5	১,২৩৪.৫০€
+bn	narrow EUR	-1234567.895	-১২,৩৪,৫৬৭.৯০€
+bn	narrow EUR	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০€
+bn	code EUR	0	০.০০ EUR
+bn	code EUR	-1	-১.০০ EUR
+bn	code EUR	1234.5	১,২৩৪.৫০ EUR
+bn	code EUR	-1234567.895	-১২,৩৪,৫৬৭.৯০ EUR
+bn	code EUR	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০ EUR
+bn	accounting EUR	0	০.০০€
+bn	accounting EUR	-1	(১.০০€)
+bn	accounting EUR	1234.5	১,২৩৪.৫০€
+bn	accounting EUR	-1234567.895	(১২,৩৪,৫৬৭.৯০€)
+bn	accounting EUR	99999999999999999999.995	১০,০০,০০,০০,০০,০০,০০,০০,০০,০০০.০০€
+ca	number	0	0
+ca	number	-1	-1
+ca	number	1234.5	1.234,5
+ca	number	-1234567.895	-1.234.567,895
+ca	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+ca	percent	0	0 %
+ca	percent	-1	-100 %
+ca	percent	1234.5	123.450 %
+ca	percent	-1234567.895	-123.456.789,5 %
+ca	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+ca	symbol INR	0	0,00 ₹
+ca	symbol INR	-1	-1,00 ₹
+ca	symbol INR	1234.5	1.234,50 ₹
+ca	symbol INR	-1234567.895	-1.234.567,90 ₹
+ca	symbol INR	99999999999999999999.995	100.000.000.000.000.000.000,00 ₹
+ca	narrow INR	0	0,00 ₹
+ca	narrow INR	-1	-1,00 ₹
+ca	narrow INR	1234.5	1.234,50 ₹
+ca	narrow INR	-1234567.895	-1.234.567,90 ₹
+ca	narrow INR	99999999999999999999.995	100.000.000.000.000.000.000,00 ₹
+ca	code INR	0	0,00 INR
+ca	code INR	-1	-1,00 INR
+ca	code INR	1234.5	1.234,50 INR
+ca	code INR	-1234567.895	-1.234.567,90 INR
+ca	code INR	99999999999999999999.995	100.000.000.000.000.000.000,00 INR
+ca	accounting INR	0	0,00 ₹
+ca	accounting INR	-1	(1,00 ₹)
+ca	accounting INR	1234.5	1.234,50 ₹
+ca	accounting INR	-1234567.895	(1.234.567,90 ₹)
+ca	accounting INR	99999999999999999999.995	100.000.000.000.000.000.000,00 ₹
+ca	symbol EUR	0	0,00 €
+ca	symbol EUR	-1	-1,00 €
+ca	symbol EUR	1234.5	1.234,50 €
+ca	symbol EUR	-1234567.895	-1.234.567,90 €
+ca	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+ca	narrow EUR	0	0,00 €
+ca	narrow EUR	-1	-1,00 €
+ca	narrow EUR	1234.5	1.234,50 €
+ca	narrow EUR	-1234567.895	-1.234.567,90 €
+ca	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+ca	code EUR	0	0,00 EUR
+ca	code EUR	-1	-1,00 EUR
+ca	code EUR	1234.5	1.234,50 EUR
+ca	code EUR	-1234567.895	-1.234.567,90 EUR
+ca	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+ca	accounting EUR	0	0,00 €
+ca	accounting EUR	-1	(1,00 €)
+ca	accounting EUR	1234.5	1.234,50 €
+ca	accounting EUR	-1234567.895	(1.234.567,90 €)
+ca	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+cs	number	0	0
+cs	number	-1	-1
+cs	number	1234.5	1 234,5
+cs	number	-1234567.895	-1 234 567,895
+cs	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+cs	percent	0	0 %
+cs	percent	-1	-100 %
+cs	percent	1234.5	123 450 %
+cs	percent	-1234567.895	-123 456 789,5 %
+cs	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+cs	symbol GBP	0	0,00 £
+cs	symbol GBP	-1	-1,00 £
+cs	symbol GBP	1234.5	1 234,50 £
+cs	symbol GBP	-1234567.895	-1 234 567,90 £
+cs	symbol GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 £
+cs	narrow GBP	0	0,00 £
+cs	narrow GBP	-1	-1,00 £
+cs	narrow GBP	1234.5	1 234,50 £
+cs	narrow GBP	-1234567.895	-1 234 567,90 £
+cs	narrow GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 £
+cs	code GBP	0	0,00 GBP
+cs	code GBP	-1	-1,00 GBP
+cs	code GBP	1234.5	1 234,50 GBP
+cs	code GBP	-1234567.895	-1 234 567,90 GBP
+cs	code GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 GBP
+cs	accounting GBP	0	0,00 £
+cs	accounting GBP	-1	-1,00 £
+cs	accounting GBP	1234.5	1 234,50 £
+cs	accounting GBP	-1234567.895	-1 234 567,90 £
+cs	accounting GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 £
+cs	symbol EUR	0	0,00 €
+cs	symbol EUR	-1	-1,00 €
+cs	symbol EUR	1234.5	1 234,50 €
+cs	symbol EUR	-1234567.895	-1 234 567,90 €
+cs	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+cs	narrow EUR	0	0,00 €
+cs	narrow EUR	-1	-1,00 €
+cs	narrow EUR	1234.5	1 234,50 €
+cs	narrow EUR	-1234567.895	-1 234 567,90 €
+cs	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+cs	code EUR	0	0,00 EUR
+cs	code EUR	-1	-1,00 EUR
+cs	code EUR	1234.5	1 234,50 EUR
+cs	code EUR	-1234567.895	-1 234 567,90 EUR
+cs	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+cs	accounting EUR	0	0,00 €
+cs	accounting EUR	-1	-1,00 €
+cs	accounting EUR	1234.5	1 234,50 €
+cs	accounting EUR	-1234567.895	-1 234 567,90 €
+cs	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+da	number	0	0
+da	number	-1	-1
+da	number	1234.5	1.234,5
+da	number	-1234567.895	-1.234.567,895
+da	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+da	percent	0	0 %
+da	percent	-1	-100 %
+da	percent	1234.5	123.450 %
+da	percent	-1234567.895	-123.456.789,5 %
+da	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+da	symbol CNY	0	0,00 CN¥
+da	symbol CNY	-1	-1,00 CN¥
+da	symbol CNY	1234.5	1.234,50 CN¥
+da	symbol CNY	-1234567.895	-1.234.567,90 CN¥
+da	symbol CNY	99999999999999999999.995	100.000.000.000.000.000.000,00 CN¥
+da	narrow CNY	0	0,00 ¥
+da	narrow CNY	-1	-1,00 ¥
+da	narrow CNY	1234.5	1.234,50 ¥
+da	narrow CNY	-1234567.895	-1.234.567,90 ¥
+da	narrow CNY	99999999999999999999.995	100.000.000.000.000.000.000,00 ¥
+da	code CNY	0	0,00 CNY
+da	code CNY	-1	-1,00 CNY
+da	code CNY	1234.5	1.234,50 CNY
+da	code CNY	-1234567.895	-1.234.567,90 CNY
+da	code CNY	99999999999999999999.995	100.000.000.000.000.000.000,00 CNY
+da	accounting CNY	0	0,00 CN¥
+da	accounting CNY	-1	-1,00 CN¥
+da	accounting CNY	1234.5	1.234,50 CN¥
+da	accounting CNY	-1234567.895	-1.234.567,90 CN¥
+da	accounting CNY	99999999999999999999.995	100.000.000.000.000.000.000,00 CN¥
+da	symbol EUR	0	0,00 €
+da	symbol EUR	-1	-1,00 €
+da	symbol EUR	1234.5	1.234,50 €
+da	symbol EUR	-1234567.895	-1.234.567,90 €
+da	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+da	narrow EUR	0	0,00 €
+da	narrow EUR	-1	-1,00 €
+da	narrow EUR	1234.5	1.234,50 €
+da	narrow EUR	-1234567.895	-1.234.567,90 €
+da	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+da	code EUR	0	0,00 EUR
+da	code EUR	-1	-1,00 EUR
+da	code EUR	1234.5	1.234,50 EUR
+da	code EUR	-1234567.895	-1.234.567,90 EUR
+da	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+da	accounting EUR	0	0,00 €
+da	accounting EUR	-1	-1,00 €
+da	accounting EUR	1234.5	1.234,50 €
+da	accounting EUR	-1234567.895	-1.234.567,90 €
+da	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+de	number	0	0
+de	number	-1	-1
+de	number	1234.5	1.234,5
+de	number	-1234567.895	-1.234.567,895
+de	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+de	percent	0	0 %
+de	percent	-1	-100 %
+de	percent	1234.5	123.450 %
+de	percent	-1234567.895	-123.456.789,5 %
+de	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+de	symbol KWD	0	0,00 KWD
+de	symbol KWD	-1	-1,00 KWD
+de	symbol KWD	1234.5	1.234,50 KWD
+de	symbol KWD	-1234567.895	-1.234.567,90 KWD
+de	symbol KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+de	narrow KWD	0	0,00 KWD
+de	narrow KWD	-1	-1,00 KWD
+de	narrow KWD	1234.5	1.234,50 KWD
+de	narrow KWD	-1234567.895	-1.234.567,90 KWD
+de	narrow KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+de	code KWD	0	0,00 KWD
+de	code KWD	-1	-1,00 KWD
+de	code KWD	1234.5	1.234,50 KWD
+de	code KWD	-1234567.895	-1.234.567,90 KWD
+de	code KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+de	accounting KWD	0	0,00 KWD
+de	accounting KWD	-1	-1,00 KWD
+de	accounting KWD	1234.5	1.234,50 KWD
+de	accounting KWD	-1234567.895	-1.234.567,90 KWD
+de	accounting KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+de	symbol EUR	0	0,00 €
+de	symbol EUR	-1	-1,00 €
+de	symbol EUR	1234.5	1.234,50 €
+de	symbol EUR	-1234567.895	-1.234.567,90 €
+de	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+de	narrow EUR	0	0,00 €
+de	narrow EUR	-1	-1,00 €
+de	narrow EUR	1234.5	1.234,50 €
+de	narrow EUR	-1234567.895	-1.234.567,90 €
+de	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+de	code EUR	0	0,00 EUR
+de	code EUR	-1	-1,00 EUR
+de	code EUR	1234.5	1.234,50 EUR
+de	code EUR	-1234567.895	-1.234.567,90 EUR
+de	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+de	accounting EUR	0	0,00 €
+de	accounting EUR	-1	-1,00 €
+de	accounting EUR	1234.5	1.234,50 €
+de	accounting EUR	-1234567.895	-1.234.567,90 €
+de	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+de-AT	number	0	0
+de-AT	number	-1	-1
+de-AT	number	1234.5	1 234,5
+de-AT	number	-1234567.895	-1 234 567,895
+de-AT	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+de-AT	percent	0	0 %
+de-AT	percent	-1	-100 %
+de-AT	percent	1234.5	123 450 %
+de-AT	percent	-1234567.895	-123 456 789,5 %
+de-AT	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+de-AT	symbol PLN	0	PLN 0,00
+de-AT	symbol PLN	-1	-PLN 1,00
+de-AT	symbol PLN	1234.5	PLN 1.234,50
+de-AT	symbol PLN	-1234567.895	-PLN 1.234.567,90
+de-AT	symbol PLN	99999999999999999999.995	PLN 100.000.000.000.000.000.000,00
+de-AT	narrow PLN	0	zł 0,00
+de-AT	narrow PLN	-1	-zł 1,00
+de-AT	narrow PLN	1234.5	zł 1.234,50
+de-AT	narrow PLN	-1234567.895	-zł 1.234.567,90
+de-AT	narrow PLN	99999999999999999999.995	zł 100.000.000.000.000.000.000,00
+de-AT	code PLN	0	PLN 0,00
+de-AT	code PLN	-1	-PLN 1,00
+de-AT	code PLN	1234.5	PLN 1.234,50
+de-AT	code PLN	-1234567.895	-PLN 1.234.567,90
+de-AT	code PLN	99999999999999999999.995	PLN 100.000.000.000.000.000.000,00
+de-AT	accounting PLN	0	PLN 0,00
+de-AT	accounting PLN	-1	-PLN 1,00
+de-AT	accounting PLN	1234.5	PLN 1.234,50
+de-AT	accounting PLN	-1234567.895	-PLN 1.234.567,90
+de-AT	accounting PLN	99999999999999999999.995	PLN 100.000.000.000.000.000.000,00
+de-AT	symbol EUR	0	€ 0,00
+de-AT	symbol EUR	-1	-€ 1,00
+de-AT	symbol EUR	1234.5	€ 1.234,50
+de-AT	symbol EUR	-1234567.895	-€ 1.234.567,90
+de-AT	symbol EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+de-AT	narrow EUR	0	€ 0,00
+de-AT	narrow EUR	-1	-€ 1,00
+de-AT	narrow EUR	1234.5	€ 1.234,50
+de-AT	narrow EUR	-1234567.895	-€ 1.234.567,90
+de-AT	narrow EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+de-AT	code EUR	0	EUR 0,00
+de-AT	code EUR	-1	-EUR 1,00
+de-AT	code EUR	1234.5	EUR 1.234,50
+de-AT	code EUR	-1234567.895	-EUR 1.234.567,90
+de-AT	code EUR	99999999999999999999.995	EUR 100.000.000.000.000.000.000,00
+de-AT	accounting EUR	0	€ 0,00
+de-AT	accounting EUR	-1	-€ 1,00
+de-AT	accounting EUR	1234.5	€ 1.234,50
+de-AT	accounting EUR	-1234567.895	-€ 1.234.567,90
+de-AT	accounting EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+de-CH	number	0	0
+de-CH	number	-1	-1
+de-CH	number	1234.5	1'234.5
+de-CH	number	-1234567.895	-1'234'567.895
+de-CH	number	99999999999999999999.995	99'999'999'999'999'999'999.995
+de-CH	percent	0	0%
+de-CH	percent	-1	-100%
+de-CH	percent	1234.5	123'450%
+de-CH	percent	-1234567.895	-123'456'789.5%
+de-CH	percent	99999999999999999999.995	9'999'999'999'999'999'999'999.5%
+de-CH	symbol BRL	0	R$ 0.00
+de-CH	symbol BRL	-1	R$-1.00
+de-CH	symbol BRL	1234.5	R$ 1'234.50
+de-CH	symbol BRL	-1234567.895	R$-1'234'567.90
+de-CH	symbol BRL	99999999999999999999.995	R$ 100'000'000'000'000'000'000.00
+de-CH	narrow BRL	0	R$ 0.00
+de-CH	narrow BRL	-1	R$-1.00
+de-CH	narrow BRL	1234.5	R$ 1'234.50
+de-CH	narrow BRL	-1234567.895	R$-1'234'567.90
+de-CH	narrow BRL	99999999999999999999.995	R$ 100'000'000'000'000'000'000.00
+de-CH	code BRL	0	BRL 0.00
+de-CH	code BRL	-1	BRL-1.00
+de-CH	code BRL	1234.5	BRL 1'234.50
+de-CH	code BRL	-1234567.895	BRL-1'234'567.90
+de-CH	code BRL	99999999999999999999.995	BRL 100'000'000'000'000'000'000.00
+de-CH	accounting BRL	0	R$ 0.00
+de-CH	accounting BRL	-1	R$-1.00
+de-CH	accounting BRL	1234.5	R$ 1'234.50
+de-CH	accounting BRL	-1234567.895	R$-1'234'567.90
+de-CH	accounting BRL	99999999999999999999.995	R$ 100'000'000'000'000'000'000.00
+de-CH	symbol EUR	0	EUR 0.00
+de-CH	symbol EUR	-1	EUR-1.00
+de-CH	symbol EUR	1234.5	EUR 1'234.50
+de-CH	symbol EUR	-1234567.895	EUR-1'234'567.90
+de-CH	symbol EUR	99999999999999999999.995	EUR 100'000'000'000'000'000'000.00
+de-CH	narrow EUR	0	EUR 0.00
+de-CH	narrow EUR	-1	EUR-1.00
+de-CH	narrow EUR	1234.5	EUR 1'234.50
+de-CH	narrow EUR	-1234567.895	EUR-1'234'567.90
+de-CH	narrow EUR	99999999999999999999.995	EUR 100'000'000'000'000'000'000.00
+de-CH	code EUR	0	EUR 0.00
+de-CH	code EUR	-1	EUR-1.00
+de-CH	code EUR	1234.5	EUR 1'234.50
+de-CH	code EUR	-1234567.895	EUR-1'234'567.90
+de-CH	code EUR	99999999999999999999.995	EUR 100'000'000'000'000'000'000.00
+de-CH	accounting EUR	0	EUR 0.00
+de-CH	accounting EUR	-1	EUR-1.00
+de-CH	accounting EUR	1234.5	EUR 1'234.50
+de-CH	accounting EUR	-1234567.895	EUR-1'234'567.90
+de-CH	accounting EUR	99999999999999999999.995	EUR 100'000'000'000'000'000'000.00
+el	number	0	0
+el	number	-1	-1
+el	number	1234.5	1.234,5
+el	number	-1234567.895	-1.234.567,895
+el	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+el	percent	0	0%
+el	percent	-1	-100%
+el	percent	1234.5	123.450%
+el	percent	-1234567.895	-123.456.789,5%
+el	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+el	symbol XAF	0	0,00 FCFA
+el	symbol XAF	-1	-1,00 FCFA
+el	symbol XAF	1234.5	1.234,50 FCFA
+el	symbol XAF	-1234567.895	-1.234.567,90 FCFA
+el	symbol XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+el	narrow XAF	0	0,00 FCFA
+el	narrow XAF	-1	-1,00 FCFA
+el	narrow XAF	1234.5	1.234,50 FCFA
+el	narrow XAF	-1234567.895	-1.234.567,90 FCFA
+el	narrow XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+el	code XAF	0	0,00 XAF
+el	code XAF	-1	-1,00 XAF
+el	code XAF	1234.5	1.234,50 XAF
+el	code XAF	-1234567.895	-1.234.567,90 XAF
+el	code XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 XAF
+el	accounting XAF	0	0,00 FCFA
+el	accounting XAF	-1	-1,00 FCFA
+el	accounting XAF	1234.5	1.234,50 FCFA
+el	accounting XAF	-1234567.895	-1.234.567,90 FCFA
+el	accounting XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+el	symbol EUR	0	0,00 €
+el	symbol EUR	-1	-1,00 €
+el	symbol EUR	1234.5	1.234,50 €
+el	symbol EUR	-1234567.895	-1.234.567,90 €
+el	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+el	narrow EUR	0	0,00 €
+el	narrow EUR	-1	-1,00 €
+el	narrow EUR	1234.5	1.234,50 €
+el	narrow EUR	-1234567.895	-1.234.567,90 €
+el	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+el	code EUR	0	0,00 EUR
+el	code EUR	-1	-1,00 EUR
+el	code EUR	1234.5	1.234,50 EUR
+el	code EUR	-1234567.895	-1.234.567,90 EUR
+el	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+el	accounting EUR	0	0,00 €
+el	accounting EUR	-1	-1,00 €
+el	accounting EUR	1234.5	1.234,50 €
+el	accounting EUR	-1234567.895	-1.234.567,90 €
+el	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+en-AU	number	0	0
+en-AU	number	-1	-1
+en-AU	number	1234.5	1,234.5
+en-AU	number	-1234567.895	-1,234,567.895
+en-AU	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+en-AU	percent	0	0%
+en-AU	percent	-1	-100%
+en-AU	percent	1234.5	123,450%
+en-AU	percent	-1234567.895	-123,456,789.5%
+en-AU	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+en-AU	symbol SEK	0	SEK 0.00
+en-AU	symbol SEK	-1	-SEK 1.00
+en-AU	symbol SEK	1234.5	SEK 1,234.50
+en-AU	symbol SEK	-1234567.895	-SEK 1,234,567.90
+en-AU	symbol SEK	99999999999999999999.995	SEK 100,000,000,000,000,000,000.00
+en-AU	narrow SEK	0	Kr 0.00
+en-AU	narrow SEK	-1	-Kr 1.00
+en-AU	narrow SEK	1234.5	Kr 1,234.50
+en-AU	narrow SEK	-1234567.895	-Kr 1,234,567.90
+en-AU	narrow SEK	99999999999999999999.995	Kr 100,000,000,000,000,000,000.00
+en-AU	code SEK	0	SEK 0.00
+en-AU	code SEK	-1	-SEK 1.00
+en-AU	code SEK	1234.5	SEK 1,234.50
+en-AU	code SEK	-1234567.895	-SEK 1,234,567.90
+en-AU	code SEK	99999999999999999999.995	SEK 100,000,000,000,000,000,000.00
+en-AU	accounting SEK	0	SEK 0.00
+en-AU	accounting SEK	-1	(SEK 1.00)
+en-AU	accounting SEK	1234.5	SEK 1,234.50
+en-AU	accounting SEK	-1234567.895	(SEK 1,234,567.90)
+en-AU	accounting SEK	99999999999999999999.995	SEK 100,000,000,000,000,000,000.00
+en-AU	symbol EUR	0	EUR 0.00
+en-AU	symbol EUR	-1	-EUR 1.00
+en-AU	symbol EUR	1234.5	EUR 1,234.50
+en-AU	symbol EUR	-1234567.895	-EUR 1,234,567.90
+en-AU	symbol EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+en-AU	narrow EUR	0	€0.00
+en-AU	narrow EUR	-1	-€1.00
+en-AU	narrow EUR	1234.5	€1,234.50
+en-AU	narrow EUR	-1234567.895	-€1,234,567.90
+en-AU	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-AU	code EUR	0	EUR 0.00
+en-AU	code EUR	-1	-EUR 1.00
+en-AU	code EUR	1234.5	EUR 1,234.50
+en-AU	code EUR	-1234567.895	-EUR 1,234,567.90
+en-AU	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+en-AU	accounting EUR	0	EUR 0.00
+en-AU	accounting EUR	-1	(EUR 1.00)
+en-AU	accounting EUR	1234.5	EUR 1,234.50
+en-AU	accounting EUR	-1234567.895	(EUR 1,234,567.90)
+en-AU	accounting EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+en-CA	number	0	0
+en-CA	number	-1	-1
+en-CA	number	1234.5	1,234.5
+en-CA	number	-1234567.895	-1,234,567.895
+en-CA	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+en-CA	percent	0	0%
+en-CA	percent	-1	-100%
+en-CA	percent	1234.5	123,450%
+en-CA	percent	-1234567.895	-123,456,789.5%
+en-CA	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+en-CA	symbol EGP	0	EGP 0.00
+en-CA	symbol EGP	-1	-EGP 1.00
+en-CA	symbol EGP	1234.5	EGP 1,234.50
+en-CA	symbol EGP	-1234567.895	-EGP 1,234,567.90
+en-CA	symbol EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+en-CA	narrow EGP	0	E£0.00
+en-CA	narrow EGP	-1	-E£1.00
+en-CA	narrow EGP	1234.5	E£1,234.50
+en-CA	narrow EGP	-1234567.895	-E£1,234,567.90
+en-CA	narrow EGP	99999999999999999999.995	E£100,000,000,000,000,000,000.00
+en-CA	code EGP	0	EGP 0.00
+en-CA	code EGP	-1	-EGP 1.00
+en-CA	code EGP	1234.5	EGP 1,234.50
+en-CA	code EGP	-1234567.895	-EGP 1,234,567.90
+en-CA	code EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+en-CA	accounting EGP	0	EGP 0.00
+en-CA	accounting EGP	-1	(EGP 1.00)
+en-CA	accounting EGP	1234.5	EGP 1,234.50
+en-CA	accounting EGP	-1234567.895	(EGP 1,234,567.90)
+en-CA	accounting EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+en-CA	symbol EUR	0	€0.00
+en-CA	symbol EUR	-1	-€1.00
+en-CA	symbol EUR	1234.5	€1,234.50
+en-CA	symbol EUR	-1234567.895	-€1,234,567.90
+en-CA	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-CA	narrow EUR	0	€0.00
+en-CA	narrow EUR	-1	-€1.00
+en-CA	narrow EUR	1234.5	€1,234.50
+en-CA	narrow EUR	-1234567.895	-€1,234,567.90
+en-CA	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-CA	code EUR	0	EUR 0.00
+en-CA	code EUR	-1	-EUR 1.00
+en-CA	code EUR	1234.5	EUR 1,234.50
+en-CA	code EUR	-1234567.895	-EUR 1,234,567.90
+en-CA	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+en-CA	accounting EUR	0	€0.00
+en-CA	accounting EUR	-1	(€1.00)
+en-CA	accounting EUR	1234.5	€1,234.50
+en-CA	accounting EUR	-1234567.895	(€1,234,567.90)
+en-CA	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-GB	number	0	0
+en-GB	number	-1	-1
+en-GB	number	1234.5	1,234.5
+en-GB	number	-1234567.895	-1,234,567.895
+en-GB	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+en-GB	percent	0	0%
+en-GB	percent	-1	-100%
+en-GB	percent	1234.5	123,450%
+en-GB	percent	-1234567.895	-123,456,789.5%
+en-GB	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+en-GB	symbol USD	0	US$0.00
+en-GB	symbol USD	-1	-US$1.00
+en-GB	symbol USD	1234.5	US$1,234.50
+en-GB	symbol USD	-1234567.895	-US$1,234,567.90
+en-GB	symbol USD	99999999999999999999.995	US$100,000,000,000,000,000,000.00
+en-GB	narrow USD	0	$0.00
+en-GB	narrow USD	-1	-$1.00
+en-GB	narrow USD	1234.5	$1,234.50
+en-GB	narrow USD	-1234567.895	-$1,234,567.90
+en-GB	narrow USD	99999999999999999999.995	$100,000,000,000,000,000,000.00
+en-GB	code USD	0	USD 0.00
+en-GB	code USD	-1	-USD 1.00
+en-GB	code USD	1234.5	USD 1,234.50
+en-GB	code USD	-1234567.895	-USD 1,234,567.90
+en-GB	code USD	99999999999999999999.995	USD 100,000,000,000,000,000,000.00
+en-GB	accounting USD	0	US$0.00
+en-GB	accounting USD	-1	(US$1.00)
+en-GB	accounting USD	1234.5	US$1,234.50
+en-GB	accounting USD	-1234567.895	(US$1,234,567.90)
+en-GB	accounting USD	99999999999999999999.995	US$100,000,000,000,000,000,000.00
+en-GB	symbol EUR	0	€0.00
+en-GB	symbol EUR	-1	-€1.00
+en-GB	symbol EUR	1234.5	€1,234.50
+en-GB	symbol EUR	-1234567.895	-€1,234,567.90
+en-GB	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-GB	narrow EUR	0	€0.00
+en-GB	narrow EUR	-1	-€1.00
+en-GB	narrow EUR	1234.5	€1,234.50
+en-GB	narrow EUR	-1234567.895	-€1,234,567.90
+en-GB	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-GB	code EUR	0	EUR 0.00
+en-GB	code EUR	-1	-EUR 1.00
+en-GB	code EUR	1234.5	EUR 1,234.50
+en-GB	code EUR	-1234567.895	-EUR 1,234,567.90
+en-GB	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+en-GB	accounting EUR	0	€0.00
+en-GB	accounting EUR	-1	(€1.00)
+en-GB	accounting EUR	1234.5	€1,234.50
+en-GB	accounting EUR	-1234567.895	(€1,234,567.90)
+en-GB	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-IN	number	0	0
+en-IN	number	-1	-1
+en-IN	number	1234.5	1,234.5
+en-IN	number	-1234567.895	-12,34,567.895
+en-IN	number	99999999999999999999.995	9,99,99,99,99,99,99,99,99,999.995
+en-IN	percent	0	0%
+en-IN	percent	-1	-100%
+en-IN	percent	1234.5	1,23,450%
+en-IN	percent	-1234567.895	-12,34,56,789.5%
+en-IN	percent	99999999999999999999.995	9,99,99,99,99,99,99,99,99,99,999.5%
+en-IN	symbol EUR	0	€0.00
+en-IN	symbol EUR	-1	-€1.00
+en-IN	symbol EUR	1234.5	€1,234.50
+en-IN	symbol EUR	-1234567.895	-€12,34,567.90
+en-IN	symbol EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+en-IN	narrow EUR	0	€0.00
+en-IN	narrow EUR	-1	-€1.00
+en-IN	narrow EUR	1234.5	€1,234.50
+en-IN	narrow EUR	-1234567.895	-€12,34,567.90
+en-IN	narrow EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+en-IN	code EUR	0	EUR 0.00
+en-IN	code EUR	-1	-EUR 1.00
+en-IN	code EUR	1234.5	EUR 1,234.50
+en-IN	code EUR	-1234567.895	-EUR 12,34,567.90
+en-IN	code EUR	99999999999999999999.995	EUR 10,00,00,00,00,00,00,00,00,000.00
+en-IN	accounting EUR	0	€0.00
+en-IN	accounting EUR	-1	(€1.00)
+en-IN	accounting EUR	1234.5	€1,234.50
+en-IN	accounting EUR	-1234567.895	(€1,234,567.90)
+en-IN	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-IN	symbol EUR	0	€0.00
+en-IN	symbol EUR	-1	-€1.00
+en-IN	symbol EUR	1234.5	€1,234.50
+en-IN	symbol EUR	-1234567.895	-€12,34,567.90
+en-IN	symbol EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+en-IN	narrow EUR	0	€0.00
+en-IN	narrow EUR	-1	-€1.00
+en-IN	narrow EUR	1234.5	€1,234.50
+en-IN	narrow EUR	-1234567.895	-€12,34,567.90
+en-IN	narrow EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+en-IN	code EUR	0	EUR 0.00
+en-IN	code EUR	-1	-EUR 1.00
+en-IN	code EUR	1234.5	EUR 1,234.50
+en-IN	code EUR	-1234567.895	-EUR 12,34,567.90
+en-IN	code EUR	99999999999999999999.995	EUR 10,00,00,00,00,00,00,00,00,000.00
+en-IN	accounting EUR	0	€0.00
+en-IN	accounting EUR	-1	(€1.00)
+en-IN	accounting EUR	1234.5	€1,234.50
+en-IN	accounting EUR	-1234567.895	(€1,234,567.90)
+en-IN	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-US	number	0	0
+en-US	number	-1	-1
+en-US	number	1234.5	1,234.5
+en-US	number	-1234567.895	-1,234,567.895
+en-US	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+en-US	percent	0	0%
+en-US	percent	-1	-100%
+en-US	percent	1234.5	123,450%
+en-US	percent	-1234567.895	-123,456,789.5%
+en-US	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+en-US	symbol JPY	0	¥0.00
+en-US	symbol JPY	-1	-¥1.00
+en-US	symbol JPY	1234.5	¥1,234.50
+en-US	symbol JPY	-1234567.895	-¥1,234,567.90
+en-US	symbol JPY	99999999999999999999.995	¥100,000,000,000,000,000,000.00
+en-US	narrow JPY	0	¥0.00
+en-US	narrow JPY	-1	-¥1.00
+en-US	narrow JPY	1234.5	¥1,234.50
+en-US	narrow JPY	-1234567.895	-¥1,234,567.90
+en-US	narrow JPY	99999999999999999999.995	¥100,000,000,000,000,000,000.00
+en-US	code JPY	0	JPY 0.00
+en-US	code JPY	-1	-JPY 1.00
+en-US	code JPY	1234.5	JPY 1,234.50
+en-US	code JPY	-1234567.895	-JPY 1,234,567.90
+en-US	code JPY	99999999999999999999.995	JPY 100,000,000,000,000,000,000.00
+en-US	accounting JPY	0	¥0.00
+en-US	accounting JPY	-1	(¥1.00)
+en-US	accounting JPY	1234.5	¥1,234.50
+en-US	accounting JPY	-1234567.895	(¥1,234,567.90)
+en-US	accounting JPY	99999999999999999999.995	¥100,000,000,000,000,000,000.00
+en-US	symbol EUR	0	€0.00
+en-US	symbol EUR	-1	-€1.00
+en-US	symbol EUR	1234.5	€1,234.50
+en-US	symbol EUR	-1234567.895	-€1,234,567.90
+en-US	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-US	narrow EUR	0	€0.00
+en-US	narrow EUR	-1	-€1.00
+en-US	narrow EUR	1234.5	€1,234.50
+en-US	narrow EUR	-1234567.895	-€1,234,567.90
+en-US	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-US	code EUR	0	EUR 0.00
+en-US	code EUR	-1	-EUR 1.00
+en-US	code EUR	1234.5	EUR 1,234.50
+en-US	code EUR	-1234567.895	-EUR 1,234,567.90
+en-US	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+en-US	accounting EUR	0	€0.00
+en-US	accounting EUR	-1	(€1.00)
+en-US	accounting EUR	1234.5	€1,234.50
+en-US	accounting EUR	-1234567.895	(€1,234,567.90)
+en-US	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+en-ZA	number	0	0
+en-ZA	number	-1	-1
+en-ZA	number	1234.5	1 234,5
+en-ZA	number	-1234567.895	-1 234 567,895
+en-ZA	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+en-ZA	percent	0	0%
+en-ZA	percent	-1	-100%
+en-ZA	percent	1234.5	123 450%
+en-ZA	percent	-1234567.895	-123 456 789,5%
+en-ZA	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+en-ZA	symbol CHF	0	CHF 0,00
+en-ZA	symbol CHF	-1	-CHF 1,00
+en-ZA	symbol CHF	1234.5	CHF 1 234,50
+en-ZA	symbol CHF	-1234567.895	-CHF 1 234 567,90
+en-ZA	symbol CHF	99999999999999999999.995	CHF 100 000 000 000 000 000 000,00
+en-ZA	narrow CHF	0	CHF 0,00
+en-ZA	narrow CHF	-1	-CHF 1,00
+en-ZA	narrow CHF	1234.5	CHF 1 234,50
+en-ZA	narrow CHF	-1234567.895	-CHF 1 234 567,90
+en-ZA	narrow CHF	99999999999999999999.995	CHF 100 000 000 000 000 000 000,00
+en-ZA	code CHF	0	CHF 0,00
+en-ZA	code CHF	-1	-CHF 1,00
+en-ZA	code CHF	1234.5	CHF 1 234,50
+en-ZA	code CHF	-1234567.895	-CHF 1 234 567,90
+en-ZA	code CHF	99999999999999999999.995	CHF 100 000 000 000 000 000 000,00
+en-ZA	accounting CHF	0	CHF 0,00
+en-ZA	accounting CHF	-1	(CHF 1,00)
+en-ZA	accounting CHF	1234.5	CHF 1 234,50
+en-ZA	accounting CHF	-1234567.895	(CHF 1 234 567,90)
+en-ZA	accounting CHF	99999999999999999999.995	CHF 100 000 000 000 000 000 000,00
+en-ZA	symbol EUR	0	€0,00
+en-ZA	symbol EUR	-1	-€1,00
+en-ZA	symbol EUR	1234.5	€1 234,50
+en-ZA	symbol EUR	-1234567.895	-€1 234 567,90
+en-ZA	symbol EUR	99999999999999999999.995	€100 000 000 000 000 000 000,00
+en-ZA	narrow EUR	0	€0,00
+en-ZA	narrow EUR	-1	-€1,00
+en-ZA	narrow EUR	1234.5	€1 234,50
+en-ZA	narrow EUR	-1234567.895	-€1 234 567,90
+en-ZA	narrow EUR	99999999999999999999.995	€100 000 000 000 000 000 000,00
+en-ZA	code EUR	0	EUR 0,00
+en-ZA	code EUR	-1	-EUR 1,00
+en-ZA	code EUR	1234.5	EUR 1 234,50
+en-ZA	code EUR	-1234567.895	-EUR 1 234 567,90
+en-ZA	code EUR	99999999999999999999.995	EUR 100 000 000 000 000 000 000,00
+en-ZA	accounting EUR	0	€0,00
+en-ZA	accounting EUR	-1	(€1,00)
+en-ZA	accounting EUR	1234.5	€1 234,50
+en-ZA	accounting EUR	-1234567.895	(€1 234 567,90)
+en-ZA	accounting EUR	99999999999999999999.995	€100 000 000 000 000 000 000,00
+es	number	0	0
+es	number	-1	-1
+es	number	1234.5	1234,5
+es	number	-1234567.895	-1.234.567,895
+es	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+es	percent	0	0 %
+es	percent	-1	-100 %
+es	percent	1234.5	123.450 %
+es	percent	-1234567.895	-123.456.789,5 %
+es	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+es	symbol INR	0	0,00 INR
+es	symbol INR	-1	-1,00 INR
+es	symbol INR	1234.5	1234,50 INR
+es	symbol INR	-1234567.895	-1.234.567,90 INR
+es	symbol INR	99999999999999999999.995	100.000.000.000.000.000.000,00 INR
+es	narrow INR	0	0,00 ₹
+es	narrow INR	-1	-1,00 ₹
+es	narrow INR	1234.5	1234,50 ₹
+es	narrow INR	-1234567.895	-1.234.567,90 ₹
+es	narrow INR	99999999999999999999.995	100.000.000.000.000.000.000,00 ₹
+es	code INR	0	0,00 INR
+es	code INR	-1	-1,00 INR
+es	code INR	1234.5	1234,50 INR
+es	code INR	-1234567.895	-1.234.567,90 INR
+es	code INR	99999999999999999999.995	100.000.000.000.000.000.000,00 INR
+es	accounting INR	0	0,00 INR
+es	accounting INR	-1	-1,00 INR
+es	accounting INR	1234.5	1234,50 INR
+es	accounting INR	-1234567.895	-1.234.567,90 INR
+es	accounting INR	99999999999999999999.995	100.000.000.000.000.000.000,00 INR
+es	symbol EUR	0	0,00 €
+es	symbol EUR	-1	-1,00 €
+es	symbol EUR	1234.5	1234,50 €
+es	symbol EUR	-1234567.895	-1.234.567,90 €
+es	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+es	narrow EUR	0	0,00 €
+es	narrow EUR	-1	-1,00 €
+es	narrow EUR	1234.5	1234,50 €
+es	narrow EUR	-1234567.895	-1.234.567,90 €
+es	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+es	code EUR	0	0,00 EUR
+es	code EUR	-1	-1,00 EUR
+es	code EUR	1234.5	1234,50 EUR
+es	code EUR	-1234567.895	-1.234.567,90 EUR
+es	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+es	accounting EUR	0	0,00 €
+es	accounting EUR	-1	-1,00 €
+es	accounting EUR	1234.5	1234,50 €
+es	accounting EUR	-1234567.895	-1.234.567,90 €
+es	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+es-MX	number	0	0
+es-MX	number	-1	-1
+es-MX	number	1234.5	1,234.5
+es-MX	number	-1234567.895	-1,234,567.895
+es-MX	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+es-MX	percent	0	0%
+es-MX	percent	-1	-100%
+es-MX	percent	1234.5	123,450%
+es-MX	percent	-1234567.895	-123,456,789.5%
+es-MX	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+es-MX	symbol GBP	0	GBP 0.00
+es-MX	symbol GBP	-1	-GBP 1.00
+es-MX	symbol GBP	1234.5	GBP 1,234.50
+es-MX	symbol GBP	-1234567.895	-GBP 1,234,567.90
+es-MX	symbol GBP	99999999999999999999.995	GBP 100,000,000,000,000,000,000.00
+es-MX	narrow GBP	0	£0.00
+es-MX	narrow GBP	-1	-£1.00
+es-MX	narrow GBP	1234.5	£1,234.50
+es-MX	narrow GBP	-1234567.895	-£1,234,567.90
+es-MX	narrow GBP	99999999999999999999.995	£100,000,000,000,000,000,000.00
+es-MX	code GBP	0	GBP 0.00
+es-MX	code GBP	-1	-GBP 1.00
+es-MX	code GBP	1234.5	GBP 1,234.50
+es-MX	code GBP	-1234567.895	-GBP 1,234,567.90
+es-MX	code GBP	99999999999999999999.995	GBP 100,000,000,000,000,000,000.00
+es-MX	accounting GBP	0	GBP 0.00
+es-MX	accounting GBP	-1	-GBP 1.00
+es-MX	accounting GBP	1234.5	GBP 1,234.50
+es-MX	accounting GBP	-1234567.895	-GBP 1,234,567.90
+es-MX	accounting GBP	99999999999999999999.995	GBP 100,000,000,000,000,000,000.00
+es-MX	symbol EUR	0	EUR 0.00
+es-MX	symbol EUR	-1	-EUR 1.00
+es-MX	symbol EUR	1234.5	EUR 1,234.50
+es-MX	symbol EUR	-1234567.895	-EUR 1,234,567.90
+es-MX	symbol EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+es-MX	narrow EUR	0	€0.00
+es-MX	narrow EUR	-1	-€1.00
+es-MX	narrow EUR	1234.5	€1,234.50
+es-MX	narrow EUR	-1234567.895	-€1,234,567.90
+es-MX	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+es-MX	code EUR	0	EUR 0.00
+es-MX	code EUR	-1	-EUR 1.00
+es-MX	code EUR	1234.5	EUR 1,234.50
+es-MX	code EUR	-1234567.895	-EUR 1,234,567.90
+es-MX	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+es-MX	accounting EUR	0	EUR 0.00
+es-MX	accounting EUR	-1	-EUR 1.00
+es-MX	accounting EUR	1234.5	EUR 1,234.50
+es-MX	accounting EUR	-1234567.895	-EUR 1,234,567.90
+es-MX	accounting EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+et	number	0	0
+et	number	-1	−1
+et	number	1234.5	1234,5
+et	number	-1234567.895	−1 234 567,895
+et	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+et	percent	0	0%
+et	percent	-1	−100%
+et	percent	1234.5	123 450%
+et	percent	-1234567.895	−123 456 789,5%
+et	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+et	symbol CNY	0	0,00 CN¥
+et	symbol CNY	-1	−1,00 CN¥
+et	symbol CNY	1234.5	1234,50 CN¥
+et	symbol CNY	-1234567.895	−1 234 567,90 CN¥
+et	symbol CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 CN¥
+et	narrow CNY	0	0,00 ¥
+et	narrow CNY	-1	−1,00 ¥
+et	narrow CNY	1234.5	1234,50 ¥
+et	narrow CNY	-1234567.895	−1 234 567,90 ¥
+et	narrow CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 ¥
+et	code CNY	0	0,00 CNY
+et	code CNY	-1	−1,00 CNY
+et	code CNY	1234.5	1234,50 CNY
+et	code CNY	-1234567.895	−1 234 567,90 CNY
+et	code CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 CNY
+et	accounting CNY	0	0,00 CN¥
+et	accounting CNY	-1	(1,00 CN¥)
+et	accounting CNY	1234.5	1234,50 CN¥
+et	accounting CNY	-1234567.895	(1 234 567,90 CN¥)
+et	accounting CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 CN¥
+et	symbol EUR	0	0,00 €
+et	symbol EUR	-1	−1,00 €
+et	symbol EUR	1234.5	1234,50 €
+et	symbol EUR	-1234567.895	−1 234 567,90 €
+et	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+et	narrow EUR	0	0,00 €
+et	narrow EUR	-1	−1,00 €
+et	narrow EUR	1234.5	1234,50 €
+et	narrow EUR	-1234567.895	−1 234 567,90 €
+et	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+et	code EUR	0	0,00 EUR
+et	code EUR	-1	−1,00 EUR
+et	code EUR	1234.5	1234,50 EUR
+et	code EUR	-1234567.895	−1 234 567,90 EUR
+et	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+et	accounting EUR	0	0,00 €
+et	accounting EUR	-1	(1,00 €)
+et	accounting EUR	1234.5	1234,50 €
+et	accounting EUR	-1234567.895	(1 234 567,90 €)
+et	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fa	number	0	۰
+fa	number	-1	‎−۱
+fa	number	1234.5	۱٬۲۳۴٫۵
+fa	number	-1234567.895	‎−۱٬۲۳۴٬۵۶۷٫۸۹۵
+fa	number	99999999999999999999.995	۹۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٫۹۹۵
+fa	percent	0	۰٪
+fa	percent	-1	‎−۱۰۰٪
+fa	percent	1234.5	۱۲۳٬۴۵۰٪
+fa	percent	-1234567.895	‎−۱۲۳٬۴۵۶٬۷۸۹٫۵٪
+fa	percent	99999999999999999999.995	۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٬۹۹۹٫۵٪
+fa	symbol KWD	0	‎KWD ۰٫۰۰
+fa	symbol KWD	-1	‎−‎KWD ۱٫۰۰
+fa	symbol KWD	1234.5	‎KWD ۱٬۲۳۴٫۵۰
+fa	symbol KWD	-1234567.895	‎−‎KWD ۱٬۲۳۴٬۵۶۷٫۹۰
+fa	symbol KWD	99999999999999999999.995	‎KWD ۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	narrow KWD	0	‎KWD ۰٫۰۰
+fa	narrow KWD	-1	‎−‎KWD ۱٫۰۰
+fa	narrow KWD	1234.5	‎KWD ۱٬۲۳۴٫۵۰
+fa	narrow KWD	-1234567.895	‎−‎KWD ۱٬۲۳۴٬۵۶۷٫۹۰
+fa	narrow KWD	99999999999999999999.995	‎KWD ۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	code KWD	0	‎KWD ۰٫۰۰
+fa	code KWD	-1	‎−‎KWD ۱٫۰۰
+fa	code KWD	1234.5	‎KWD ۱٬۲۳۴٫۵۰
+fa	code KWD	-1234567.895	‎−‎KWD ۱٬۲۳۴٬۵۶۷٫۹۰
+fa	code KWD	99999999999999999999.995	‎KWD ۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	accounting KWD	0	‎KWD ۰٫۰۰
+fa	accounting KWD	-1	‎(KWD ۱٫۰۰)
+fa	accounting KWD	1234.5	‎KWD ۱٬۲۳۴٫۵۰
+fa	accounting KWD	-1234567.895	‎(KWD ۱٬۲۳۴٬۵۶۷٫۹۰)
+fa	accounting KWD	99999999999999999999.995	‎KWD ۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	symbol EUR	0	‎€۰٫۰۰
+fa	symbol EUR	-1	‎−‎€۱٫۰۰
+fa	symbol EUR	1234.5	‎€۱٬۲۳۴٫۵۰
+fa	symbol EUR	-1234567.895	‎−‎€۱٬۲۳۴٬۵۶۷٫۹۰
+fa	symbol EUR	99999999999999999999.995	‎€۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	narrow EUR	0	‎€۰٫۰۰
+fa	narrow EUR	-1	‎−‎€۱٫۰۰
+fa	narrow EUR	1234.5	‎€۱٬۲۳۴٫۵۰
+fa	narrow EUR	-1234567.895	‎−‎€۱٬۲۳۴٬۵۶۷٫۹۰
+fa	narrow EUR	99999999999999999999.995	‎€۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	code EUR	0	‎EUR ۰٫۰۰
+fa	code EUR	-1	‎−‎EUR ۱٫۰۰
+fa	code EUR	1234.5	‎EUR ۱٬۲۳۴٫۵۰
+fa	code EUR	-1234567.895	‎−‎EUR ۱٬۲۳۴٬۵۶۷٫۹۰
+fa	code EUR	99999999999999999999.995	‎EUR ۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fa	accounting EUR	0	‎€ ۰٫۰۰
+fa	accounting EUR	-1	‎(€ ۱٫۰۰)
+fa	accounting EUR	1234.5	‎€ ۱٬۲۳۴٫۵۰
+fa	accounting EUR	-1234567.895	‎(€ ۱٬۲۳۴٬۵۶۷٫۹۰)
+fa	accounting EUR	99999999999999999999.995	‎€ ۱۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٬۰۰۰٫۰۰
+fi	number	0	0
+fi	number	-1	−1
+fi	number	1234.5	1 234,5
+fi	number	-1234567.895	−1 234 567,895
+fi	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+fi	percent	0	0 %
+fi	percent	-1	−100 %
+fi	percent	1234.5	123 450 %
+fi	percent	-1234567.895	−123 456 789,5 %
+fi	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+fi	symbol PLN	0	0,00 PLN
+fi	symbol PLN	-1	−1,00 PLN
+fi	symbol PLN	1234.5	1 234,50 PLN
+fi	symbol PLN	-1234567.895	−1 234 567,90 PLN
+fi	symbol PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+fi	narrow PLN	0	0,00 PLN
+fi	narrow PLN	-1	−1,00 PLN
+fi	narrow PLN	1234.5	1 234,50 PLN
+fi	narrow PLN	-1234567.895	−1 234 567,90 PLN
+fi	narrow PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+fi	code PLN	0	0,00 PLN
+fi	code PLN	-1	−1,00 PLN
+fi	code PLN	1234.5	1 234,50 PLN
+fi	code PLN	-1234567.895	−1 234 567,90 PLN
+fi	code PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+fi	accounting PLN	0	0,00 PLN
+fi	accounting PLN	-1	−1,00 PLN
+fi	accounting PLN	1234.5	1 234,50 PLN
+fi	accounting PLN	-1234567.895	−1 234 567,90 PLN
+fi	accounting PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+fi	symbol EUR	0	0,00 €
+fi	symbol EUR	-1	−1,00 €
+fi	symbol EUR	1234.5	1 234,50 €
+fi	symbol EUR	-1234567.895	−1 234 567,90 €
+fi	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fi	narrow EUR	0	0,00 €
+fi	narrow EUR	-1	−1,00 €
+fi	narrow EUR	1234.5	1 234,50 €
+fi	narrow EUR	-1234567.895	−1 234 567,90 €
+fi	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fi	code EUR	0	0,00 EUR
+fi	code EUR	-1	−1,00 EUR
+fi	code EUR	1234.5	1 234,50 EUR
+fi	code EUR	-1234567.895	−1 234 567,90 EUR
+fi	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+fi	accounting EUR	0	0,00 €
+fi	accounting EUR	-1	−1,00 €
+fi	accounting EUR	1234.5	1 234,50 €
+fi	accounting EUR	-1234567.895	−1 234 567,90 €
+fi	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr	number	0	0
+fr	number	-1	-1
+fr	number	1234.5	1 234,5
+fr	number	-1234567.895	-1 234 567,895
+fr	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+fr	percent	0	0 %
+fr	percent	-1	-100 %
+fr	percent	1234.5	123 450 %
+fr	percent	-1234567.895	-123 456 789,5 %
+fr	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+fr	symbol BRL	0	0,00 R$
+fr	symbol BRL	-1	-1,00 R$
+fr	symbol BRL	1234.5	1 234,50 R$
+fr	symbol BRL	-1234567.895	-1 234 567,90 R$
+fr	symbol BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+fr	narrow BRL	0	0,00 R$
+fr	narrow BRL	-1	-1,00 R$
+fr	narrow BRL	1234.5	1 234,50 R$
+fr	narrow BRL	-1234567.895	-1 234 567,90 R$
+fr	narrow BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+fr	code BRL	0	0,00 BRL
+fr	code BRL	-1	-1,00 BRL
+fr	code BRL	1234.5	1 234,50 BRL
+fr	code BRL	-1234567.895	-1 234 567,90 BRL
+fr	code BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 BRL
+fr	accounting BRL	0	0,00 R$
+fr	accounting BRL	-1	(1,00 R$)
+fr	accounting BRL	1234.5	1 234,50 R$
+fr	accounting BRL	-1234567.895	(1 234 567,90 R$)
+fr	accounting BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+fr	symbol EUR	0	0,00 €
+fr	symbol EUR	-1	-1,00 €
+fr	symbol EUR	1234.5	1 234,50 €
+fr	symbol EUR	-1234567.895	-1 234 567,90 €
+fr	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr	narrow EUR	0	0,00 €
+fr	narrow EUR	-1	-1,00 €
+fr	narrow EUR	1234.5	1 234,50 €
+fr	narrow EUR	-1234567.895	-1 234 567,90 €
+fr	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr	code EUR	0	0,00 EUR
+fr	code EUR	-1	-1,00 EUR
+fr	code EUR	1234.5	1 234,50 EUR
+fr	code EUR	-1234567.895	-1 234 567,90 EUR
+fr	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+fr	accounting EUR	0	0,00 €
+fr	accounting EUR	-1	(1,00 €)
+fr	accounting EUR	1234.5	1 234,50 €
+fr	accounting EUR	-1234567.895	(1 234 567,90 €)
+fr	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr-CA	number	0	0
+fr-CA	number	-1	-1
+fr-CA	number	1234.5	1 234,5
+fr-CA	number	-1234567.895	-1 234 567,895
+fr-CA	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+fr-CA	percent	0	0 %
+fr-CA	percent	-1	-100 %
+fr-CA	percent	1234.5	123 450 %
+fr-CA	percent	-1234567.895	-123 456 789,5 %
+fr-CA	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+fr-CA	symbol XAF	0	0,00 XAF
+fr-CA	symbol XAF	-1	-1,00 XAF
+fr-CA	symbol XAF	1234.5	1 234,50 XAF
+fr-CA	symbol XAF	-1234567.895	-1 234 567,90 XAF
+fr-CA	symbol XAF	99999999999999999999.995	100 000 000 000 000 000 000,00 XAF
+fr-CA	narrow XAF	0	0,00 XAF
+fr-CA	narrow XAF	-1	-1,00 XAF
+fr-CA	narrow XAF	1234.5	1 234,50 XAF
+fr-CA	narrow XAF	-1234567.895	-1 234 567,90 XAF
+fr-CA	narrow XAF	99999999999999999999.995	100 000 000 000 000 000 000,00 XAF
+fr-CA	code XAF	0	0,00 XAF
+fr-CA	code XAF	-1	-1,00 XAF
+fr-CA	code XAF	1234.5	1 234,50 XAF
+fr-CA	code XAF	-1234567.895	-1 234 567,90 XAF
+fr-CA	code XAF	99999999999999999999.995	100 000 000 000 000 000 000,00 XAF
+fr-CA	accounting XAF	0	0,00 XAF
+fr-CA	accounting XAF	-1	(1,00 XAF)
+fr-CA	accounting XAF	1234.5	1 234,50 XAF
+fr-CA	accounting XAF	-1234567.895	(1 234 567,90 XAF)
+fr-CA	accounting XAF	99999999999999999999.995	100 000 000 000 000 000 000,00 XAF
+fr-CA	symbol EUR	0	0,00 €
+fr-CA	symbol EUR	-1	-1,00 €
+fr-CA	symbol EUR	1234.5	1 234,50 €
+fr-CA	symbol EUR	-1234567.895	-1 234 567,90 €
+fr-CA	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr-CA	narrow EUR	0	0,00 €
+fr-CA	narrow EUR	-1	-1,00 €
+fr-CA	narrow EUR	1234.5	1 234,50 €
+fr-CA	narrow EUR	-1234567.895	-1 234 567,90 €
+fr-CA	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr-CA	code EUR	0	0,00 EUR
+fr-CA	code EUR	-1	-1,00 EUR
+fr-CA	code EUR	1234.5	1 234,50 EUR
+fr-CA	code EUR	-1234567.895	-1 234 567,90 EUR
+fr-CA	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+fr-CA	accounting EUR	0	0,00 €
+fr-CA	accounting EUR	-1	(1,00 €)
+fr-CA	accounting EUR	1234.5	1 234,50 €
+fr-CA	accounting EUR	-1234567.895	(1 234 567,90 €)
+fr-CA	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+fr-CH	number	0	0
+fr-CH	number	-1	-1
+fr-CH	number	1234.5	1 234,5
+fr-CH	number	-1234567.895	-1 234 567,895
+fr-CH	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+fr-CH	percent	0	0%
+fr-CH	percent	-1	-100%
+fr-CH	percent	1234.5	123 450%
+fr-CH	percent	-1234567.895	-123 456 789,5%
+fr-CH	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+fr-CH	symbol SEK	0	0.00 SEK
+fr-CH	symbol SEK	-1	-1.00 SEK
+fr-CH	symbol SEK	1234.5	1 234.50 SEK
+fr-CH	symbol SEK	-1234567.895	-1 234 567.90 SEK
+fr-CH	symbol SEK	99999999999999999999.995	100 000 000 000 000 000 000.00 SEK
+fr-CH	narrow SEK	0	0.00 kr
+fr-CH	narrow SEK	-1	-1.00 kr
+fr-CH	narrow SEK	1234.5	1 234.50 kr
+fr-CH	narrow SEK	-1234567.895	-1 234 567.90 kr
+fr-CH	narrow SEK	99999999999999999999.995	100 000 000 000 000 000 000.00 kr
+fr-CH	code SEK	0	0.00 SEK
+fr-CH	code SEK	-1	-1.00 SEK
+fr-CH	code SEK	1234.5	1 234.50 SEK
+fr-CH	code SEK	-1234567.895	-1 234 567.90 SEK
+fr-CH	code SEK	99999999999999999999.995	100 000 000 000 000 000 000.00 SEK
+fr-CH	accounting SEK	0	0.00 SEK
+fr-CH	accounting SEK	-1	(1.00 SEK)
+fr-CH	accounting SEK	1234.5	1 234.50 SEK
+fr-CH	accounting SEK	-1234567.895	(1 234 567.90 SEK)
+fr-CH	accounting SEK	99999999999999999999.995	100 000 000 000 000 000 000.00 SEK
+fr-CH	symbol EUR	0	0.00 €
+fr-CH	symbol EUR	-1	-1.00 €
+fr-CH	symbol EUR	1234.5	1 234.50 €
+fr-CH	symbol EUR	-1234567.895	-1 234 567.90 €
+fr-CH	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000.00 €
+fr-CH	narrow EUR	0	0.00 €
+fr-CH	narrow EUR	-1	-1.00 €
+fr-CH	narrow EUR	1234.5	1 234.50 €
+fr-CH	narrow EUR	-1234567.895	-1 234 567.90 €
+fr-CH	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000.00 €
+fr-CH	code EUR	0	0.00 EUR
+fr-CH	code EUR	-1	-1.00 EUR
+fr-CH	code EUR	1234.5	1 234.50 EUR
+fr-CH	code EUR	-1234567.895	-1 234 567.90 EUR
+fr-CH	code EUR	99999999999999999999.995	100 000 000 000 000 000 000.00 EUR
+fr-CH	accounting EUR	0	0.00 €
+fr-CH	accounting EUR	-1	(1.00 €)
+fr-CH	accounting EUR	1234.5	1 234.50 €
+fr-CH	accounting EUR	-1234567.895	(1 234 567.90 €)
+fr-CH	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000.00 €
+ga	number	0	0
+ga	number	-1	-1
+ga	number	1234.5	1,234.5
+ga	number	-1234567.895	-1,234,567.895
+ga	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+ga	percent	0	0%
+ga	percent	-1	-100%
+ga	percent	1234.5	123,450%
+ga	percent	-1234567.895	-123,456,789.5%
+ga	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+ga	symbol EGP	0	EGP 0.00
+ga	symbol EGP	-1	-EGP 1.00
+ga	symbol EGP	1234.5	EGP 1,234.50
+ga	symbol EGP	-1234567.895	-EGP 1,234,567.90
+ga	symbol EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+ga	narrow EGP	0	E£0.00
+ga	narrow EGP	-1	-E£1.00
+ga	narrow EGP	1234.5	E£1,234.50
+ga	narrow EGP	-1234567.895	-E£1,234,567.90
+ga	narrow EGP	99999999999999999999.995	E£100,000,000,000,000,000,000.00
+ga	code EGP	0	EGP 0.00
+ga	code EGP	-1	-EGP 1.00
+ga	code EGP	1234.5	EGP 1,234.50
+ga	code EGP	-1234567.895	-EGP 1,234,567.90
+ga	code EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+ga	accounting EGP	0	EGP 0.00
+ga	accounting EGP	-1	(EGP 1.00)
+ga	accounting EGP	1234.5	EGP 1,234.50
+ga	accounting EGP	-1234567.895	(EGP 1,234,567.90)
+ga	accounting EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+ga	symbol EUR	0	€0.00
+ga	symbol EUR	-1	-€1.00
+ga	symbol EUR	1234.5	€1,234.50
+ga	symbol EUR	-1234567.895	-€1,234,567.90
+ga	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ga	narrow EUR	0	€0.00
+ga	narrow EUR	-1	-€1.00
+ga	narrow EUR	1234.5	€1,234.50
+ga	narrow EUR	-1234567.895	-€1,234,567.90
+ga	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ga	code EUR	0	EUR 0.00
+ga	code EUR	-1	-EUR 1.00
+ga	code EUR	1234.5	EUR 1,234.50
+ga	code EUR	-1234567.895	-EUR 1,234,567.90
+ga	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+ga	accounting EUR	0	€0.00
+ga	accounting EUR	-1	(€1.00)
+ga	accounting EUR	1234.5	€1,234.50
+ga	accounting EUR	-1234567.895	(€1,234,567.90)
+ga	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+he	number	0	0
+he	number	-1	‎-1
+he	number	1234.5	1,234.5
+he	number	-1234567.895	‎-1,234,567.895
+he	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+he	percent	0	0%
+he	percent	-1	‎-100%
+he	percent	1234.5	123,450%
+he	percent	-1234567.895	‎-123,456,789.5%
+he	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+he	symbol USD	0	‏0.00 ‏$
+he	symbol USD	-1	‏‎-1.00 ‏$
+he	symbol USD	1234.5	‏1,234.50 ‏$
+he	symbol USD	-1234567.895	‏‎-1,234,567.90 ‏$
+he	symbol USD	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏$
+he	narrow USD	0	‏0.00 ‏$
+he	narrow USD	-1	‏‎-1.00 ‏$
+he	narrow USD	1234.5	‏1,234.50 ‏$
+he	narrow USD	-1234567.895	‏‎-1,234,567.90 ‏$
+he	narrow USD	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏$
+he	code USD	0	‏0.00 ‏USD
+he	code USD	-1	‏‎-1.00 ‏USD
+he	code USD	1234.5	‏1,234.50 ‏USD
+he	code USD	-1234567.895	‏‎-1,234,567.90 ‏USD
+he	code USD	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏USD
+he	accounting USD	0	‏0.00 ‏$
+he	accounting USD	-1	‏‎-1.00 ‏$
+he	accounting USD	1234.5	‏1,234.50 ‏$
+he	accounting USD	-1234567.895	‏‎-1,234,567.90 ‏$
+he	accounting USD	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏$
+he	symbol EUR	0	‏0.00 ‏€
+he	symbol EUR	-1	‏‎-1.00 ‏€
+he	symbol EUR	1234.5	‏1,234.50 ‏€
+he	symbol EUR	-1234567.895	‏‎-1,234,567.90 ‏€
+he	symbol EUR	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏€
+he	narrow EUR	0	‏0.00 ‏€
+he	narrow EUR	-1	‏‎-1.00 ‏€
+he	narrow EUR	1234.5	‏1,234.50 ‏€
+he	narrow EUR	-1234567.895	‏‎-1,234,567.90 ‏€
+he	narrow EUR	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏€
+he	code EUR	0	‏0.00 ‏EUR
+he	code EUR	-1	‏‎-1.00 ‏EUR
+he	code EUR	1234.5	‏1,234.50 ‏EUR
+he	code EUR	-1234567.895	‏‎-1,234,567.90 ‏EUR
+he	code EUR	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏EUR
+he	accounting EUR	0	‏0.00 ‏€
+he	accounting EUR	-1	‏‎-1.00 ‏€
+he	accounting EUR	1234.5	‏1,234.50 ‏€
+he	accounting EUR	-1234567.895	‏‎-1,234,567.90 ‏€
+he	accounting EUR	99999999999999999999.995	‏100,000,000,000,000,000,000.00 ‏€
+hi	number	0	0
+hi	number	-1	-1
+hi	number	1234.5	1,234.5
+hi	number	-1234567.895	-12,34,567.895
+hi	number	99999999999999999999.995	9,99,99,99,99,99,99,99,99,999.995
+hi	percent	0	0%
+hi	percent	-1	-100%
+hi	percent	1234.5	1,23,450%
+hi	percent	-1234567.895	-12,34,56,789.5%
+hi	percent	99999999999999999999.995	9,99,99,99,99,99,99,99,99,99,999.5%
+hi	symbol EUR	0	€0.00
+hi	symbol EUR	-1	-€1.00
+hi	symbol EUR	1234.5	€1,234.50
+hi	symbol EUR	-1234567.895	-€12,34,567.90
+hi	symbol EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+hi	narrow EUR	0	€0.00
+hi	narrow EUR	-1	-€1.00
+hi	narrow EUR	1234.5	€1,234.50
+hi	narrow EUR	-1234567.895	-€12,34,567.90
+hi	narrow EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+hi	code EUR	0	EUR 0.00
+hi	code EUR	-1	-EUR 1.00
+hi	code EUR	1234.5	EUR 1,234.50
+hi	code EUR	-1234567.895	-EUR 12,34,567.90
+hi	code EUR	99999999999999999999.995	EUR 10,00,00,00,00,00,00,00,00,000.00
+hi	accounting EUR	0	€0.00
+hi	accounting EUR	-1	-€1.00
+hi	accounting EUR	1234.5	€1,234.50
+hi	accounting EUR	-1234567.895	-€12,34,567.90
+hi	accounting EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+hi	symbol EUR	0	€0.00
+hi	symbol EUR	-1	-€1.00
+hi	symbol EUR	1234.5	€1,234.50
+hi	symbol EUR	-1234567.895	-€12,34,567.90
+hi	symbol EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+hi	narrow EUR	0	€0.00
+hi	narrow EUR	-1	-€1.00
+hi	narrow EUR	1234.5	€1,234.50
+hi	narrow EUR	-1234567.895	-€12,34,567.90
+hi	narrow EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+hi	code EUR	0	EUR 0.00
+hi	code EUR	-1	-EUR 1.00
+hi	code EUR	1234.5	EUR 1,234.50
+hi	code EUR	-1234567.895	-EUR 12,34,567.90
+hi	code EUR	99999999999999999999.995	EUR 10,00,00,00,00,00,00,00,00,000.00
+hi	accounting EUR	0	€0.00
+hi	accounting EUR	-1	-€1.00
+hi	accounting EUR	1234.5	€1,234.50
+hi	accounting EUR	-1234567.895	-€12,34,567.90
+hi	accounting EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+hr	number	0	0
+hr	number	-1	−1
+hr	number	1234.5	1.234,5
+hr	number	-1234567.895	−1.234.567,895
+hr	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+hr	percent	0	0 %
+hr	percent	-1	−100 %
+hr	percent	1234.5	123.450 %
+hr	percent	-1234567.895	−123.456.789,5 %
+hr	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+hr	symbol JPY	0	0,00 JPY
+hr	symbol JPY	-1	−1,00 JPY
+hr	symbol JPY	1234.5	1.234,50 JPY
+hr	symbol JPY	-1234567.895	−1.234.567,90 JPY
+hr	symbol JPY	99999999999999999999.995	100.000.000.000.000.000.000,00 JPY
+hr	narrow JPY	0	0,00 ¥
+hr	narrow JPY	-1	−1,00 ¥
+hr	narrow JPY	1234.5	1.234,50 ¥
+hr	narrow JPY	-1234567.895	−1.234.567,90 ¥
+hr	narrow JPY	99999999999999999999.995	100.000.000.000.000.000.000,00 ¥
+hr	code JPY	0	0,00 JPY
+hr	code JPY	-1	−1,00 JPY
+hr	code JPY	1234.5	1.234,50 JPY
+hr	code JPY	-1234567.895	−1.234.567,90 JPY
+hr	code JPY	99999999999999999999.995	100.000.000.000.000.000.000,00 JPY
+hr	accounting JPY	0	0,00 JPY
+hr	accounting JPY	-1	−1,00 JPY
+hr	accounting JPY	1234.5	1.234,50 JPY
+hr	accounting JPY	-1234567.895	−1.234.567,90 JPY
+hr	accounting JPY	99999999999999999999.995	100.000.000.000.000.000.000,00 JPY
+hr	symbol EUR	0	0,00 €
+hr	symbol EUR	-1	−1,00 €
+hr	symbol EUR	1234.5	1.234,50 €
+hr	symbol EUR	-1234567.895	−1.234.567,90 €
+hr	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+hr	narrow EUR	0	0,00 €
+hr	narrow EUR	-1	−1,00 €
+hr	narrow EUR	1234.5	1.234,50 €
+hr	narrow EUR	-1234567.895	−1.234.567,90 €
+hr	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+hr	code EUR	0	0,00 EUR
+hr	code EUR	-1	−1,00 EUR
+hr	code EUR	1234.5	1.234,50 EUR
+hr	code EUR	-1234567.895	−1.234.567,90 EUR
+hr	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+hr	accounting EUR	0	0,00 €
+hr	accounting EUR	-1	−1,00 €
+hr	accounting EUR	1234.5	1.234,50 €
+hr	accounting EUR	-1234567.895	−1.234.567,90 €
+hr	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+hu	number	0	0
+hu	number	-1	-1
+hu	number	1234.5	1234,5
+hu	number	-1234567.895	-1 234 567,895
+hu	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+hu	percent	0	0%
+hu	percent	-1	-100%
+hu	percent	1234.5	123 450%
+hu	percent	-1234567.895	-123 456 789,5%
+hu	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+hu	symbol CHF	0	0,00 CHF
+hu	symbol CHF	-1	-1,00 CHF
+hu	symbol CHF	1234.5	1234,50 CHF
+hu	symbol CHF	-1234567.895	-1 234 567,90 CHF
+hu	symbol CHF	99999999999999999999.995	100 000 000 000 000 000 000,00 CHF
+hu	narrow CHF	0	0,00 CHF
+hu	narrow CHF	-1	-1,00 CHF
+hu	narrow CHF	1234.5	1234,50 CHF
+hu	narrow CHF	-1234567.895	-1 234 567,90 CHF
+hu	narrow CHF	99999999999999999999.995	100 000 000 000 000 000 000,00 CHF
+hu	code CHF	0	0,00 CHF
+hu	code CHF	-1	-1,00 CHF
+hu	code CHF	1234.5	1234,50 CHF
+hu	code CHF	-1234567.895	-1 234 567,90 CHF
+hu	code CHF	99999999999999999999.995	100 000 000 000 000 000 000,00 CHF
+hu	accounting CHF	0	0,00 CHF
+hu	accounting CHF	-1	-1,00 CHF
+hu	accounting CHF	1234.5	1234,50 CHF
+hu	accounting CHF	-1234567.895	-1 234 567,90 CHF
+hu	accounting CHF	99999999999999999999.995	100 000 000 000 000 000 000,00 CHF
+hu	symbol EUR	0	0,00 EUR
+hu	symbol EUR	-1	-1,00 EUR
+hu	symbol EUR	1234.5	1234,50 EUR
+hu	symbol EUR	-1234567.895	-1 234 567,90 EUR
+hu	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+hu	narrow EUR	0	0,00 €
+hu	narrow EUR	-1	-1,00 €
+hu	narrow EUR	1234.5	1234,50 €
+hu	narrow EUR	-1234567.895	-1 234 567,90 €
+hu	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+hu	code EUR	0	0,00 EUR
+hu	code EUR	-1	-1,00 EUR
+hu	code EUR	1234.5	1234,50 EUR
+hu	code EUR	-1234567.895	-1 234 567,90 EUR
+hu	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+hu	accounting EUR	0	0,00 EUR
+hu	accounting EUR	-1	-1,00 EUR
+hu	accounting EUR	1234.5	1234,50 EUR
+hu	accounting EUR	-1234567.895	-1 234 567,90 EUR
+hu	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+id	number	0	0
+id	number	-1	-1
+id	number	1234.5	1.234,5
+id	number	-1234567.895	-1.234.567,895
+id	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+id	percent	0	0%
+id	percent	-1	-100%
+id	percent	1234.5	123.450%
+id	percent	-1234567.895	-123.456.789,5%
+id	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+id	symbol INR	0	Rs 0,00
+id	symbol INR	-1	-Rs 1,00
+id	symbol INR	1234.5	Rs 1.234,50
+id	symbol INR	-1234567.895	-Rs 1.234.567,90
+id	symbol INR	99999999999999999999.995	Rs 100.000.000.000.000.000.000,00
+id	narrow INR	0	₹0,00
+id	narrow INR	-1	-₹1,00
+id	narrow INR	1234.5	₹1.234,50
+id	narrow INR	-1234567.895	-₹1.234.567,90
+id	narrow INR	99999999999999999999.995	₹100.000.000.000.000.000.000,00
+id	code INR	0	INR 0,00
+id	code INR	-1	-INR 1,00
+id	code INR	1234.5	INR 1.234,50
+id	code INR	-1234567.895	-INR 1.234.567,90
+id	code INR	99999999999999999999.995	INR 100.000.000.000.000.000.000,00
+id	accounting INR	0	Rs 0,00
+id	accounting INR	-1	-Rs 1,00
+id	accounting INR	1234.5	Rs 1.234,50
+id	accounting INR	-1234567.895	-Rs 1.234.567,90
+id	accounting INR	99999999999999999999.995	Rs 100.000.000.000.000.000.000,00
+id	symbol EUR	0	€0,00
+id	symbol EUR	-1	-€1,00
+id	symbol EUR	1234.5	€1.234,50
+id	symbol EUR	-1234567.895	-€1.234.567,90
+id	symbol EUR	99999999999999999999.995	€100.000.000.000.000.000.000,00
+id	narrow EUR	0	€0,00
+id	narrow EUR	-1	-€1,00
+id	narrow EUR	1234.5	€1.234,50
+id	narrow EUR	-1234567.895	-€1.234.567,90
+id	narrow EUR	99999999999999999999.995	€100.000.000.000.000.000.000,00
+id	code EUR	0	EUR 0,00
+id	code EUR	-1	-EUR 1,00
+id	code EUR	1234.5	EUR 1.234,50
+id	code EUR	-1234567.895	-EUR 1.234.567,90
+id	code EUR	99999999999999999999.995	EUR 100.000.000.000.000.000.000,00
+id	accounting EUR	0	€0,00
+id	accounting EUR	-1	-€1,00
+id	accounting EUR	1234.5	€1.234,50
+id	accounting EUR	-1234567.895	-€1.234.567,90
+id	accounting EUR	99999999999999999999.995	€100.000.000.000.000.000.000,00
+it	number	0	0
+it	number	-1	-1
+it	number	1234.5	1234,5
+it	number	-1234567.895	-1.234.567,895
+it	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+it	percent	0	0%
+it	percent	-1	-100%
+it	percent	1234.5	123.450%
+it	percent	-1234567.895	-123.456.789,5%
+it	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+it	symbol GBP	0	0,00 £
+it	symbol GBP	-1	-1,00 £
+it	symbol GBP	1234.5	1234,50 £
+it	symbol GBP	-1234567.895	-1.234.567,90 £
+it	symbol GBP	99999999999999999999.995	100.000.000.000.000.000.000,00 £
+it	narrow GBP	0	0,00 £
+it	narrow GBP	-1	-1,00 £
+it	narrow GBP	1234.5	1234,50 £
+it	narrow GBP	-1234567.895	-1.234.567,90 £
+it	narrow GBP	99999999999999999999.995	100.000.000.000.000.000.000,00 £
+it	code GBP	0	0,00 GBP
+it	code GBP	-1	-1,00 GBP
+it	code GBP	1234.5	1234,50 GBP
+it	code GBP	-1234567.895	-1.234.567,90 GBP
+it	code GBP	99999999999999999999.995	100.000.000.000.000.000.000,00 GBP
+it	accounting GBP	0	0,00 £
+it	accounting GBP	-1	-1,00 £
+it	accounting GBP	1234.5	1234,50 £
+it	accounting GBP	-1234567.895	-1.234.567,90 £
+it	accounting GBP	99999999999999999999.995	100.000.000.000.000.000.000,00 £
+it	symbol EUR	0	0,00 €
+it	symbol EUR	-1	-1,00 €
+it	symbol EUR	1234.5	1234,50 €
+it	symbol EUR	-1234567.895	-1.234.567,90 €
+it	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+it	narrow EUR	0	0,00 €
+it	narrow EUR	-1	-1,00 €
+it	narrow EUR	1234.5	1234,50 €
+it	narrow EUR	-1234567.895	-1.234.567,90 €
+it	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+it	code EUR	0	0,00 EUR
+it	code EUR	-1	-1,00 EUR
+it	code EUR	1234.5	1234,50 EUR
+it	code EUR	-1234567.895	-1.234.567,90 EUR
+it	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+it	accounting EUR	0	0,00 €
+it	accounting EUR	-1	-1,00 €
+it	accounting EUR	1234.5	1234,50 €
+it	accounting EUR	-1234567.895	-1.234.567,90 €
+it	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+ja	number	0	0
+ja	number	-1	-1
+ja	number	1234.5	1,234.5
+ja	number	-1234567.895	-1,234,567.895
+ja	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+ja	percent	0	0%
+ja	percent	-1	-100%
+ja	percent	1234.5	123,450%
+ja	percent	-1234567.895	-123,456,789.5%
+ja	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+ja	symbol CNY	0	元 0.00
+ja	symbol CNY	-1	-元 1.00
+ja	symbol CNY	1234.5	元 1,234.50
+ja	symbol CNY	-1234567.895	-元 1,234,567.90
+ja	symbol CNY	99999999999999999999.995	元 100,000,000,000,000,000,000.00
+ja	narrow CNY	0	￥0.00
+ja	narrow CNY	-1	-￥1.00
+ja	narrow CNY	1234.5	￥1,234.50
+ja	narrow CNY	-1234567.895	-￥1,234,567.90
+ja	narrow CNY	99999999999999999999.995	￥100,000,000,000,000,000,000.00
+ja	code CNY	0	CNY 0.00
+ja	code CNY	-1	-CNY 1.00
+ja	code CNY	1234.5	CNY 1,234.50
+ja	code CNY	-1234567.895	-CNY 1,234,567.90
+ja	code CNY	99999999999999999999.995	CNY 100,000,000,000,000,000,000.00
+ja	accounting CNY	0	元 0.00
+ja	accounting CNY	-1	(元 1.00)
+ja	accounting CNY	1234.5	元 1,234.50
+ja	accounting CNY	-1234567.895	(元 1,234,567.90)
+ja	accounting CNY	99999999999999999999.995	元 100,000,000,000,000,000,000.00
+ja	symbol EUR	0	€0.00
+ja	symbol EUR	-1	-€1.00
+ja	symbol EUR	1234.5	€1,234.50
+ja	symbol EUR	-1234567.895	-€1,234,567.90
+ja	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ja	narrow EUR	0	€0.00
+ja	narrow EUR	-1	-€1.00
+ja	narrow EUR	1234.5	€1,234.50
+ja	narrow EUR	-1234567.895	-€1,234,567.90
+ja	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ja	code EUR	0	EUR 0.00
+ja	code EUR	-1	-EUR 1.00
+ja	code EUR	1234.5	EUR 1,234.50
+ja	code EUR	-1234567.895	-EUR 1,234,567.90
+ja	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+ja	accounting EUR	0	€0.00
+ja	accounting EUR	-1	(€1.00)
+ja	accounting EUR	1234.5	€1,234.50
+ja	accounting EUR	-1234567.895	(€1,234,567.90)
+ja	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ko	number	0	0
+ko	number	-1	-1
+ko	number	1234.5	1,234.5
+ko	number	-1234567.895	-1,234,567.895
+ko	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+ko	percent	0	0%
+ko	percent	-1	-100%
+ko	percent	1234.5	123,450%
+ko	percent	-1234567.895	-123,456,789.5%
+ko	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+ko	symbol KWD	0	KWD 0.00
+ko	symbol KWD	-1	-KWD 1.00
+ko	symbol KWD	1234.5	KWD 1,234.50
+ko	symbol KWD	-1234567.895	-KWD 1,234,567.90
+ko	symbol KWD	99999999999999999999.995	KWD 100,000,000,000,000,000,000.00
+ko	narrow KWD	0	KWD 0.00
+ko	narrow KWD	-1	-KWD 1.00
+ko	narrow KWD	1234.5	KWD 1,234.50
+ko	narrow KWD	-1234567.895	-KWD 1,234,567.90
+ko	narrow KWD	99999999999999999999.995	KWD 100,000,000,000,000,000,000.00
+ko	code KWD	0	KWD 0.00
+ko	code KWD	-1	-KWD 1.00
+ko	code KWD	1234.5	KWD 1,234.50
+ko	code KWD	-1234567.895	-KWD 1,234,567.90
+ko	code KWD	99999999999999999999.995	KWD 100,000,000,000,000,000,000.00
+ko	accounting KWD	0	KWD 0.00
+ko	accounting KWD	-1	(KWD 1.00)
+ko	accounting KWD	1234.5	KWD 1,234.50
+ko	accounting KWD	-1234567.895	(KWD 1,234,567.90)
+ko	accounting KWD	99999999999999999999.995	KWD 100,000,000,000,000,000,000.00
+ko	symbol EUR	0	€0.00
+ko	symbol EUR	-1	-€1.00
+ko	symbol EUR	1234.5	€1,234.50
+ko	symbol EUR	-1234567.895	-€1,234,567.90
+ko	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ko	narrow EUR	0	€0.00
+ko	narrow EUR	-1	-€1.00
+ko	narrow EUR	1234.5	€1,234.50
+ko	narrow EUR	-1234567.895	-€1,234,567.90
+ko	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ko	code EUR	0	EUR 0.00
+ko	code EUR	-1	-EUR 1.00
+ko	code EUR	1234.5	EUR 1,234.50
+ko	code EUR	-1234567.895	-EUR 1,234,567.90
+ko	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+ko	accounting EUR	0	€0.00
+ko	accounting EUR	-1	(€1.00)
+ko	accounting EUR	1234.5	€1,234.50
+ko	accounting EUR	-1234567.895	(€1,234,567.90)
+ko	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+lt	number	0	0
+lt	number	-1	−1
+lt	number	1234.5	1 234,5
+lt	number	-1234567.895	−1 234 567,895
+lt	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+lt	percent	0	0 %
+lt	percent	-1	−100 %
+lt	percent	1234.5	123 450 %
+lt	percent	-1234567.895	−123 456 789,5 %
+lt	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+lt	symbol PLN	0	0,00 PLN
+lt	symbol PLN	-1	−1,00 PLN
+lt	symbol PLN	1234.5	1 234,50 PLN
+lt	symbol PLN	-1234567.895	−1 234 567,90 PLN
+lt	symbol PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+lt	narrow PLN	0	0,00 zl
+lt	narrow PLN	-1	−1,00 zl
+lt	narrow PLN	1234.5	1 234,50 zl
+lt	narrow PLN	-1234567.895	−1 234 567,90 zl
+lt	narrow PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 zl
+lt	code PLN	0	0,00 PLN
+lt	code PLN	-1	−1,00 PLN
+lt	code PLN	1234.5	1 234,50 PLN
+lt	code PLN	-1234567.895	−1 234 567,90 PLN
+lt	code PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+lt	accounting PLN	0	0,00 PLN
+lt	accounting PLN	-1	−1,00 PLN
+lt	accounting PLN	1234.5	1 234,50 PLN
+lt	accounting PLN	-1234567.895	−1 234 567,90 PLN
+lt	accounting PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+lt	symbol EUR	0	0,00 €
+lt	symbol EUR	-1	−1,00 €
+lt	symbol EUR	1234.5	1 234,50 €
+lt	symbol EUR	-1234567.895	−1 234 567,90 €
+lt	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+lt	narrow EUR	0	0,00 €
+lt	narrow EUR	-1	−1,00 €
+lt	narrow EUR	1234.5	1 234,50 €
+lt	narrow EUR	-1234567.895	−1 234 567,90 €
+lt	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+lt	code EUR	0	0,00 EUR
+lt	code EUR	-1	−1,00 EUR
+lt	code EUR	1234.5	1 234,50 EUR
+lt	code EUR	-1234567.895	−1 234 567,90 EUR
+lt	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+lt	accounting EUR	0	0,00 €
+lt	accounting EUR	-1	−1,00 €
+lt	accounting EUR	1234.5	1 234,50 €
+lt	accounting EUR	-1234567.895	−1 234 567,90 €
+lt	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+lv	number	0	0
+lv	number	-1	-1
+lv	number	1234.5	1234,5
+lv	number	-1234567.895	-1 234 567,895
+lv	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+lv	percent	0	0%
+lv	percent	-1	-100%
+lv	percent	1234.5	123 450%
+lv	percent	-1234567.895	-123 456 789,5%
+lv	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+lv	symbol BRL	0	0,00 R$
+lv	symbol BRL	-1	-1,00 R$
+lv	symbol BRL	1234.5	1234,50 R$
+lv	symbol BRL	-1234567.895	-1 234 567,90 R$
+lv	symbol BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+lv	narrow BRL	0	0,00 R$
+lv	narrow BRL	-1	-1,00 R$
+lv	narrow BRL	1234.5	1234,50 R$
+lv	narrow BRL	-1234567.895	-1 234 567,90 R$
+lv	narrow BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+lv	code BRL	0	0,00 BRL
+lv	code BRL	-1	-1,00 BRL
+lv	code BRL	1234.5	1234,50 BRL
+lv	code BRL	-1234567.895	-1 234 567,90 BRL
+lv	code BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 BRL
+lv	accounting BRL	0	0,00 R$
+lv	accounting BRL	-1	-1,00 R$
+lv	accounting BRL	1234.5	1234,50 R$
+lv	accounting BRL	-1234567.895	-1 234 567,90 R$
+lv	accounting BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+lv	symbol EUR	0	0,00 €
+lv	symbol EUR	-1	-1,00 €
+lv	symbol EUR	1234.5	1234,50 €
+lv	symbol EUR	-1234567.895	-1 234 567,90 €
+lv	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+lv	narrow EUR	0	0,00 €
+lv	narrow EUR	-1	-1,00 €
+lv	narrow EUR	1234.5	1234,50 €
+lv	narrow EUR	-1234567.895	-1 234 567,90 €
+lv	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+lv	code EUR	0	0,00 EUR
+lv	code EUR	-1	-1,00 EUR
+lv	code EUR	1234.5	1234,50 EUR
+lv	code EUR	-1234567.895	-1 234 567,90 EUR
+lv	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+lv	accounting EUR	0	0,00 €
+lv	accounting EUR	-1	-1,00 €
+lv	accounting EUR	1234.5	1234,50 €
+lv	accounting EUR	-1234567.895	-1 234 567,90 €
+lv	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+mk	number	0	0
+mk	number	-1	-1
+mk	number	1234.5	1.234,5
+mk	number	-1234567.895	-1.234.567,895
+mk	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+mk	percent	0	0 %
+mk	percent	-1	-100 %
+mk	percent	1234.5	123.450 %
+mk	percent	-1234567.895	-123.456.789,5 %
+mk	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+mk	symbol XAF	0	0,00 FCFA
+mk	symbol XAF	-1	-1,00 FCFA
+mk	symbol XAF	1234.5	1.234,50 FCFA
+mk	symbol XAF	-1234567.895	-1.234.567,90 FCFA
+mk	symbol XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+mk	narrow XAF	0	0,00 FCFA
+mk	narrow XAF	-1	-1,00 FCFA
+mk	narrow XAF	1234.5	1.234,50 FCFA
+mk	narrow XAF	-1234567.895	-1.234.567,90 FCFA
+mk	narrow XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+mk	code XAF	0	0,00 XAF
+mk	code XAF	-1	-1,00 XAF
+mk	code XAF	1234.5	1.234,50 XAF
+mk	code XAF	-1234567.895	-1.234.567,90 XAF
+mk	code XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 XAF
+mk	accounting XAF	0	0,00 FCFA
+mk	accounting XAF	-1	-1,00 FCFA
+mk	accounting XAF	1234.5	1.234,50 FCFA
+mk	accounting XAF	-1234567.895	-1.234.567,90 FCFA
+mk	accounting XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+mk	symbol EUR	0	0,00 €
+mk	symbol EUR	-1	-1,00 €
+mk	symbol EUR	1234.5	1.234,50 €
+mk	symbol EUR	-1234567.895	-1.234.567,90 €
+mk	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+mk	narrow EUR	0	0,00 €
+mk	narrow EUR	-1	-1,00 €
+mk	narrow EUR	1234.5	1.234,50 €
+mk	narrow EUR	-1234567.895	-1.234.567,90 €
+mk	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+mk	code EUR	0	0,00 EUR
+mk	code EUR	-1	-1,00 EUR
+mk	code EUR	1234.5	1.234,50 EUR
+mk	code EUR	-1234567.895	-1.234.567,90 EUR
+mk	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+mk	accounting EUR	0	0,00 €
+mk	accounting EUR	-1	-1,00 €
+mk	accounting EUR	1234.5	1.234,50 €
+mk	accounting EUR	-1234567.895	-1.234.567,90 €
+mk	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+mr	number	0	०
+mr	number	-1	-१
+mr	number	1234.5	१,२३४.५
+mr	number	-1234567.895	-१२,३४,५६७.८९५
+mr	number	99999999999999999999.995	९,९९,९९,९९,९९,९९,९९,९९,९९,९९९.९९५
+mr	percent	0	०%
+mr	percent	-1	-१००%
+mr	percent	1234.5	१२३,४५०%
+mr	percent	-1234567.895	-१२३,४५६,७८९.५%
+mr	percent	99999999999999999999.995	९,९९९,९९९,९९९,९९९,९९९,९९९,९९९.५%
+mr	symbol SEK	0	SEK ०.००
+mr	symbol SEK	-1	-SEK १.००
+mr	symbol SEK	1234.5	SEK १,२३४.५०
+mr	symbol SEK	-1234567.895	-SEK १,२३४,५६७.९०
+mr	symbol SEK	99999999999999999999.995	SEK १००,०००,०००,०००,०००,०००,०००.००
+mr	narrow SEK	0	kr ०.००
+mr	narrow SEK	-1	-kr १.००
+mr	narrow SEK	1234.5	kr १,२३४.५०
+mr	narrow SEK	-1234567.895	-kr १,२३४,५६७.९०
+mr	narrow SEK	99999999999999999999.995	kr १००,०००,०००,०००,०००,०००,०००.००
+mr	code SEK	0	SEK ०.००
+mr	code SEK	-1	-SEK १.००
+mr	code SEK	1234.5	SEK १,२३४.५०
+mr	code SEK	-1234567.895	-SEK १,२३४,५६७.९०
+mr	code SEK	99999999999999999999.995	SEK १००,०००,०००,०००,०००,०००,०००.००
+mr	accounting SEK	0	SEK ०.००
+mr	accounting SEK	-1	(SEK १.००)
+mr	accounting SEK	1234.5	SEK १,२३४.५०
+mr	accounting SEK	-1234567.895	(SEK १,२३४,५६७.९०)
+mr	accounting SEK	99999999999999999999.995	SEK १००,०००,०००,०००,०००,०००,०००.००
+mr	symbol EUR	0	€०.००
+mr	symbol EUR	-1	-€१.००
+mr	symbol EUR	1234.5	€१,२३४.५०
+mr	symbol EUR	-1234567.895	-€१,२३४,५६७.९०
+mr	symbol EUR	99999999999999999999.995	€१००,०००,०००,०००,०००,०००,०००.००
+mr	narrow EUR	0	€०.००
+mr	narrow EUR	-1	-€१.००
+mr	narrow EUR	1234.5	€१,२३४.५०
+mr	narrow EUR	-1234567.895	-€१,२३४,५६७.९०
+mr	narrow EUR	99999999999999999999.995	€१००,०००,०००,०००,०००,०००,०००.००
+mr	code EUR	0	EUR ०.००
+mr	code EUR	-1	-EUR १.००
+mr	code EUR	1234.5	EUR १,२३४.५०
+mr	code EUR	-1234567.895	-EUR १,२३४,५६७.९०
+mr	code EUR	99999999999999999999.995	EUR १००,०००,०००,०००,०००,०००,०००.००
+mr	accounting EUR	0	€०.००
+mr	accounting EUR	-1	(€१.००)
+mr	accounting EUR	1234.5	€१,२३४.५०
+mr	accounting EUR	-1234567.895	(€१,२३४,५६७.९०)
+mr	accounting EUR	99999999999999999999.995	€१००,०००,०००,०००,०००,०००,०००.००
+mt	number	0	0
+mt	number	-1	-1
+mt	number	1234.5	1,234.5
+mt	number	-1234567.895	-1,234,567.895
+mt	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+mt	percent	0	0%
+mt	percent	-1	-100%
+mt	percent	1234.5	123,450%
+mt	percent	-1234567.895	-123,456,789.5%
+mt	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+mt	symbol EGP	0	EGP 0.00
+mt	symbol EGP	-1	-EGP 1.00
+mt	symbol EGP	1234.5	EGP 1,234.50
+mt	symbol EGP	-1234567.895	-EGP 1,234,567.90
+mt	symbol EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+mt	narrow EGP	0	E£0.00
+mt	narrow EGP	-1	-E£1.00
+mt	narrow EGP	1234.5	E£1,234.50
+mt	narrow EGP	-1234567.895	-E£1,234,567.90
+mt	narrow EGP	99999999999999999999.995	E£100,000,000,000,000,000,000.00
+mt	code EGP	0	EGP 0.00
+mt	code EGP	-1	-EGP 1.00
+mt	code EGP	1234.5	EGP 1,234.50
+mt	code EGP	-1234567.895	-EGP 1,234,567.90
+mt	code EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+mt	accounting EGP	0	EGP 0.00
+mt	accounting EGP	-1	-EGP 1.00
+mt	accounting EGP	1234.5	EGP 1,234.50
+mt	accounting EGP	-1234567.895	-EGP 1,234,567.90
+mt	accounting EGP	99999999999999999999.995	EGP 100,000,000,000,000,000,000.00
+mt	symbol EUR	0	€0.00
+mt	symbol EUR	-1	-€1.00
+mt	symbol EUR	1234.5	€1,234.50
+mt	symbol EUR	-1234567.895	-€1,234,567.90
+mt	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+mt	narrow EUR	0	€0.00
+mt	narrow EUR	-1	-€1.00
+mt	narrow EUR	1234.5	€1,234.50
+mt	narrow EUR	-1234567.895	-€1,234,567.90
+mt	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+mt	code EUR	0	EUR 0.00
+mt	code EUR	-1	-EUR 1.00
+mt	code EUR	1234.5	EUR 1,234.50
+mt	code EUR	-1234567.895	-EUR 1,234,567.90
+mt	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+mt	accounting EUR	0	€0.00
+mt	accounting EUR	-1	-€1.00
+mt	accounting EUR	1234.5	€1,234.50
+mt	accounting EUR	-1234567.895	-€1,234,567.90
+mt	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+my	number	0	၀
+my	number	-1	-၁
+my	number	1234.5	၁,၂၃၄.၅
+my	number	-1234567.895	-၁,၂၃၄,၅၆၇.၈၉၅
+my	number	99999999999999999999.995	၉၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉.၉၉၅
+my	percent	0	၀%
+my	percent	-1	-၁၀၀%
+my	percent	1234.5	၁၂၃,၄၅၀%
+my	percent	-1234567.895	-၁၂၃,၄၅၆,၇၈၉.၅%
+my	percent	99999999999999999999.995	၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉,၉၉၉.၅%
+my	symbol USD	0	၀.၀၀ US$
+my	symbol USD	-1	-၁.၀၀ US$
+my	symbol USD	1234.5	၁,၂၃၄.၅၀ US$
+my	symbol USD	-1234567.895	-၁,၂၃၄,၅၆၇.၉၀ US$
+my	symbol USD	99999999999999999999.995	၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀ US$
+my	narrow USD	0	၀.၀၀ $
+my	narrow USD	-1	-၁.၀၀ $
+my	narrow USD	1234.5	၁,၂၃၄.၅၀ $
+my	narrow USD	-1234567.895	-၁,၂၃၄,၅၆၇.၉၀ $
+my	narrow USD	99999999999999999999.995	၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀ $
+my	code USD	0	၀.၀၀ USD
+my	code USD	-1	-၁.၀၀ USD
+my	code USD	1234.5	၁,၂၃၄.၅၀ USD
+my	code USD	-1234567.895	-၁,၂၃၄,၅၆၇.၉၀ USD
+my	code USD	99999999999999999999.995	၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀ USD
+my	accounting USD	0	US$ ၀.၀၀
+my	accounting USD	-1	-US$ ၁.၀၀
+my	accounting USD	1234.5	US$ ၁,၂၃၄.၅၀
+my	accounting USD	-1234567.895	-US$ ၁,၂၃၄,၅၆၇.၉၀
+my	accounting USD	99999999999999999999.995	US$ ၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀
+my	symbol EUR	0	၀.၀၀ €
+my	symbol EUR	-1	-၁.၀၀ €
+my	symbol EUR	1234.5	၁,၂၃၄.၅၀ €
+my	symbol EUR	-1234567.895	-၁,၂၃၄,၅၆၇.၉၀ €
+my	symbol EUR	99999999999999999999.995	၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀ €
+my	narrow EUR	0	၀.၀၀ €
+my	narrow EUR	-1	-၁.၀၀ €
+my	narrow EUR	1234.5	၁,၂၃၄.၅၀ €
+my	narrow EUR	-1234567.895	-၁,၂၃၄,၅၆၇.၉၀ €
+my	narrow EUR	99999999999999999999.995	၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀ €
+my	code EUR	0	၀.၀၀ EUR
+my	code EUR	-1	-၁.၀၀ EUR
+my	code EUR	1234.5	၁,၂၃၄.၅၀ EUR
+my	code EUR	-1234567.895	-၁,၂၃၄,၅၆၇.၉၀ EUR
+my	code EUR	99999999999999999999.995	၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀ EUR
+my	accounting EUR	0	€ ၀.၀၀
+my	accounting EUR	-1	-€ ၁.၀၀
+my	accounting EUR	1234.5	€ ၁,၂၃၄.၅၀
+my	accounting EUR	-1234567.895	-€ ၁,၂၃၄,၅၆၇.၉၀
+my	accounting EUR	99999999999999999999.995	€ ၁၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀,၀၀၀.၀၀
+nb	number	0	0
+nb	number	-1	−1
+nb	number	1234.5	1 234,5
+nb	number	-1234567.895	−1 234 567,895
+nb	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+nb	percent	0	0 %
+nb	percent	-1	−100 %
+nb	percent	1234.5	123 450 %
+nb	percent	-1234567.895	−123 456 789,5 %
+nb	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+nb	symbol EUR	0	0,00 €
+nb	symbol EUR	-1	−1,00 €
+nb	symbol EUR	1234.5	1 234,50 €
+nb	symbol EUR	-1234567.895	−1 234 567,90 €
+nb	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+nb	narrow EUR	0	0,00 €
+nb	narrow EUR	-1	−1,00 €
+nb	narrow EUR	1234.5	1 234,50 €
+nb	narrow EUR	-1234567.895	−1 234 567,90 €
+nb	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+nb	code EUR	0	0,00 EUR
+nb	code EUR	-1	−1,00 EUR
+nb	code EUR	1234.5	1 234,50 EUR
+nb	code EUR	-1234567.895	−1 234 567,90 EUR
+nb	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+nb	accounting EUR	0	€ 0,00
+nb	accounting EUR	-1	(€ 1,00)
+nb	accounting EUR	1234.5	€ 1 234,50
+nb	accounting EUR	-1234567.895	(€ 1 234 567,90)
+nb	accounting EUR	99999999999999999999.995	€ 100 000 000 000 000 000 000,00
+nb	symbol EUR	0	0,00 €
+nb	symbol EUR	-1	−1,00 €
+nb	symbol EUR	1234.5	1 234,50 €
+nb	symbol EUR	-1234567.895	−1 234 567,90 €
+nb	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+nb	narrow EUR	0	0,00 €
+nb	narrow EUR	-1	−1,00 €
+nb	narrow EUR	1234.5	1 234,50 €
+nb	narrow EUR	-1234567.895	−1 234 567,90 €
+nb	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+nb	code EUR	0	0,00 EUR
+nb	code EUR	-1	−1,00 EUR
+nb	code EUR	1234.5	1 234,50 EUR
+nb	code EUR	-1234567.895	−1 234 567,90 EUR
+nb	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+nb	accounting EUR	0	€ 0,00
+nb	accounting EUR	-1	(€ 1,00)
+nb	accounting EUR	1234.5	€ 1 234,50
+nb	accounting EUR	-1234567.895	(€ 1 234 567,90)
+nb	accounting EUR	99999999999999999999.995	€ 100 000 000 000 000 000 000,00
+ne	number	0	०
+ne	number	-1	-१
+ne	number	1234.5	१,२३४.५
+ne	number	-1234567.895	-१२,३४,५६७.८९५
+ne	number	99999999999999999999.995	९,९९,९९,९९,९९,९९,९९,९९,९९,९९९.९९५
+ne	percent	0	०%
+ne	percent	-1	-१००%
+ne	percent	1234.5	१,२३,४५०%
+ne	percent	-1234567.895	-१२,३४,५६,७८९.५%
+ne	percent	99999999999999999999.995	९,९९,९९,९९,९९,९९,९९,९९,९९,९९,९९९.५%
+ne	symbol JPY	0	JP¥ ०.००
+ne	symbol JPY	-1	-JP¥ १.००
+ne	symbol JPY	1234.5	JP¥ १,२३४.५०
+ne	symbol JPY	-1234567.895	-JP¥ १२,३४,५६७.९०
+ne	symbol JPY	99999999999999999999.995	JP¥ १०,००,००,००,००,००,००,००,००,०००.००
+ne	narrow JPY	0	¥ ०.००
+ne	narrow JPY	-1	-¥ १.००
+ne	narrow JPY	1234.5	¥ १,२३४.५०
+ne	narrow JPY	-1234567.895	-¥ १२,३४,५६७.९०
+ne	narrow JPY	99999999999999999999.995	¥ १०,००,००,००,००,००,००,००,००,०००.००
+ne	code JPY	0	JPY ०.००
+ne	code JPY	-1	-JPY १.००
+ne	code JPY	1234.5	JPY १,२३४.५०
+ne	code JPY	-1234567.895	-JPY १२,३४,५६७.९०
+ne	code JPY	99999999999999999999.995	JPY १०,००,००,००,००,००,००,००,००,०००.००
+ne	accounting JPY	0	JP¥ ०.००
+ne	accounting JPY	-1	-JP¥ १.००
+ne	accounting JPY	1234.5	JP¥ १,२३४.५०
+ne	accounting JPY	-1234567.895	-JP¥ १२,३४,५६७.९०
+ne	accounting JPY	99999999999999999999.995	JP¥ १०,००,००,००,००,००,००,००,००,०००.००
+ne	symbol EUR	0	€ ०.००
+ne	symbol EUR	-1	-€ १.००
+ne	symbol EUR	1234.5	€ १,२३४.५०
+ne	symbol EUR	-1234567.895	-€ १२,३४,५६७.९०
+ne	symbol EUR	99999999999999999999.995	€ १०,००,००,००,००,००,००,००,००,०००.००
+ne	narrow EUR	0	€ ०.००
+ne	narrow EUR	-1	-€ १.००
+ne	narrow EUR	1234.5	€ १,२३४.५०
+ne	narrow EUR	-1234567.895	-€ १२,३४,५६७.९०
+ne	narrow EUR	99999999999999999999.995	€ १०,००,००,००,००,००,००,००,००,०००.००
+ne	code EUR	0	EUR ०.००
+ne	code EUR	-1	-EUR १.००
+ne	code EUR	1234.5	EUR १,२३४.५०
+ne	code EUR	-1234567.895	-EUR १२,३४,५६७.९०
+ne	code EUR	99999999999999999999.995	EUR १०,००,००,००,००,००,००,००,००,०००.००
+ne	accounting EUR	0	€ ०.००
+ne	accounting EUR	-1	-€ १.००
+ne	accounting EUR	1234.5	€ १,२३४.५०
+ne	accounting EUR	-1234567.895	-€ १२,३४,५६७.९०
+ne	accounting EUR	99999999999999999999.995	€ १०,००,००,००,००,००,००,००,००,०००.००
+nl	number	0	0
+nl	number	-1	-1
+nl	number	1234.5	1.234,5
+nl	number	-1234567.895	-1.234.567,895
+nl	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+nl	percent	0	0%
+nl	percent	-1	-100%
+nl	percent	1234.5	123.450%
+nl	percent	-1234567.895	-123.456.789,5%
+nl	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+nl	symbol CHF	0	CHF 0,00
+nl	symbol CHF	-1	CHF -1,00
+nl	symbol CHF	1234.5	CHF 1.234,50
+nl	symbol CHF	-1234567.895	CHF -1.234.567,90
+nl	symbol CHF	99999999999999999999.995	CHF 100.000.000.000.000.000.000,00
+nl	narrow CHF	0	CHF 0,00
+nl	narrow CHF	-1	CHF -1,00
+nl	narrow CHF	1234.5	CHF 1.234,50
+nl	narrow CHF	-1234567.895	CHF -1.234.567,90
+nl	narrow CHF	99999999999999999999.995	CHF 100.000.000.000.000.000.000,00
+nl	code CHF	0	CHF 0,00
+nl	code CHF	-1	CHF -1,00
+nl	code CHF	1234.5	CHF 1.234,50
+nl	code CHF	-1234567.895	CHF -1.234.567,90
+nl	code CHF	99999999999999999999.995	CHF 100.000.000.000.000.000.000,00
+nl	accounting CHF	0	CHF 0,00
+nl	accounting CHF	-1	(CHF 1,00)
+nl	accounting CHF	1234.5	CHF 1.234,50
+nl	accounting CHF	-1234567.895	(CHF 1.234.567,90)
+nl	accounting CHF	99999999999999999999.995	CHF 100.000.000.000.000.000.000,00
+nl	symbol EUR	0	€ 0,00
+nl	symbol EUR	-1	€ -1,00
+nl	symbol EUR	1234.5	€ 1.234,50
+nl	symbol EUR	-1234567.895	€ -1.234.567,90
+nl	symbol EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+nl	narrow EUR	0	€ 0,00
+nl	narrow EUR	-1	€ -1,00
+nl	narrow EUR	1234.5	€ 1.234,50
+nl	narrow EUR	-1234567.895	€ -1.234.567,90
+nl	narrow EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+nl	code EUR	0	EUR 0,00
+nl	code EUR	-1	EUR -1,00
+nl	code EUR	1234.5	EUR 1.234,50
+nl	code EUR	-1234567.895	EUR -1.234.567,90
+nl	code EUR	99999999999999999999.995	EUR 100.000.000.000.000.000.000,00
+nl	accounting EUR	0	€ 0,00
+nl	accounting EUR	-1	(€ 1,00)
+nl	accounting EUR	1234.5	€ 1.234,50
+nl	accounting EUR	-1234567.895	(€ 1.234.567,90)
+nl	accounting EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+pl	number	0	0
+pl	number	-1	-1
+pl	number	1234.5	1234,5
+pl	number	-1234567.895	-1 234 567,895
+pl	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+pl	percent	0	0%
+pl	percent	-1	-100%
+pl	percent	1234.5	123 450%
+pl	percent	-1234567.895	-123 456 789,5%
+pl	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+pl	symbol INR	0	0,00 INR
+pl	symbol INR	-1	-1,00 INR
+pl	symbol INR	1234.5	1234,50 INR
+pl	symbol INR	-1234567.895	-1 234 567,90 INR
+pl	symbol INR	99999999999999999999.995	100 000 000 000 000 000 000,00 INR
+pl	narrow INR	0	0,00 ₹
+pl	narrow INR	-1	-1,00 ₹
+pl	narrow INR	1234.5	1234,50 ₹
+pl	narrow INR	-1234567.895	-1 234 567,90 ₹
+pl	narrow INR	99999999999999999999.995	100 000 000 000 000 000 000,00 ₹
+pl	code INR	0	0,00 INR
+pl	code INR	-1	-1,00 INR
+pl	code INR	1234.5	1234,50 INR
+pl	code INR	-1234567.895	-1 234 567,90 INR
+pl	code INR	99999999999999999999.995	100 000 000 000 000 000 000,00 INR
+pl	accounting INR	0	0,00 INR
+pl	accounting INR	-1	(1,00 INR)
+pl	accounting INR	1234.5	1234,50 INR
+pl	accounting INR	-1234567.895	(1 234 567,90 INR)
+pl	accounting INR	99999999999999999999.995	100 000 000 000 000 000 000,00 INR
+pl	symbol EUR	0	0,00 €
+pl	symbol EUR	-1	-1,00 €
+pl	symbol EUR	1234.5	1234,50 €
+pl	symbol EUR	-1234567.895	-1 234 567,90 €
+pl	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+pl	narrow EUR	0	0,00 €
+pl	narrow EUR	-1	-1,00 €
+pl	narrow EUR	1234.5	1234,50 €
+pl	narrow EUR	-1234567.895	-1 234 567,90 €
+pl	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+pl	code EUR	0	0,00 EUR
+pl	code EUR	-1	-1,00 EUR
+pl	code EUR	1234.5	1234,50 EUR
+pl	code EUR	-1234567.895	-1 234 567,90 EUR
+pl	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+pl	accounting EUR	0	0,00 €
+pl	accounting EUR	-1	(1,00 €)
+pl	accounting EUR	1234.5	1234,50 €
+pl	accounting EUR	-1234567.895	(1 234 567,90 €)
+pl	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+pt	number	0	0
+pt	number	-1	-1
+pt	number	1234.5	1.234,5
+pt	number	-1234567.895	-1.234.567,895
+pt	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+pt	percent	0	0%
+pt	percent	-1	-100%
+pt	percent	1234.5	123.450%
+pt	percent	-1234567.895	-123.456.789,5%
+pt	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+pt	symbol GBP	0	£ 0,00
+pt	symbol GBP	-1	-£ 1,00
+pt	symbol GBP	1234.5	£ 1.234,50
+pt	symbol GBP	-1234567.895	-£ 1.234.567,90
+pt	symbol GBP	99999999999999999999.995	£ 100.000.000.000.000.000.000,00
+pt	narrow GBP	0	£ 0,00
+pt	narrow GBP	-1	-£ 1,00
+pt	narrow GBP	1234.5	£ 1.234,50
+pt	narrow GBP	-1234567.895	-£ 1.234.567,90
+pt	narrow GBP	99999999999999999999.995	£ 100.000.000.000.000.000.000,00
+pt	code GBP	0	GBP 0,00
+pt	code GBP	-1	-GBP 1,00
+pt	code GBP	1234.5	GBP 1.234,50
+pt	code GBP	-1234567.895	-GBP 1.234.567,90
+pt	code GBP	99999999999999999999.995	GBP 100.000.000.000.000.000.000,00
+pt	accounting GBP	0	£ 0,00
+pt	accounting GBP	-1	-£ 1,00
+pt	accounting GBP	1234.5	£ 1.234,50
+pt	accounting GBP	-1234567.895	-£ 1.234.567,90
+pt	accounting GBP	99999999999999999999.995	£ 100.000.000.000.000.000.000,00
+pt	symbol EUR	0	€ 0,00
+pt	symbol EUR	-1	-€ 1,00
+pt	symbol EUR	1234.5	€ 1.234,50
+pt	symbol EUR	-1234567.895	-€ 1.234.567,90
+pt	symbol EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+pt	narrow EUR	0	€ 0,00
+pt	narrow EUR	-1	-€ 1,00
+pt	narrow EUR	1234.5	€ 1.234,50
+pt	narrow EUR	-1234567.895	-€ 1.234.567,90
+pt	narrow EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+pt	code EUR	0	EUR 0,00
+pt	code EUR	-1	-EUR 1,00
+pt	code EUR	1234.5	EUR 1.234,50
+pt	code EUR	-1234567.895	-EUR 1.234.567,90
+pt	code EUR	99999999999999999999.995	EUR 100.000.000.000.000.000.000,00
+pt	accounting EUR	0	€ 0,00
+pt	accounting EUR	-1	-€ 1,00
+pt	accounting EUR	1234.5	€ 1.234,50
+pt	accounting EUR	-1234567.895	-€ 1.234.567,90
+pt	accounting EUR	99999999999999999999.995	€ 100.000.000.000.000.000.000,00
+pt-PT	number	0	0
+pt-PT	number	-1	-1
+pt-PT	number	1234.5	1234,5
+pt-PT	number	-1234567.895	-1 234 567,895
+pt-PT	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+pt-PT	percent	0	0%
+pt-PT	percent	-1	-100%
+pt-PT	percent	1234.5	123 450%
+pt-PT	percent	-1234567.895	-123 456 789,5%
+pt-PT	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+pt-PT	symbol CNY	0	0,00 CN¥
+pt-PT	symbol CNY	-1	-1,00 CN¥
+pt-PT	symbol CNY	1234.5	1234,50 CN¥
+pt-PT	symbol CNY	-1234567.895	-1 234 567,90 CN¥
+pt-PT	symbol CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 CN¥
+pt-PT	narrow CNY	0	0,00 ¥
+pt-PT	narrow CNY	-1	-1,00 ¥
+pt-PT	narrow CNY	1234.5	1234,50 ¥
+pt-PT	narrow CNY	-1234567.895	-1 234 567,90 ¥
+pt-PT	narrow CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 ¥
+pt-PT	code CNY	0	0,00 CNY
+pt-PT	code CNY	-1	-1,00 CNY
+pt-PT	code CNY	1234.5	1234,50 CNY
+pt-PT	code CNY	-1234567.895	-1 234 567,90 CNY
+pt-PT	code CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 CNY
+pt-PT	accounting CNY	0	0,00 CN¥
+pt-PT	accounting CNY	-1	(1,00 CN¥)
+pt-PT	accounting CNY	1234.5	1234,50 CN¥
+pt-PT	accounting CNY	-1234567.895	(1 234 567,90 CN¥)
+pt-PT	accounting CNY	99999999999999999999.995	100 000 000 000 000 000 000,00 CN¥
+pt-PT	symbol EUR	0	0,00 €
+pt-PT	symbol EUR	-1	-1,00 €
+pt-PT	symbol EUR	1234.5	1234,50 €
+pt-PT	symbol EUR	-1234567.895	-1 234 567,90 €
+pt-PT	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+pt-PT	narrow EUR	0	0,00 €
+pt-PT	narrow EUR	-1	-1,00 €
+pt-PT	narrow EUR	1234.5	1234,50 €
+pt-PT	narrow EUR	-1234567.895	-1 234 567,90 €
+pt-PT	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+pt-PT	code EUR	0	0,00 EUR
+pt-PT	code EUR	-1	-1,00 EUR
+pt-PT	code EUR	1234.5	1234,50 EUR
+pt-PT	code EUR	-1234567.895	-1 234 567,90 EUR
+pt-PT	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+pt-PT	accounting EUR	0	0,00 €
+pt-PT	accounting EUR	-1	(1,00 €)
+pt-PT	accounting EUR	1234.5	1234,50 €
+pt-PT	accounting EUR	-1234567.895	(1 234 567,90 €)
+pt-PT	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+ro	number	0	0
+ro	number	-1	-1
+ro	number	1234.5	1.234,5
+ro	number	-1234567.895	-1.234.567,895
+ro	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+ro	percent	0	0 %
+ro	percent	-1	-100 %
+ro	percent	1234.5	123.450 %
+ro	percent	-1234567.895	-123.456.789,5 %
+ro	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+ro	symbol KWD	0	0,00 KWD
+ro	symbol KWD	-1	-1,00 KWD
+ro	symbol KWD	1234.5	1.234,50 KWD
+ro	symbol KWD	-1234567.895	-1.234.567,90 KWD
+ro	symbol KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+ro	narrow KWD	0	0,00 KWD
+ro	narrow KWD	-1	-1,00 KWD
+ro	narrow KWD	1234.5	1.234,50 KWD
+ro	narrow KWD	-1234567.895	-1.234.567,90 KWD
+ro	narrow KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+ro	code KWD	0	0,00 KWD
+ro	code KWD	-1	-1,00 KWD
+ro	code KWD	1234.5	1.234,50 KWD
+ro	code KWD	-1234567.895	-1.234.567,90 KWD
+ro	code KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+ro	accounting KWD	0	0,00 KWD
+ro	accounting KWD	-1	(1,00 KWD)
+ro	accounting KWD	1234.5	1.234,50 KWD
+ro	accounting KWD	-1234567.895	(1.234.567,90 KWD)
+ro	accounting KWD	99999999999999999999.995	100.000.000.000.000.000.000,00 KWD
+ro	symbol EUR	0	0,00 EUR
+ro	symbol EUR	-1	-1,00 EUR
+ro	symbol EUR	1234.5	1.234,50 EUR
+ro	symbol EUR	-1234567.895	-1.234.567,90 EUR
+ro	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+ro	narrow EUR	0	0,00 €
+ro	narrow EUR	-1	-1,00 €
+ro	narrow EUR	1234.5	1.234,50 €
+ro	narrow EUR	-1234567.895	-1.234.567,90 €
+ro	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+ro	code EUR	0	0,00 EUR
+ro	code EUR	-1	-1,00 EUR
+ro	code EUR	1234.5	1.234,50 EUR
+ro	code EUR	-1234567.895	-1.234.567,90 EUR
+ro	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+ro	accounting EUR	0	0,00 EUR
+ro	accounting EUR	-1	(1,00 EUR)
+ro	accounting EUR	1234.5	1.234,50 EUR
+ro	accounting EUR	-1234567.895	(1.234.567,90 EUR)
+ro	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+ru	number	0	0
+ru	number	-1	-1
+ru	number	1234.5	1 234,5
+ru	number	-1234567.895	-1 234 567,895
+ru	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+ru	percent	0	0 %
+ru	percent	-1	-100 %
+ru	percent	1234.5	123 450 %
+ru	percent	-1234567.895	-123 456 789,5 %
+ru	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+ru	symbol PLN	0	0,00 PLN
+ru	symbol PLN	-1	-1,00 PLN
+ru	symbol PLN	1234.5	1 234,50 PLN
+ru	symbol PLN	-1234567.895	-1 234 567,90 PLN
+ru	symbol PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+ru	narrow PLN	0	0,00 zł
+ru	narrow PLN	-1	-1,00 zł
+ru	narrow PLN	1234.5	1 234,50 zł
+ru	narrow PLN	-1234567.895	-1 234 567,90 zł
+ru	narrow PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 zł
+ru	code PLN	0	0,00 PLN
+ru	code PLN	-1	-1,00 PLN
+ru	code PLN	1234.5	1 234,50 PLN
+ru	code PLN	-1234567.895	-1 234 567,90 PLN
+ru	code PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+ru	accounting PLN	0	0,00 PLN
+ru	accounting PLN	-1	-1,00 PLN
+ru	accounting PLN	1234.5	1 234,50 PLN
+ru	accounting PLN	-1234567.895	-1 234 567,90 PLN
+ru	accounting PLN	99999999999999999999.995	100 000 000 000 000 000 000,00 PLN
+ru	symbol EUR	0	0,00 €
+ru	symbol EUR	-1	-1,00 €
+ru	symbol EUR	1234.5	1 234,50 €
+ru	symbol EUR	-1234567.895	-1 234 567,90 €
+ru	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+ru	narrow EUR	0	0,00 €
+ru	narrow EUR	-1	-1,00 €
+ru	narrow EUR	1234.5	1 234,50 €
+ru	narrow EUR	-1234567.895	-1 234 567,90 €
+ru	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+ru	code EUR	0	0,00 EUR
+ru	code EUR	-1	-1,00 EUR
+ru	code EUR	1234.5	1 234,50 EUR
+ru	code EUR	-1234567.895	-1 234 567,90 EUR
+ru	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+ru	accounting EUR	0	0,00 €
+ru	accounting EUR	-1	-1,00 €
+ru	accounting EUR	1234.5	1 234,50 €
+ru	accounting EUR	-1234567.895	-1 234 567,90 €
+ru	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sk	number	0	0
+sk	number	-1	-1
+sk	number	1234.5	1 234,5
+sk	number	-1234567.895	-1 234 567,895
+sk	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+sk	percent	0	0 %
+sk	percent	-1	-100 %
+sk	percent	1234.5	123 450 %
+sk	percent	-1234567.895	-123 456 789,5 %
+sk	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+sk	symbol BRL	0	0,00 BRL
+sk	symbol BRL	-1	-1,00 BRL
+sk	symbol BRL	1234.5	1 234,50 BRL
+sk	symbol BRL	-1234567.895	-1 234 567,90 BRL
+sk	symbol BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 BRL
+sk	narrow BRL	0	0,00 R$
+sk	narrow BRL	-1	-1,00 R$
+sk	narrow BRL	1234.5	1 234,50 R$
+sk	narrow BRL	-1234567.895	-1 234 567,90 R$
+sk	narrow BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 R$
+sk	code BRL	0	0,00 BRL
+sk	code BRL	-1	-1,00 BRL
+sk	code BRL	1234.5	1 234,50 BRL
+sk	code BRL	-1234567.895	-1 234 567,90 BRL
+sk	code BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 BRL
+sk	accounting BRL	0	0,00 BRL
+sk	accounting BRL	-1	(1,00 BRL)
+sk	accounting BRL	1234.5	1 234,50 BRL
+sk	accounting BRL	-1234567.895	(1 234 567,90 BRL)
+sk	accounting BRL	99999999999999999999.995	100 000 000 000 000 000 000,00 BRL
+sk	symbol EUR	0	0,00 €
+sk	symbol EUR	-1	-1,00 €
+sk	symbol EUR	1234.5	1 234,50 €
+sk	symbol EUR	-1234567.895	-1 234 567,90 €
+sk	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sk	narrow EUR	0	0,00 €
+sk	narrow EUR	-1	-1,00 €
+sk	narrow EUR	1234.5	1 234,50 €
+sk	narrow EUR	-1234567.895	-1 234 567,90 €
+sk	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sk	code EUR	0	0,00 EUR
+sk	code EUR	-1	-1,00 EUR
+sk	code EUR	1234.5	1 234,50 EUR
+sk	code EUR	-1234567.895	-1 234 567,90 EUR
+sk	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+sk	accounting EUR	0	0,00 €
+sk	accounting EUR	-1	(1,00 €)
+sk	accounting EUR	1234.5	1 234,50 €
+sk	accounting EUR	-1234567.895	(1 234 567,90 €)
+sk	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sl	number	0	0
+sl	number	-1	−1
+sl	number	1234.5	1234,5
+sl	number	-1234567.895	−1.234.567,895
+sl	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+sl	percent	0	0 %
+sl	percent	-1	−100 %
+sl	percent	1234.5	123.450 %
+sl	percent	-1234567.895	−123.456.789,5 %
+sl	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5 %
+sl	symbol XAF	0	0,00 FCFA
+sl	symbol XAF	-1	−1,00 FCFA
+sl	symbol XAF	1234.5	1234,50 FCFA
+sl	symbol XAF	-1234567.895	−1.234.567,90 FCFA
+sl	symbol XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+sl	narrow XAF	0	0,00 FCFA
+sl	narrow XAF	-1	−1,00 FCFA
+sl	narrow XAF	1234.5	1234,50 FCFA
+sl	narrow XAF	-1234567.895	−1.234.567,90 FCFA
+sl	narrow XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+sl	code XAF	0	0,00 XAF
+sl	code XAF	-1	−1,00 XAF
+sl	code XAF	1234.5	1234,50 XAF
+sl	code XAF	-1234567.895	−1.234.567,90 XAF
+sl	code XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 XAF
+sl	accounting XAF	0	0,00 FCFA
+sl	accounting XAF	-1	(1,00 FCFA)
+sl	accounting XAF	1234.5	1234,50 FCFA
+sl	accounting XAF	-1234567.895	(1.234.567,90 FCFA)
+sl	accounting XAF	99999999999999999999.995	100.000.000.000.000.000.000,00 FCFA
+sl	symbol EUR	0	0,00 €
+sl	symbol EUR	-1	−1,00 €
+sl	symbol EUR	1234.5	1234,50 €
+sl	symbol EUR	-1234567.895	−1.234.567,90 €
+sl	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+sl	narrow EUR	0	0,00 €
+sl	narrow EUR	-1	−1,00 €
+sl	narrow EUR	1234.5	1234,50 €
+sl	narrow EUR	-1234567.895	−1.234.567,90 €
+sl	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+sl	code EUR	0	0,00 EUR
+sl	code EUR	-1	−1,00 EUR
+sl	code EUR	1234.5	1234,50 EUR
+sl	code EUR	-1234567.895	−1.234.567,90 EUR
+sl	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+sl	accounting EUR	0	0,00 €
+sl	accounting EUR	-1	(1,00 €)
+sl	accounting EUR	1234.5	1234,50 €
+sl	accounting EUR	-1234567.895	(1.234.567,90 €)
+sl	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+sq	number	0	0
+sq	number	-1	-1
+sq	number	1234.5	1234,5
+sq	number	-1234567.895	-1 234 567,895
+sq	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+sq	percent	0	0%
+sq	percent	-1	-100%
+sq	percent	1234.5	123 450%
+sq	percent	-1234567.895	-123 456 789,5%
+sq	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+sq	symbol SEK	0	0,00 SEK
+sq	symbol SEK	-1	-1,00 SEK
+sq	symbol SEK	1234.5	1234,50 SEK
+sq	symbol SEK	-1234567.895	-1 234 567,90 SEK
+sq	symbol SEK	99999999999999999999.995	100 000 000 000 000 000 000,00 SEK
+sq	narrow SEK	0	0,00 SEK
+sq	narrow SEK	-1	-1,00 SEK
+sq	narrow SEK	1234.5	1234,50 SEK
+sq	narrow SEK	-1234567.895	-1 234 567,90 SEK
+sq	narrow SEK	99999999999999999999.995	100 000 000 000 000 000 000,00 SEK
+sq	code SEK	0	0,00 SEK
+sq	code SEK	-1	-1,00 SEK
+sq	code SEK	1234.5	1234,50 SEK
+sq	code SEK	-1234567.895	-1 234 567,90 SEK
+sq	code SEK	99999999999999999999.995	100 000 000 000 000 000 000,00 SEK
+sq	accounting SEK	0	0,00 SEK
+sq	accounting SEK	-1	(1,00 SEK)
+sq	accounting SEK	1234.5	1234,50 SEK
+sq	accounting SEK	-1234567.895	(1 234 567,90 SEK)
+sq	accounting SEK	99999999999999999999.995	100 000 000 000 000 000 000,00 SEK
+sq	symbol EUR	0	0,00 €
+sq	symbol EUR	-1	-1,00 €
+sq	symbol EUR	1234.5	1234,50 €
+sq	symbol EUR	-1234567.895	-1 234 567,90 €
+sq	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sq	narrow EUR	0	0,00 €
+sq	narrow EUR	-1	-1,00 €
+sq	narrow EUR	1234.5	1234,50 €
+sq	narrow EUR	-1234567.895	-1 234 567,90 €
+sq	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sq	code EUR	0	0,00 EUR
+sq	code EUR	-1	-1,00 EUR
+sq	code EUR	1234.5	1234,50 EUR
+sq	code EUR	-1234567.895	-1 234 567,90 EUR
+sq	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+sq	accounting EUR	0	0,00 €
+sq	accounting EUR	-1	(1,00 €)
+sq	accounting EUR	1234.5	1234,50 €
+sq	accounting EUR	-1234567.895	(1 234 567,90 €)
+sq	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sr	number	0	0
+sr	number	-1	-1
+sr	number	1234.5	1.234,5
+sr	number	-1234567.895	-1.234.567,895
+sr	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+sr	percent	0	0%
+sr	percent	-1	-100%
+sr	percent	1234.5	123.450%
+sr	percent	-1234567.895	-123.456.789,5%
+sr	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+sr	symbol EGP	0	0,00 EGP
+sr	symbol EGP	-1	-1,00 EGP
+sr	symbol EGP	1234.5	1.234,50 EGP
+sr	symbol EGP	-1234567.895	-1.234.567,90 EGP
+sr	symbol EGP	99999999999999999999.995	100.000.000.000.000.000.000,00 EGP
+sr	narrow EGP	0	0,00 E£
+sr	narrow EGP	-1	-1,00 E£
+sr	narrow EGP	1234.5	1.234,50 E£
+sr	narrow EGP	-1234567.895	-1.234.567,90 E£
+sr	narrow EGP	99999999999999999999.995	100.000.000.000.000.000.000,00 E£
+sr	code EGP	0	0,00 EGP
+sr	code EGP	-1	-1,00 EGP
+sr	code EGP	1234.5	1.234,50 EGP
+sr	code EGP	-1234567.895	-1.234.567,90 EGP
+sr	code EGP	99999999999999999999.995	100.000.000.000.000.000.000,00 EGP
+sr	accounting EGP	0	0,00 EGP
+sr	accounting EGP	-1	(1,00 EGP)
+sr	accounting EGP	1234.5	1.234,50 EGP
+sr	accounting EGP	-1234567.895	(1.234.567,90 EGP)
+sr	accounting EGP	99999999999999999999.995	100.000.000.000.000.000.000,00 EGP
+sr	symbol EUR	0	0,00 €
+sr	symbol EUR	-1	-1,00 €
+sr	symbol EUR	1234.5	1.234,50 €
+sr	symbol EUR	-1234567.895	-1.234.567,90 €
+sr	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+sr	narrow EUR	0	0,00 €
+sr	narrow EUR	-1	-1,00 €
+sr	narrow EUR	1234.5	1.234,50 €
+sr	narrow EUR	-1234567.895	-1.234.567,90 €
+sr	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+sr	code EUR	0	0,00 EUR
+sr	code EUR	-1	-1,00 EUR
+sr	code EUR	1234.5	1.234,50 EUR
+sr	code EUR	-1234567.895	-1.234.567,90 EUR
+sr	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+sr	accounting EUR	0	0,00 €
+sr	accounting EUR	-1	(1,00 €)
+sr	accounting EUR	1234.5	1.234,50 €
+sr	accounting EUR	-1234567.895	(1.234.567,90 €)
+sr	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+sv	number	0	0
+sv	number	-1	−1
+sv	number	1234.5	1 234,5
+sv	number	-1234567.895	−1 234 567,895
+sv	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+sv	percent	0	0 %
+sv	percent	-1	−100 %
+sv	percent	1234.5	123 450 %
+sv	percent	-1234567.895	−123 456 789,5 %
+sv	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5 %
+sv	symbol USD	0	0,00 US$
+sv	symbol USD	-1	−1,00 US$
+sv	symbol USD	1234.5	1 234,50 US$
+sv	symbol USD	-1234567.895	−1 234 567,90 US$
+sv	symbol USD	99999999999999999999.995	100 000 000 000 000 000 000,00 US$
+sv	narrow USD	0	0,00 $
+sv	narrow USD	-1	−1,00 $
+sv	narrow USD	1234.5	1 234,50 $
+sv	narrow USD	-1234567.895	−1 234 567,90 $
+sv	narrow USD	99999999999999999999.995	100 000 000 000 000 000 000,00 $
+sv	code USD	0	0,00 USD
+sv	code USD	-1	−1,00 USD
+sv	code USD	1234.5	1 234,50 USD
+sv	code USD	-1234567.895	−1 234 567,90 USD
+sv	code USD	99999999999999999999.995	100 000 000 000 000 000 000,00 USD
+sv	accounting USD	0	0,00 US$
+sv	accounting USD	-1	−1,00 US$
+sv	accounting USD	1234.5	1 234,50 US$
+sv	accounting USD	-1234567.895	−1 234 567,90 US$
+sv	accounting USD	99999999999999999999.995	100 000 000 000 000 000 000,00 US$
+sv	symbol EUR	0	0,00 €
+sv	symbol EUR	-1	−1,00 €
+sv	symbol EUR	1234.5	1 234,50 €
+sv	symbol EUR	-1234567.895	−1 234 567,90 €
+sv	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sv	narrow EUR	0	0,00 €
+sv	narrow EUR	-1	−1,00 €
+sv	narrow EUR	1234.5	1 234,50 €
+sv	narrow EUR	-1234567.895	−1 234 567,90 €
+sv	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sv	code EUR	0	0,00 EUR
+sv	code EUR	-1	−1,00 EUR
+sv	code EUR	1234.5	1 234,50 EUR
+sv	code EUR	-1234567.895	−1 234 567,90 EUR
+sv	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+sv	accounting EUR	0	0,00 €
+sv	accounting EUR	-1	−1,00 €
+sv	accounting EUR	1234.5	1 234,50 €
+sv	accounting EUR	-1234567.895	−1 234 567,90 €
+sv	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+sw	number	0	0
+sw	number	-1	-1
+sw	number	1234.5	1,234.5
+sw	number	-1234567.895	-1,234,567.895
+sw	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+sw	percent	0	0%
+sw	percent	-1	-100%
+sw	percent	1234.5	123,450%
+sw	percent	-1234567.895	-123,456,789.5%
+sw	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+sw	symbol EUR	0	€ 0.00
+sw	symbol EUR	-1	-€ 1.00
+sw	symbol EUR	1234.5	€ 1,234.50
+sw	symbol EUR	-1234567.895	-€ 1,234,567.90
+sw	symbol EUR	99999999999999999999.995	€ 100,000,000,000,000,000,000.00
+sw	narrow EUR	0	€ 0.00
+sw	narrow EUR	-1	-€ 1.00
+sw	narrow EUR	1234.5	€ 1,234.50
+sw	narrow EUR	-1234567.895	-€ 1,234,567.90
+sw	narrow EUR	99999999999999999999.995	€ 100,000,000,000,000,000,000.00
+sw	code EUR	0	EUR 0.00
+sw	code EUR	-1	-EUR 1.00
+sw	code EUR	1234.5	EUR 1,234.50
+sw	code EUR	-1234567.895	-EUR 1,234,567.90
+sw	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+sw	accounting EUR	0	€ 0.00
+sw	accounting EUR	-1	-€ 1.00
+sw	accounting EUR	1234.5	€ 1,234.50
+sw	accounting EUR	-1234567.895	-€ 1,234,567.90
+sw	accounting EUR	99999999999999999999.995	€ 100,000,000,000,000,000,000.00
+sw	symbol EUR	0	€ 0.00
+sw	symbol EUR	-1	-€ 1.00
+sw	symbol EUR	1234.5	€ 1,234.50
+sw	symbol EUR	-1234567.895	-€ 1,234,567.90
+sw	symbol EUR	99999999999999999999.995	€ 100,000,000,000,000,000,000.00
+sw	narrow EUR	0	€ 0.00
+sw	narrow EUR	-1	-€ 1.00
+sw	narrow EUR	1234.5	€ 1,234.50
+sw	narrow EUR	-1234567.895	-€ 1,234,567.90
+sw	narrow EUR	99999999999999999999.995	€ 100,000,000,000,000,000,000.00
+sw	code EUR	0	EUR 0.00
+sw	code EUR	-1	-EUR 1.00
+sw	code EUR	1234.5	EUR 1,234.50
+sw	code EUR	-1234567.895	-EUR 1,234,567.90
+sw	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+sw	accounting EUR	0	€ 0.00
+sw	accounting EUR	-1	-€ 1.00
+sw	accounting EUR	1234.5	€ 1,234.50
+sw	accounting EUR	-1234567.895	-€ 1,234,567.90
+sw	accounting EUR	99999999999999999999.995	€ 100,000,000,000,000,000,000.00
+ta	number	0	0
+ta	number	-1	-1
+ta	number	1234.5	1,234.5
+ta	number	-1234567.895	-12,34,567.895
+ta	number	99999999999999999999.995	9,99,99,99,99,99,99,99,99,999.995
+ta	percent	0	0%
+ta	percent	-1	-100%
+ta	percent	1234.5	1,23,450%
+ta	percent	-1234567.895	-12,34,56,789.5%
+ta	percent	99999999999999999999.995	9,99,99,99,99,99,99,99,99,99,999.5%
+ta	symbol JPY	0	¥0.00
+ta	symbol JPY	-1	-¥1.00
+ta	symbol JPY	1234.5	¥1,234.50
+ta	symbol JPY	-1234567.895	-¥12,34,567.90
+ta	symbol JPY	99999999999999999999.995	¥10,00,00,00,00,00,00,00,00,000.00
+ta	narrow JPY	0	¥0.00
+ta	narrow JPY	-1	-¥1.00
+ta	narrow JPY	1234.5	¥1,234.50
+ta	narrow JPY	-1234567.895	-¥12,34,567.90
+ta	narrow JPY	99999999999999999999.995	¥10,00,00,00,00,00,00,00,00,000.00
+ta	code JPY	0	JPY 0.00
+ta	code JPY	-1	-JPY 1.00
+ta	code JPY	1234.5	JPY 1,234.50
+ta	code JPY	-1234567.895	-JPY 12,34,567.90
+ta	code JPY	99999999999999999999.995	JPY 10,00,00,00,00,00,00,00,00,000.00
+ta	accounting JPY	0	¥0.00
+ta	accounting JPY	-1	(¥1.00)
+ta	accounting JPY	1234.5	¥1,234.50
+ta	accounting JPY	-1234567.895	(¥1,234,567.90)
+ta	accounting JPY	99999999999999999999.995	¥100,000,000,000,000,000,000.00
+ta	symbol EUR	0	€0.00
+ta	symbol EUR	-1	-€1.00
+ta	symbol EUR	1234.5	€1,234.50
+ta	symbol EUR	-1234567.895	-€12,34,567.90
+ta	symbol EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+ta	narrow EUR	0	€0.00
+ta	narrow EUR	-1	-€1.00
+ta	narrow EUR	1234.5	€1,234.50
+ta	narrow EUR	-1234567.895	-€12,34,567.90
+ta	narrow EUR	99999999999999999999.995	€10,00,00,00,00,00,00,00,00,000.00
+ta	code EUR	0	EUR 0.00
+ta	code EUR	-1	-EUR 1.00
+ta	code EUR	1234.5	EUR 1,234.50
+ta	code EUR	-1234567.895	-EUR 12,34,567.90
+ta	code EUR	99999999999999999999.995	EUR 10,00,00,00,00,00,00,00,00,000.00
+ta	accounting EUR	0	€0.00
+ta	accounting EUR	-1	(€1.00)
+ta	accounting EUR	1234.5	€1,234.50
+ta	accounting EUR	-1234567.895	(€1,234,567.90)
+ta	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+th	number	0	0
+th	number	-1	-1
+th	number	1234.5	1,234.5
+th	number	-1234567.895	-1,234,567.895
+th	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+th	percent	0	0%
+th	percent	-1	-100%
+th	percent	1234.5	123,450%
+th	percent	-1234567.895	-123,456,789.5%
+th	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+th	symbol CHF	0	CHF 0.00
+th	symbol CHF	-1	-CHF 1.00
+th	symbol CHF	1234.5	CHF 1,234.50
+th	symbol CHF	-1234567.895	-CHF 1,234,567.90
+th	symbol CHF	99999999999999999999.995	CHF 100,000,000,000,000,000,000.00
+th	narrow CHF	0	CHF 0.00
+th	narrow CHF	-1	-CHF 1.00
+th	narrow CHF	1234.5	CHF 1,234.50
+th	narrow CHF	-1234567.895	-CHF 1,234,567.90
+th	narrow CHF	99999999999999999999.995	CHF 100,000,000,000,000,000,000.00
+th	code CHF	0	CHF 0.00
+th	code CHF	-1	-CHF 1.00
+th	code CHF	1234.5	CHF 1,234.50
+th	code CHF	-1234567.895	-CHF 1,234,567.90
+th	code CHF	99999999999999999999.995	CHF 100,000,000,000,000,000,000.00
+th	accounting CHF	0	CHF 0.00
+th	accounting CHF	-1	(CHF 1.00)
+th	accounting CHF	1234.5	CHF 1,234.50
+th	accounting CHF	-1234567.895	(CHF 1,234,567.90)
+th	accounting CHF	99999999999999999999.995	CHF 100,000,000,000,000,000,000.00
+th	symbol EUR	0	€0.00
+th	symbol EUR	-1	-€1.00
+th	symbol EUR	1234.5	€1,234.50
+th	symbol EUR	-1234567.895	-€1,234,567.90
+th	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+th	narrow EUR	0	€0.00
+th	narrow EUR	-1	-€1.00
+th	narrow EUR	1234.5	€1,234.50
+th	narrow EUR	-1234567.895	-€1,234,567.90
+th	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+th	code EUR	0	EUR 0.00
+th	code EUR	-1	-EUR 1.00
+th	code EUR	1234.5	EUR 1,234.50
+th	code EUR	-1234567.895	-EUR 1,234,567.90
+th	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+th	accounting EUR	0	€0.00
+th	accounting EUR	-1	(€1.00)
+th	accounting EUR	1234.5	€1,234.50
+th	accounting EUR	-1234567.895	(€1,234,567.90)
+th	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+tr	number	0	0
+tr	number	-1	-1
+tr	number	1234.5	1.234,5
+tr	number	-1234567.895	-1.234.567,895
+tr	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+tr	percent	0	%0
+tr	percent	-1	-%100
+tr	percent	1234.5	%123.450
+tr	percent	-1234567.895	-%123.456.789,5
+tr	percent	99999999999999999999.995	%9.999.999.999.999.999.999.999,5
+tr	symbol INR	0	₹0,00
+tr	symbol INR	-1	-₹1,00
+tr	symbol INR	1234.5	₹1.234,50
+tr	symbol INR	-1234567.895	-₹1.234.567,90
+tr	symbol INR	99999999999999999999.995	₹100.000.000.000.000.000.000,00
+tr	narrow INR	0	₹0,00
+tr	narrow INR	-1	-₹1,00
+tr	narrow INR	1234.5	₹1.234,50
+tr	narrow INR	-1234567.895	-₹1.234.567,90
+tr	narrow INR	99999999999999999999.995	₹100.000.000.000.000.000.000,00
+tr	code INR	0	INR 0,00
+tr	code INR	-1	-INR 1,00
+tr	code INR	1234.5	INR 1.234,50
+tr	code INR	-1234567.895	-INR 1.234.567,90
+tr	code INR	99999999999999999999.995	INR 100.000.000.000.000.000.000,00
+tr	accounting INR	0	₹0,00
+tr	accounting INR	-1	(₹1,00)
+tr	accounting INR	1234.5	₹1.234,50
+tr	accounting INR	-1234567.895	(₹1.234.567,90)
+tr	accounting INR	99999999999999999999.995	₹100.000.000.000.000.000.000,00
+tr	symbol EUR	0	€0,00
+tr	symbol EUR	-1	-€1,00
+tr	symbol EUR	1234.5	€1.234,50
+tr	symbol EUR	-1234567.895	-€1.234.567,90
+tr	symbol EUR	99999999999999999999.995	€100.000.000.000.000.000.000,00
+tr	narrow EUR	0	€0,00
+tr	narrow EUR	-1	-€1,00
+tr	narrow EUR	1234.5	€1.234,50
+tr	narrow EUR	-1234567.895	-€1.234.567,90
+tr	narrow EUR	99999999999999999999.995	€100.000.000.000.000.000.000,00
+tr	code EUR	0	EUR 0,00
+tr	code EUR	-1	-EUR 1,00
+tr	code EUR	1234.5	EUR 1.234,50
+tr	code EUR	-1234567.895	-EUR 1.234.567,90
+tr	code EUR	99999999999999999999.995	EUR 100.000.000.000.000.000.000,00
+tr	accounting EUR	0	€0,00
+tr	accounting EUR	-1	(€1,00)
+tr	accounting EUR	1234.5	€1.234,50
+tr	accounting EUR	-1234567.895	(€1.234.567,90)
+tr	accounting EUR	99999999999999999999.995	€100.000.000.000.000.000.000,00
+uk	number	0	0
+uk	number	-1	-1
+uk	number	1234.5	1 234,5
+uk	number	-1234567.895	-1 234 567,895
+uk	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+uk	percent	0	0%
+uk	percent	-1	-100%
+uk	percent	1234.5	123 450%
+uk	percent	-1234567.895	-123 456 789,5%
+uk	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+uk	symbol GBP	0	0,00 GBP
+uk	symbol GBP	-1	-1,00 GBP
+uk	symbol GBP	1234.5	1 234,50 GBP
+uk	symbol GBP	-1234567.895	-1 234 567,90 GBP
+uk	symbol GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 GBP
+uk	narrow GBP	0	0,00 £
+uk	narrow GBP	-1	-1,00 £
+uk	narrow GBP	1234.5	1 234,50 £
+uk	narrow GBP	-1234567.895	-1 234 567,90 £
+uk	narrow GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 £
+uk	code GBP	0	0,00 GBP
+uk	code GBP	-1	-1,00 GBP
+uk	code GBP	1234.5	1 234,50 GBP
+uk	code GBP	-1234567.895	-1 234 567,90 GBP
+uk	code GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 GBP
+uk	accounting GBP	0	0,00 GBP
+uk	accounting GBP	-1	-1,00 GBP
+uk	accounting GBP	1234.5	1 234,50 GBP
+uk	accounting GBP	-1234567.895	-1 234 567,90 GBP
+uk	accounting GBP	99999999999999999999.995	100 000 000 000 000 000 000,00 GBP
+uk	symbol EUR	0	0,00 EUR
+uk	symbol EUR	-1	-1,00 EUR
+uk	symbol EUR	1234.5	1 234,50 EUR
+uk	symbol EUR	-1234567.895	-1 234 567,90 EUR
+uk	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+uk	narrow EUR	0	0,00 €
+uk	narrow EUR	-1	-1,00 €
+uk	narrow EUR	1234.5	1 234,50 €
+uk	narrow EUR	-1234567.895	-1 234 567,90 €
+uk	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+uk	code EUR	0	0,00 EUR
+uk	code EUR	-1	-1,00 EUR
+uk	code EUR	1234.5	1 234,50 EUR
+uk	code EUR	-1234567.895	-1 234 567,90 EUR
+uk	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+uk	accounting EUR	0	0,00 EUR
+uk	accounting EUR	-1	-1,00 EUR
+uk	accounting EUR	1234.5	1 234,50 EUR
+uk	accounting EUR	-1234567.895	-1 234 567,90 EUR
+uk	accounting EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+ur	number	0	0
+ur	number	-1	‎-1
+ur	number	1234.5	1,234.5
+ur	number	-1234567.895	‎-1,234,567.895
+ur	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+ur	percent	0	0%
+ur	percent	-1	‎-100%
+ur	percent	1234.5	123,450%
+ur	percent	-1234567.895	‎-123,456,789.5%
+ur	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+ur	symbol CNY	0	CN¥0.00
+ur	symbol CNY	-1	‎-CN¥1.00
+ur	symbol CNY	1234.5	CN¥1,234.50
+ur	symbol CNY	-1234567.895	‎-CN¥1,234,567.90
+ur	symbol CNY	99999999999999999999.995	CN¥100,000,000,000,000,000,000.00
+ur	narrow CNY	0	¥0.00
+ur	narrow CNY	-1	‎-¥1.00
+ur	narrow CNY	1234.5	¥1,234.50
+ur	narrow CNY	-1234567.895	‎-¥1,234,567.90
+ur	narrow CNY	99999999999999999999.995	¥100,000,000,000,000,000,000.00
+ur	code CNY	0	CNY 0.00
+ur	code CNY	-1	‎-CNY 1.00
+ur	code CNY	1234.5	CNY 1,234.50
+ur	code CNY	-1234567.895	‎-CNY 1,234,567.90
+ur	code CNY	99999999999999999999.995	CNY 100,000,000,000,000,000,000.00
+ur	accounting CNY	0	CN¥0.00
+ur	accounting CNY	-1	(CN¥1.00)
+ur	accounting CNY	1234.5	CN¥1,234.50
+ur	accounting CNY	-1234567.895	(CN¥1,234,567.90)
+ur	accounting CNY	99999999999999999999.995	CN¥100,000,000,000,000,000,000.00
+ur	symbol EUR	0	€0.00
+ur	symbol EUR	-1	‎-€1.00
+ur	symbol EUR	1234.5	€1,234.50
+ur	symbol EUR	-1234567.895	‎-€1,234,567.90
+ur	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ur	narrow EUR	0	€0.00
+ur	narrow EUR	-1	‎-€1.00
+ur	narrow EUR	1234.5	€1,234.50
+ur	narrow EUR	-1234567.895	‎-€1,234,567.90
+ur	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+ur	code EUR	0	EUR 0.00
+ur	code EUR	-1	‎-EUR 1.00
+ur	code EUR	1234.5	EUR 1,234.50
+ur	code EUR	-1234567.895	‎-EUR 1,234,567.90
+ur	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+ur	accounting EUR	0	€0.00
+ur	accounting EUR	-1	(€1.00)
+ur	accounting EUR	1234.5	€1,234.50
+ur	accounting EUR	-1234567.895	(€1,234,567.90)
+ur	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+uz	number	0	0
+uz	number	-1	-1
+uz	number	1234.5	1 234,5
+uz	number	-1234567.895	-1 234 567,895
+uz	number	99999999999999999999.995	99 999 999 999 999 999 999,995
+uz	percent	0	0%
+uz	percent	-1	-100%
+uz	percent	1234.5	123 450%
+uz	percent	-1234567.895	-123 456 789,5%
+uz	percent	99999999999999999999.995	9 999 999 999 999 999 999 999,5%
+uz	symbol KWD	0	0,00 KWD
+uz	symbol KWD	-1	-1,00 KWD
+uz	symbol KWD	1234.5	1 234,50 KWD
+uz	symbol KWD	-1234567.895	-1 234 567,90 KWD
+uz	symbol KWD	99999999999999999999.995	100 000 000 000 000 000 000,00 KWD
+uz	narrow KWD	0	0,00 KWD
+uz	narrow KWD	-1	-1,00 KWD
+uz	narrow KWD	1234.5	1 234,50 KWD
+uz	narrow KWD	-1234567.895	-1 234 567,90 KWD
+uz	narrow KWD	99999999999999999999.995	100 000 000 000 000 000 000,00 KWD
+uz	code KWD	0	0,00 KWD
+uz	code KWD	-1	-1,00 KWD
+uz	code KWD	1234.5	1 234,50 KWD
+uz	code KWD	-1234567.895	-1 234 567,90 KWD
+uz	code KWD	99999999999999999999.995	100 000 000 000 000 000 000,00 KWD
+uz	accounting KWD	0	KWD 0,00
+uz	accounting KWD	-1	(KWD 1,00)
+uz	accounting KWD	1234.5	KWD 1 234,50
+uz	accounting KWD	-1234567.895	(KWD 1 234 567,90)
+uz	accounting KWD	99999999999999999999.995	KWD 100 000 000 000 000 000 000,00
+uz	symbol EUR	0	0,00 €
+uz	symbol EUR	-1	-1,00 €
+uz	symbol EUR	1234.5	1 234,50 €
+uz	symbol EUR	-1234567.895	-1 234 567,90 €
+uz	symbol EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+uz	narrow EUR	0	0,00 €
+uz	narrow EUR	-1	-1,00 €
+uz	narrow EUR	1234.5	1 234,50 €
+uz	narrow EUR	-1234567.895	-1 234 567,90 €
+uz	narrow EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 €
+uz	code EUR	0	0,00 EUR
+uz	code EUR	-1	-1,00 EUR
+uz	code EUR	1234.5	1 234,50 EUR
+uz	code EUR	-1234567.895	-1 234 567,90 EUR
+uz	code EUR	99999999999999999999.995	100 000 000 000 000 000 000,00 EUR
+uz	accounting EUR	0	€0,00
+uz	accounting EUR	-1	(€1,00)
+uz	accounting EUR	1234.5	€1 234,50
+uz	accounting EUR	-1234567.895	(€1 234 567,90)
+uz	accounting EUR	99999999999999999999.995	€100 000 000 000 000 000 000,00
+vi	number	0	0
+vi	number	-1	-1
+vi	number	1234.5	1.234,5
+vi	number	-1234567.895	-1.234.567,895
+vi	number	99999999999999999999.995	99.999.999.999.999.999.999,995
+vi	percent	0	0%
+vi	percent	-1	-100%
+vi	percent	1234.5	123.450%
+vi	percent	-1234567.895	-123.456.789,5%
+vi	percent	99999999999999999999.995	9.999.999.999.999.999.999.999,5%
+vi	symbol PLN	0	0,00 PLN
+vi	symbol PLN	-1	-1,00 PLN
+vi	symbol PLN	1234.5	1.234,50 PLN
+vi	symbol PLN	-1234567.895	-1.234.567,90 PLN
+vi	symbol PLN	99999999999999999999.995	100.000.000.000.000.000.000,00 PLN
+vi	narrow PLN	0	0,00 zł
+vi	narrow PLN	-1	-1,00 zł
+vi	narrow PLN	1234.5	1.234,50 zł
+vi	narrow PLN	-1234567.895	-1.234.567,90 zł
+vi	narrow PLN	99999999999999999999.995	100.000.000.000.000.000.000,00 zł
+vi	code PLN	0	0,00 PLN
+vi	code PLN	-1	-1,00 PLN
+vi	code PLN	1234.5	1.234,50 PLN
+vi	code PLN	-1234567.895	-1.234.567,90 PLN
+vi	code PLN	99999999999999999999.995	100.000.000.000.000.000.000,00 PLN
+vi	accounting PLN	0	0,00 PLN
+vi	accounting PLN	-1	-1,00 PLN
+vi	accounting PLN	1234.5	1.234,50 PLN
+vi	accounting PLN	-1234567.895	-1.234.567,90 PLN
+vi	accounting PLN	99999999999999999999.995	100.000.000.000.000.000.000,00 PLN
+vi	symbol EUR	0	0,00 €
+vi	symbol EUR	-1	-1,00 €
+vi	symbol EUR	1234.5	1.234,50 €
+vi	symbol EUR	-1234567.895	-1.234.567,90 €
+vi	symbol EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+vi	narrow EUR	0	0,00 €
+vi	narrow EUR	-1	-1,00 €
+vi	narrow EUR	1234.5	1.234,50 €
+vi	narrow EUR	-1234567.895	-1.234.567,90 €
+vi	narrow EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+vi	code EUR	0	0,00 EUR
+vi	code EUR	-1	-1,00 EUR
+vi	code EUR	1234.5	1.234,50 EUR
+vi	code EUR	-1234567.895	-1.234.567,90 EUR
+vi	code EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 EUR
+vi	accounting EUR	0	0,00 €
+vi	accounting EUR	-1	-1,00 €
+vi	accounting EUR	1234.5	1.234,50 €
+vi	accounting EUR	-1234567.895	-1.234.567,90 €
+vi	accounting EUR	99999999999999999999.995	100.000.000.000.000.000.000,00 €
+zh	number	0	0
+zh	number	-1	-1
+zh	number	1234.5	1,234.5
+zh	number	-1234567.895	-1,234,567.895
+zh	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+zh	percent	0	0%
+zh	percent	-1	-100%
+zh	percent	1234.5	123,450%
+zh	percent	-1234567.895	-123,456,789.5%
+zh	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+zh	symbol BRL	0	R$0.00
+zh	symbol BRL	-1	-R$1.00
+zh	symbol BRL	1234.5	R$1,234.50
+zh	symbol BRL	-1234567.895	-R$1,234,567.90
+zh	symbol BRL	99999999999999999999.995	R$100,000,000,000,000,000,000.00
+zh	narrow BRL	0	R$0.00
+zh	narrow BRL	-1	-R$1.00
+zh	narrow BRL	1234.5	R$1,234.50
+zh	narrow BRL	-1234567.895	-R$1,234,567.90
+zh	narrow BRL	99999999999999999999.995	R$100,000,000,000,000,000,000.00
+zh	code BRL	0	BRL 0.00
+zh	code BRL	-1	-BRL 1.00
+zh	code BRL	1234.5	BRL 1,234.50
+zh	code BRL	-1234567.895	-BRL 1,234,567.90
+zh	code BRL	99999999999999999999.995	BRL 100,000,000,000,000,000,000.00
+zh	accounting BRL	0	R$0.00
+zh	accounting BRL	-1	(R$1.00)
+zh	accounting BRL	1234.5	R$1,234.50
+zh	accounting BRL	-1234567.895	(R$1,234,567.90)
+zh	accounting BRL	99999999999999999999.995	R$100,000,000,000,000,000,000.00
+zh	symbol EUR	0	€0.00
+zh	symbol EUR	-1	-€1.00
+zh	symbol EUR	1234.5	€1,234.50
+zh	symbol EUR	-1234567.895	-€1,234,567.90
+zh	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+zh	narrow EUR	0	€0.00
+zh	narrow EUR	-1	-€1.00
+zh	narrow EUR	1234.5	€1,234.50
+zh	narrow EUR	-1234567.895	-€1,234,567.90
+zh	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+zh	code EUR	0	EUR 0.00
+zh	code EUR	-1	-EUR 1.00
+zh	code EUR	1234.5	EUR 1,234.50
+zh	code EUR	-1234567.895	-EUR 1,234,567.90
+zh	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+zh	accounting EUR	0	€0.00
+zh	accounting EUR	-1	(€1.00)
+zh	accounting EUR	1234.5	€1,234.50
+zh	accounting EUR	-1234567.895	(€1,234,567.90)
+zh	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+zh-Hant	number	0	0
+zh-Hant	number	-1	-1
+zh-Hant	number	1234.5	1,234.5
+zh-Hant	number	-1234567.895	-1,234,567.895
+zh-Hant	number	99999999999999999999.995	99,999,999,999,999,999,999.995
+zh-Hant	percent	0	0%
+zh-Hant	percent	-1	-100%
+zh-Hant	percent	1234.5	123,450%
+zh-Hant	percent	-1234567.895	-123,456,789.5%
+zh-Hant	percent	99999999999999999999.995	9,999,999,999,999,999,999,999.5%
+zh-Hant	symbol XAF	0	FCFA 0.00
+zh-Hant	symbol XAF	-1	-FCFA 1.00
+zh-Hant	symbol XAF	1234.5	FCFA 1,234.50
+zh-Hant	symbol XAF	-1234567.895	-FCFA 1,234,567.90
+zh-Hant	symbol XAF	99999999999999999999.995	FCFA 100,000,000,000,000,000,000.00
+zh-Hant	narrow XAF	0	FCFA 0.00
+zh-Hant	narrow XAF	-1	-FCFA 1.00
+zh-Hant	narrow XAF	1234.5	FCFA 1,234.50
+zh-Hant	narrow XAF	-1234567.895	-FCFA 1,234,567.90
+zh-Hant	narrow XAF	99999999999999999999.995	FCFA 100,000,000,000,000,000,000.00
+zh-Hant	code XAF	0	XAF 0.00
+zh-Hant	code XAF	-1	-XAF 1.00
+zh-Hant	code XAF	1234.5	XAF 1,234.50
+zh-Hant	code XAF	-1234567.895	-XAF 1,234,567.90
+zh-Hant	code XAF	99999999999999999999.995	XAF 100,000,000,000,000,000,000.00
+zh-Hant	accounting XAF	0	FCFA 0.00
+zh-Hant	accounting XAF	-1	(FCFA 1.00)
+zh-Hant	accounting XAF	1234.5	FCFA 1,234.50
+zh-Hant	accounting XAF	-1234567.895	(FCFA 1,234,567.90)
+zh-Hant	accounting XAF	99999999999999999999.995	FCFA 100,000,000,000,000,000,000.00
+zh-Hant	symbol EUR	0	€0.00
+zh-Hant	symbol EUR	-1	-€1.00
+zh-Hant	symbol EUR	1234.5	€1,234.50
+zh-Hant	symbol EUR	-1234567.895	-€1,234,567.90
+zh-Hant	symbol EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+zh-Hant	narrow EUR	0	€0.00
+zh-Hant	narrow EUR	-1	-€1.00
+zh-Hant	narrow EUR	1234.5	€1,234.50
+zh-Hant	narrow EUR	-1234567.895	-€1,234,567.90
+zh-Hant	narrow EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00
+zh-Hant	code EUR	0	EUR 0.00
+zh-Hant	code EUR	-1	-EUR 1.00
+zh-Hant	code EUR	1234.5	EUR 1,234.50
+zh-Hant	code EUR	-1234567.895	-EUR 1,234,567.90
+zh-Hant	code EUR	99999999999999999999.995	EUR 100,000,000,000,000,000,000.00
+zh-Hant	accounting EUR	0	€0.00
+zh-Hant	accounting EUR	-1	(€1.00)
+zh-Hant	accounting EUR	1234.5	€1,234.50
+zh-Hant	accounting EUR	-1234567.895	(€1,234,567.90)
+zh-Hant	accounting EUR	99999999999999999999.995	€100,000,000,000,000,000,000.00

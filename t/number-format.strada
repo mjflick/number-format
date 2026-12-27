@@ -1,0 +1,161 @@
+/*
+ This file is part of number-format, a package for the Strada Language.
+ Copyright (c) 2026 Michael J. Flickinger
+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, version 2.
+
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+*/
+
+use Number::Locale;
+use Test;
+
+# What JavaScript's Intl writes (t/data/intl.txt), and reading it back
+func against_intl() void {
+    my int $n = 0;
+    my int $good = 0;
+    my int $back = 0;
+    my int $read = 0;
+    my $x = undef;
+    my str $last = "";
+    foreach my str $line (split("\n", core::slurp("t/data/intl.txt"))) {
+        if ($line eq "" || $line =~ /^#/) { next; }
+        my ($loc, $kind, $v, $want) = split("\t", $line);
+        if ($loc ne $last) { $x = Number::Locale->new($loc); $last = $loc; }
+        my str $got = "";
+        my ($k, $c) = split(" ", $kind);
+        if ($k eq "number") { $got = $x->format($v); }
+        elsif ($k eq "percent") { $got = $x->percent($v, max_digits => 1); }
+        elsif ($k eq "accounting") { $got = $x->money($v, $c, digits => 2, accounting => 1); }
+        else { $got = $x->money($v, $c, digits => 2, as => $k); }
+        $n++;
+        if ($got eq $want) { $good++; } else { Test::diag($line . " | " . $got); }
+        $read++;
+        try {
+            my str $r = "";
+            my str $w = Number::Locale::round($v, $k eq "number" || $k eq "percent" ? 3 : 2);
+            if ($k eq "number") { $r = $x->parse($got); }
+            elsif ($k eq "percent") { $r = $x->parse_percent($got); }
+            else { ($r, $c) = $x->parse_money($got, $c); }
+            if (Number::Locale::round($r, 3) eq Number::Locale::round($w, 3)) { $back++; } else { Test::diag($line . " | read as " . $r); }
+        } catch ($e) { Test::diag($line . " | " . $e); }
+    }
+    Test::ok($n > 2900, "enough to compare: " . $n);
+    Test::is($good, $n, "as Intl writes it");
+    Test::is($back, $read, "and read back");
+}
+
+func locales() void {
+    my hash %t = ("de_DE.UTF-8" => "de", "zh-TW" => "zh-Hant", "zh-HK" => "zh-Hant-HK", "zh-CN" => "zh", "sr-Latn" => "sr-Latn", "no" => "nb", "EN-us" => "en", "de-US" => "de", "pt" => "pt", "zh-Hans" => "zh", "de-Latn-CH" => "de-CH", "sr_RS\@latin" => "sr-Latn", "sr_RS" => "sr");
+    foreach my str $k (sort(keys(%t))) { Test::is(Number::Locale->new($k)->name(), $t{$k}, $k); }
+    foreach my str $bad ("xx", "", "de-Cyrl", "english!", "C") { Test::throws(func () { Number::Locale->new($bad); }, "Number::Locale: ", "no locale '" . $bad . "'"); }
+    Test::throws(func () { Number::Locale->new(undef); }, "must be a text");
+    Test::throws(func () { Number::Locale->new("de", digits => 2); }, "no option 'digits'");
+    Test::is(Number::Locale->for_country("ch")->name(), "de-CH");
+    Test::is(Number::Locale->for_country("BR")->name(), "pt");
+    Test::throws(func () { Number::Locale->for_country("XY"); }, "no country");
+    Test::is(Number::Locale::currency_of("HR"), "EUR");
+    Test::is(Number::Locale::currency_of("CH"), "CHF");
+    Test::is(Number::Locale->new("ar-EG", numbering => "latn")->format(1234.5), "1,234.5");
+    Test::is(Number::Locale->new("hi", numbering => "native")->format(1234.5), "\x{967},\x{968}\x{969}\x{96a}.\x{96b}");
+    Test::throws(func () { Number::Locale->new("de", numbering => "arab"); }, "only latn");
+    Test::ok(scalar(Number::Locale::locales()) > 700, "locales");
+}
+
+func writing() void {
+    my $de = Number::Locale->new("de-DE");
+    my $en = Number::Locale->new("en-US");
+    Test::is($de->format(1234567.891), "1.234.567,891");
+    Test::is($de->format("123456789012345678901234567890.5", digits => 2), "123.456.789.012.345.678.901.234.567.890,50", "long numbers are exact");
+    Test::is($en->format(0.1 + 0.2, max_digits => 100), "0.30000000000000004");
+    Test::is($en->format(1e21), "1,000,000,000,000,000,000,000");
+    Test::is($en->format("-1.5e-3", max_digits => 4), "-0.0015");
+    Test::is($en->format(9223372036854775807), "9,223,372,036,854,775,807");
+    Test::is($en->format(-0.0001), "0", "no -0");
+    Test::is($en->format(5, plus => 1) . $en->format(-5, plus => 1) . $en->format(0, plus => 1), "+5-50");
+    Test::is($en->format(1234, grouping => 0), "1234");
+    Test::is(Number::Locale->new("es")->format(1234) . " " . Number::Locale->new("es")->format(1234, grouping => "always"), "1234 1.234");
+    Test::is($en->format(math::pow(10, 400)) . $en->format(0 - math::pow(10, 400)), "\x{221e}-\x{221e}");
+    Test::is($en->format(1.005, digits => 2), "1.01", "1.005 is 1.005");
+    Test::is($en->format("2.5", digits => 0, rounding => "half_even"), "2");
+    Test::is($en->money(1234.5, "USD"), "\$1,234.50");
+    Test::is($en->money(1234.5, "JPY"), "\x{a5}1,235");
+    Test::is($en->money(-3, "USD", accounting => 1), "(\$3.00)");
+    Test::is($en->money(3, "usd", as => "none"), "3.00");
+    Test::is(Number::Locale->new("de-CH")->money("12.93", "CHF", cash => 1), "CHF\x{a0}12.95");
+    Test::is(Number::Locale->new("de-CH")->money("-0.02", "CHF", cash => 1), "CHF\x{a0}0.00");
+    Test::is(Number::Locale->new("da")->money("12.25", "DKK", cash => 1), "12,50\x{a0}kr.");
+    Test::is(Number::Locale->new("sv")->money("12.5", "SEK", cash => 1), "13\x{a0}kr");
+    Test::is(Number::Locale->new("pt-CV")->money("1234.5", "CVE"), "1234\$50\x{a0}\x{200b}", "a currency with its own decimal mark");
+    Test::is($en->symbol("CAD") . $en->symbol("CAD", "narrow"), "CA\$\$");
+    Test::is(Number::Locale::currency_digits("KWD") . Number::Locale::currency_digits("jpy") . Number::Locale::currency_digits("EUR"), "302");
+    Test::throws(func () { $en->money(1, "XYZ"); }, "no currency 'XYZ'");
+    Test::throws(func () { $en->money(1, "USD", as => "sign"); }, "as is symbol");
+    Test::throws(func () { $en->money(1, "USD", cash => 1, digits => 2); }, "cash has its own");
+    Test::throws(func () { $en->format("1,5"); }, "is not a number");
+    Test::throws(func () { $en->format(undef); }, "undefined");
+    Test::throws(func () { $en->format([1]); }, "must be a number");
+    Test::throws(func () { $en->format("1e2000"); }, "more than 1000 digits");
+    Test::throws(func () { $en->format(1, digits => 1.5); }, "whole number");
+    Test::throws(func () { $en->format(1, digit => 1); }, "no option 'digit'");
+    Test::throws(func () { $en->format(1, min_digits => 5, max_digits => 2); }, "greater");
+    Test::throws(func () { $en->format(1.25, digits => 1, rounding => "none"); }, "more than 1 digits");
+    Test::throws(func () { $en->format(1, rounding => "bankers"); }, "no rounding");
+}
+
+func reading() void {
+    my $de = Number::Locale->new("de-DE");
+    my $en = Number::Locale->new("en-US");
+    my $fr = Number::Locale->new("fr");
+    foreach my scalar $t (["1.234,56", "1234.56"], ["1234,56", "1234.56"], [" -1.234 ", "-1234"], ["\x{2212}5", "-5"], [",5", "0.5"], ["007", "7"], ["+3,10", "3.10"], ["3-", "-3"], ["-0", "0"]) {
+        Test::is($de->parse($t->[0]), $t->[1], "'" . $t->[0] . "'");
+    }
+    foreach my str $bad ("1.5", "1.2345", "12.34.567", "1,2,3", "", "-", "--1", "abc", "1e5", "5,", "1 234", "\x{661}", ".123", "1..234", "1234.567", "0x10", "1\n2") {
+        Test::throws(func () { $de->parse($bad); }, "is not a number in de", "not a number: " . $bad);
+    }
+    Test::is($fr->parse("1 234 567,5") . " " . $fr->parse("1\x{202f}234,5") . " " . $fr->parse("1\x{a0}234"), "1234567.5 1234.5 1234", "all kinds of spaces");
+    Test::is(Number::Locale->new("de-CH")->parse("1'234.5") . Number::Locale->new("de-CH")->parse("1\x{2019}234.5"), "1234.51234.5", "apostrophes");
+    Test::is(Number::Locale->new("en-IN")->parse("12,34,567"), "1234567");
+    Test::is(Number::Locale->new("en-IN")->parse("1,234,567"), "1234567");
+    Test::throws(func () { Number::Locale->new("en-IN")->parse("1,23,4567"); }, "is not a number");
+    Test::is(Number::Locale->new("fa")->parse("\x{6f1}\x{6f2}\x{66b}\x{6f5}") . Number::Locale->new("fa")->parse("12.5"), "12.512.5", "their digits and ours");
+    Test::is($de->parse_percent("12,5 %") . " " . $de->parse_percent("-3%") . " " . $de->parse_percent("50"), "0.125 -0.03 0.5");
+    Test::throws(func () { $de->parse_percent("5 % %"); }, "not a percentage");
+    foreach my scalar $t (["99,90 \x{20ac}", "99.90 EUR"], ["EUR 5", "5 EUR"], ["-1.000,00 USD", "-1000.00 USD"], ["(3,50 \x{20ac})", "-3.50 EUR"], ["\x{20ac}-3", "-3 EUR"], ["$ 7", "7 USD"], ["\x{20ac},50", "0.50 EUR"]) {
+        Test::is(join(" ", $de->parse_money($t->[0])), $t->[1], "'" . $t->[0] . "'");
+    }
+    Test::is(join(" ", $en->parse_money("5", "EUR")), "5 EUR");
+    Test::is(join(" ", $en->parse_money("\$5.25", "CAD")), "5.25 CAD", "narrow, when the currency is known");
+    Test::throws(func () { $en->parse_money("5"); }, "has no currency");
+    Test::throws(func () { $en->parse_money("5 kr"); }, "no clear currency");
+    Test::throws(func () { $en->parse_money("5 EUR", "USD"); }, "is not USD");
+    Test::throws(func () { $en->parse_money("\$5 USD"); }, "is not an amount");
+    Test::throws(func () { $en->parse_money("-(5 USD)"); }, "is not an amount|no clear");
+    Test::throws(func () { $en->parse_money("USD"); }, "is not an amount");
+    Test::throws(func () { $en->parse("9" x 100000); }, "more than 1000 digits");
+}
+
+func rounding() void {
+    # value, then half_up half_even half_down up down ceiling floor
+    foreach my scalar $t (["2.5", 3, 2, 2, 3, 2, 3, 2], ["-2.5", -3, -2, -2, -3, -2, -2, -3], ["3.5", 4, 4, 3, 4, 3, 4, 3], ["2.51", 3, 3, 3, 3, 2, 3, 2], ["-0.4", 0, 0, 0, -1, 0, 0, -1], ["9.99", 10, 10, 10, 10, 9, 10, 9], ["7", 7, 7, 7, 7, 7, 7, 7]) {
+        my array @got = map { Number::Locale::round($t->[0], 0, $_); } ("half_up", "half_even", "half_down", "up", "down", "ceiling", "floor");
+        Test::is(join(" ", @got), join(" ", @{$t}[1 .. 7]), "round " . $t->[0]);
+    }
+    Test::is(Number::Locale::round("2.675", 2) . " " . Number::Locale::round(2.675, 2), "2.68 2.68");
+    Test::is(Number::Locale::round("5", 2), "5.00");
+    Test::is(Number::Locale::round("1250", -2) . " " . Number::Locale::round("1250", -2, "half_even") . " " . Number::Locale::round("40", -3) . " " . Number::Locale::round("501", -3), "1300 1200 0 1000");
+    Test::is(Number::Locale::round("0.0999", 3), "0.100");
+}
+
+func main() int {
+    against_intl(); locales(); writing(); reading(); rounding();
+    return Test::done_testing();
+}

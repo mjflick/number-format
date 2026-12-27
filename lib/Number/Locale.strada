@@ -1,0 +1,808 @@
+/*
+ This file is part of number-format, a package for the Strada Language.
+ Copyright (c) 2026 Michael J. Flickinger
+
+ This program is free software: you can redistribute it and/or modify
+ it under the terms of the GNU General Public License as published by
+ the Free Software Foundation, version 2.
+
+ This program is distributed in the hope that it will be useful, but
+ WITHOUT ANY WARRANTY; without even the implied warranty of
+ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
+ General Public License for more details.
+
+ You should have received a copy of the GNU General Public License
+ along with this program. If not, see <http://www.gnu.org/licenses/>.
+*/
+
+=head1 NAME
+
+Number::Locale - numbers, money and percentages as people write them in a locale
+
+=head1 SYNOPSIS
+
+    use Number::Locale;
+
+    my $de = Number::Locale->new("de-DE");
+    say($de->format(1234567.891));                    # 1.234.567,891
+    say($de->format(3, digits => 2));                 # 3,00
+    say($de->money("1234.5", "EUR"));                 # 1.234,50 E<euro>
+    say($de->percent(0.125, digits => 1));            # 12,5 %
+    say($de->parse("1.234,56"));                      # 1234.56
+    my ($amount, $currency) = $de->parse_money("99,90 \x{20ac}");
+    say($amount . " " . $currency);                   # 99.90 EUR
+
+    my $ch = Number::Locale->for_country("CH");       # de-CH
+    say($ch->money("12.93", "CHF", cash => 1));       # CHF 12.95
+    say(Number::Locale::round("2.675", 2));           # 2.68
+    say(Number::Locale::currency_digits("JPY"));      # 0
+
+=head1 DESCRIPTION
+
+The data for about 700 locales is that of Unicode CLDR 48, which browsers and
+operating systems use too; it is part of the package. Mistakes throw
+C<"Number::Locale: ...">.
+
+B<Exact amounts.> A value may be an integer, a floating point number or a string
+like C<"-1234.50"> (also C<"1e6">). Strings are never turned into floating point
+numbers: every digit counts, however long the number is. C<parse> and C<round>
+return such strings. A floating point number is taken as the shortest decimal
+number that stands for it, so 2.675 is 2.675 and not 2.67499999999999982236431605997495353221893310546875.
+
+=head2 Locales
+
+=over 4
+
+=item Number::Locale-E<gt>new(TAG, OPTIONS)
+
+TAG is like C<"en-US">, C<"pt">, C<"zh-Hant-TW">, C<"de_CH">, C<"sr_RS.UTF-8@latin">.
+When a country is not known for a language, the language counts (C<"de-US"> is
+C<"de">); an unknown language is an error. C<numbering>: the digits: C<"default">,
+C<"latn"> (0 to 9 also where others are usual), C<"native"> (the digits of the
+script also where 0 to 9 are usual) or a name like C<"arab">, when the locale has
+them.
+
+=item Number::Locale-E<gt>for_country(COUNTRY, OPTIONS)
+
+The locale of the most used language of a country (two letters). Countries have
+more than one language: take the user's own setting when there is one.
+
+=item $n-E<gt>name(), Number::Locale::locales()
+
+The locale that was found; the names of all.
+
+=item Number::Locale::currency_of(COUNTRY)
+
+The currency of a country now: C<"CH"> to C<"CHF">. The first one, where there are
+several.
+
+=item Number::Locale::currency_digits(CODE), Number::Locale::is_currency(CODE)
+
+Digits after the decimal mark, from CLDR: as people write amounts. For some
+currencies ISO 4217 says 2 or 3 where nobody uses them (IQD, IDR, HUF...); give
+C<digits> when a contract or an interface needs the ISO number.
+
+=back
+
+=head2 Writing
+
+=over 4
+
+=item $n-E<gt>format(VALUE, OPTIONS)
+
+At most 3 digits after the decimal mark, or as the options say:
+
+=over 4
+
+=item digits, min_digits, max_digits
+
+Digits after the decimal mark: exactly, at least, at most (0 to 100).
+
+=item rounding
+
+C<"half_up"> (default: 0.5 goes away from zero), C<"half_even"> (to the even
+neighbour), C<"half_down">, C<"up"> (away from zero), C<"down"> (cut off),
+C<"ceiling">, C<"floor">, or C<"none">: digits that would be lost are an error.
+
+=item grouping
+
+0: no thousands separators. 1 (default) as the locale does it: Spanish, Polish
+and others do not divide four digits. C<"always"> divides them.
+
+=item plus
+
+1: a plus sign before numbers above 0.
+
+=back
+
+A result that is rounded to zero has no minus sign.
+
+=item $n-E<gt>percent(VALUE, OPTIONS)
+
+0.25 is 25%. The same options; without them no digits after the decimal mark.
+
+=item $n-E<gt>money(VALUE, CURRENCY, OPTIONS)
+
+With the digits of the currency. The options above, and C<as>: C<"symbol">
+(default: C<$> or C<US$>, what is clear in the locale), C<"narrow"> (C<$>), C<"code">
+(C<USD>), C<"none">; C<accounting =E<gt> 1>: the accounting form, which in many
+locales puts negative amounts in parentheses; C<cash =E<gt> 1> rounds to what can be
+paid with coins (0.05 in Switzerland).
+
+=item $n-E<gt>symbol(CURRENCY), $n-E<gt>symbol(CURRENCY, "narrow")
+
+=item $n-E<gt>decimal_mark(), $n-E<gt>group_mark()
+
+=back
+
+=head2 Reading
+
+=over 4
+
+=item $n-E<gt>parse(TEXT)
+
+What C<format> writes, and what people type in this locale: thousands separators
+may be missing, but where they are they must be in the right places (for India
+those of 12,34,567 or of 1,234,567), so that C<"1.5"> is an error in German and not 15. All kinds of spaces, apostrophes and
+minus signs are the same. Digits may be 0 to 9 or those of the locale. The result
+is a string like C<"-1234.50">.
+
+=item $n-E<gt>parse_percent(TEXT)
+
+C<"12,5 %"> to C<"0.125">. The sign may be missing.
+
+=item $n-E<gt>parse_money(TEXT, CURRENCY)
+
+The amount and the currency code, a list. The currency may be written as in this
+locale, narrow, or as its code, before or after the number; negative amounts may
+be in parentheses. With CURRENCY the text must have this one or none. Without, a
+currency must be there and be clear: C<"kr"> is an error in English.
+
+=back
+
+=head2 Rounding
+
+=over 4
+
+=item Number::Locale::round(VALUE, DIGITS, HOW)
+
+A string with exactly DIGITS digits after the point; -2 rounds to hundreds. HOW
+as in C<rounding>, default C<"half_up">.
+
+=back
+
+=head1 LIMITS
+
+No words or compact forms ("1.2 million", "five dollars"), no scientific notation,
+no names of currencies, no significant digits, and no numbering systems without
+digits (Roman, Chinese). Numbers of more than 1000 digits are refused.
+
+=head1 SEE ALSO
+
+L<https://cldr.unicode.org/>. The licence of the data is in
+F<lib/Number/Locale/Data.strada>.
+
+=cut
+
+package Number::Locale;
+version "1.0.0";
+
+use Number::Locale::Data;
+
+const int NL_MAX = 1000;
+
+our hash %nl_locales = ();               # name => record
+our array @nl_formats = ();
+our hash %nl_symbols = ();               # name => { CODE => [symbol, narrow] }
+our hash %nl_special = ();                # "name CODE" => [name CODE, pattern, decimal mark, group mark]
+our hash %nl_fractions = ();
+our hash %nl_codes = ();
+our hash %nl_countries = ();
+our hash %nl_scripts = ();
+our hash %nl_digits = ();
+
+private func fail(str $msg) void { throw "Number::Locale: " . $msg; }
+
+private func load_data() void {
+    if (scalar(@nl_formats) > 0) { return; }
+    foreach my str $l (split("\n", Number::Locale::Data::locales())) {
+        my array @f = split("\t", $l);
+        if (scalar(@f) == 6) { $nl_locales{$f[0]} = \@f; }
+    }
+    foreach my str $l (split("\n", Number::Locale::Data::symbols())) {
+        my array @f = split("\t", $l, -1);
+        my hash %s = ();
+        for (my int $i = 1; $i + 2 < scalar(@f); $i += 3) { $s{$f[$i]} = [$f[$i + 1], $f[$i + 2]]; }
+        $nl_symbols{$f[0]} = \%s;
+    }
+    foreach my str $l (split("\n", Number::Locale::Data::special())) {
+        my array @f = split("\t", $l, -1);
+        if (scalar(@f) == 4) { $nl_special{$f[0]} = \@f; }
+    }
+    foreach my str $l (split("\n", Number::Locale::Data::fractions())) { my array @f = split(" ", $l); $nl_fractions{$f[0]} = \@f; }
+    foreach my str $c (split(" ", Number::Locale::Data::codes())) { $nl_codes{$c} = 1; }
+    foreach my str $l (split("\n", Number::Locale::Data::countries())) { my array @f = split(" ", $l); $nl_countries{$f[0]} = \@f; }
+    foreach my str $l (split("\n", Number::Locale::Data::scripts())) { my ($k, $v) = split(" ", $l); $nl_scripts{$k} = $v; }
+    foreach my str $l (split("\n", Number::Locale::Data::digits())) { my ($k, $v) = split("\t", $l); $nl_digits{$k} = $v; }
+    my array @r = ();
+    foreach my str $l (split("\n", Number::Locale::Data::formats())) {
+        if ($l eq "") { next; }
+        my array @f = split("\t", $l, -1);
+        push(@r, \@f);
+    }
+    @nl_formats = @r;
+}
+
+private func text_of(str $what, scalar $v) str {
+    if (!defined($v) || ref($v) ne "") { fail($what . " must be a text"); }
+    return "" . $v;
+}
+
+private func check_options(str $what, scalar $o, str $known) void {
+    foreach my str $k (keys(%{$o})) {
+        if (index(" " . $known . " ", " " . $k . " ") < 0) { fail($what . ": no option '" . $k . "'"); }
+    }
+}
+
+# ---------------------------------------------------------------- locales
+
+private func find_locale(str $tag) str {
+    my str $t = $tag;
+    my str $form = $t =~ /\@latin\z/ ? "-Latn" : ($t =~ /\@cyrillic\z/ ? "-Cyrl" : "");
+    $t =~ s/[.\@].*\z//s;
+    $t =~ tr/_/-/;
+    if ($form ne "") { $t =~ s/\A([A-Za-z]+)/${1}${form}/; }
+    if ($t !~ /\A([A-Za-z]{2,8})(-[A-Za-z]{4})?(-(?:[A-Za-z]{2}|[0-9]{3}))?(-[A-Za-z0-9]{1,8})*\z/) { fail("'" . $tag . "' is not a locale"); }
+    my str $lang = lc("" . $1);
+    my str $script = defined($2) ? ucfirst(lc(substr($2, 1, 4))) : "";
+    my str $land = defined($3) ? uc(substr($3, 1, 3)) : "";
+    if ($lang eq "no") { $lang = "nb"; }
+    my str $usual = $nl_scripts{$lang} // "";
+    my str $there = $nl_scripts{$lang . "-" . $land} // $usual;
+    if ($script eq "") { $script = $there; }
+    my array @try = ();
+    if ($land ne "") {
+        push(@try, $lang . "-" . $script . "-" . $land);
+        if ($script eq $there) { push(@try, $lang . "-" . $land); }
+    }
+    push(@try, $script eq $usual ? $lang : $lang . "-" . $script);
+    foreach my str $x (@try) { if (exists($nl_locales{$x})) { return $x; } }
+    fail("no data for the locale '" . $tag . "'");
+    return "";
+}
+
+private func words(scalar $s) hash {
+    my hash %h = ();
+    foreach my str $p (split(" ", $s)) { my ($k, $v) = split("=", $p); $h{$k} = $v; }
+    return %h;
+}
+
+func new(scalar $class, scalar $tag, hash %opt) scalar {
+    load_data();
+    check_options("new", \%opt, "numbering");
+    my str $name = find_locale(text_of("the locale", $tag));
+    my scalar $r = $nl_locales{$name};
+    my hash %has = words($r->[5]);
+    my str $sys = text_of("numbering", $opt{"numbering"} // "default");
+    if ($sys eq "default") { $sys = $r->[3]; }
+    elsif ($sys eq "native") { $sys = $r->[4]; }
+    if (!exists($has{$sys})) { fail("the locale " . $name . " has no digits '" . $sys . "', only " . join(", ", sort(keys(%has)))); }
+    my scalar $f = $nl_formats[int($has{$sys})];
+    # every kind of digit this locale may be typed with
+    my str $from = "";
+    foreach my str $s (sort(keys(%has))) { if ($s ne "latn") { $from .= $nl_digits{$s}; } }
+    return bless({ "name" => $name, "least" => int($r->[2]), "sys" => $sys, "f" => $f,
+        "digits" => $sys eq "latn" ? "" : $nl_digits{$sys}, "read" => $from }, "Number::Locale");
+}
+
+func for_country(scalar $class, scalar $country, hash %opt) scalar {
+    load_data();
+    my str $c = uc(text_of("the country", $country));
+    my scalar $r = $nl_countries{$c};
+    if (!defined($r)) { fail("no country '" . $c . "'"); }
+    if ($r->[2] eq "-") { fail("no language is known for " . $c); }
+    return Number::Locale->new($r->[2], %opt);
+}
+
+func name(scalar $self) str { return $self->{"name"}; }
+
+func locales() array {
+    load_data();
+    return sort(grep { $_ ne "und"; } keys(%nl_locales));
+}
+
+func currency_of(scalar $country) scalar {
+    load_data();
+    my str $c = uc(text_of("the country", $country));
+    my scalar $r = $nl_countries{$c};
+    if (!defined($r)) { fail("no country '" . $c . "'"); }
+    return $r->[1] eq "-" ? undef : $r->[1];    # "-": none in the data
+}
+
+func is_currency(scalar $code) int {
+    load_data();
+    return (defined($code) && ref($code) eq "" && exists($nl_codes{"" . $code})) ? 1 : 0;
+}
+
+private func currency(scalar $code) str {
+    my str $c = uc(text_of("the currency", $code));
+    if (is_currency($c) == 0) { fail("no currency '" . $c . "'"); }
+    return $c;
+}
+
+func currency_digits(scalar $code) int {
+    my scalar $f = $nl_fractions{currency($code)};
+    return defined($f) ? int($f->[1]) : 2;
+}
+
+private func symbols_of(str $loc, str $code) scalar {
+    my str $l = $loc;
+    while ($l ne "") {
+        my scalar $h = $nl_symbols{$l};
+        if (defined($h) && exists($h->{$code})) { return $h->{$code}; }
+        $l = $nl_locales{$l}->[1];
+    }
+    return [$code, ""];
+}
+
+func symbol(scalar $self, scalar $code, scalar $form = "symbol") str {
+    my str $c = currency($code);
+    if ($form ne "symbol" && $form ne "narrow") { fail("symbol: symbol or narrow, not '" . $form . "'"); }
+    my scalar $s = symbols_of($self->{"name"}, $c);
+    return ($form eq "narrow" && $s->[1] ne "") ? $s->[1] : $s->[0];
+}
+
+func decimal_mark(scalar $self) str { return $self->{"f"}->[0]; }
+func group_mark(scalar $self) str { return $self->{"f"}->[1]; }
+
+# The decimal and the group mark of amounts, $code "" for no particular currency
+private func money_marks(scalar $self, str $code) array {
+    my scalar $f = $self->{"f"};
+    my str $a = $f->[7] ne "" ? $f->[7] : $f->[0];
+    my str $b = $f->[8] ne "" ? $f->[8] : $f->[1];
+    my scalar $s = $nl_special{$self->{"name"} . " " . $code};
+    if (defined($s) && $s->[2] ne "") { $a = $s->[2]; }
+    if (defined($s) && $s->[3] ne "") { $b = $s->[3]; }
+    return ($a, $b);
+}
+
+# ---------------------------------------------------------------- decimal numbers
+# { neg, int (no leading zeros but "0"), frac }, or { special: "inf" / "nan", neg }
+
+private func decimal(scalar $v) scalar {
+    if (!defined($v)) { fail("the value is undefined"); }
+    my str $s = "";
+    if (typeof($v) eq "num") {
+        if ($v != $v) { return { "special" => "nan", "neg" => 0 }; }
+        if ($v - $v != 0) { return { "special" => "inf", "neg" => $v < 0 ? 1 : 0 }; }
+        for (my int $p = 15; $p <= 17; $p++) {
+            $s = sprintf("%." . $p . "g", $v);
+            if (num($s) == $v) { last; }
+        }
+    } elsif (ref($v) ne "") { fail("the value must be a number"); }
+    else { $s = "" . $v; }
+    if (length($s) > NL_MAX + 10) { fail("a number of more than " . NL_MAX . " digits"); }
+    if ($s !~ /\A([+-]?)([0-9]*)(?:\.([0-9]*))?(?:[eE]([+-]?[0-9]{1,5}))?\z/ || ("" . $2) . ($3 // "") eq "") { fail("'" . substr($s, 0, 60) . "' is not a number"); }
+    my int $neg = $1 eq "-" ? 1 : 0;
+    my str $i = "" . $2;
+    my str $f = "" . ($3 // "");
+    my int $e = int($4 // 0);
+    if ($e > NL_MAX || $e < 0 - NL_MAX) { fail("a number of more than " . NL_MAX . " digits"); }
+    if ($e != 0) {
+        $i = shifted($i, $f, $e);
+        $f = $i =~ /\.(.*)\z/s ? "" . $1 : "";
+        $i =~ s/\..*\z//s;
+    }
+    $i =~ s/\A0+//;
+    return { "neg" => $neg, "int" => $i eq "" ? "0" : $i, "frac" => $f };
+}
+
+# The digits I.F with the point moved E places to the right, "INT.FRAC"
+private func shifted(str $i, str $f, int $e) str {
+    if ($e >= 0) {
+        if (length($f) < $e) { $f .= "0" x ($e - length($f)); }
+        return $i . substr($f, 0, $e) . "." . substr($f, $e, length($f) - $e);
+    }
+    my int $k = 0 - $e;
+    if (length($i) < $k) { $i = ("0" x ($k - length($i))) . $i; }
+    return substr($i, 0, length($i) - $k) . "." . substr($i, length($i) - $k, $k) . $f;
+}
+
+private func is_zero(scalar $d) int { return ($d->{"int"} . $d->{"frac"}) =~ /\A0*\z/ ? 1 : 0; }
+
+private func plus_one(str $s) str {
+    if ($s =~ /\A9*\z/) { return "1" . ("0" x length($s)); }
+    $s =~ /\A(.*)([0-8])(9*)\z/;
+    my str $a = "" . $1;
+    my int $b = int($2) + 1;
+    return $a . $b . ("0" x length($3));
+}
+
+# To at most $n digits after the point ($n < 0: tens, hundreds, ...)
+private func cut(scalar $d, int $n, str $how) scalar {
+    my str $i = $d->{"int"};
+    my str $f = $d->{"frac"};
+    if ($n >= length($f)) { return $d; }
+    my str $all = $i . $f;
+    my int $keep = length($i) + $n;                  # digits that stay
+    if ($keep < 0) { $all = ("0" x (0 - $keep)) . $all; $keep = 0; }
+    my str $head = substr($all, 0, $keep);
+    my str $tail = substr($all, $keep, length($all) - $keep);
+    my int $up = 0;
+    if ($tail !~ /\A0*\z/) {
+        my int $first = int(substr($tail, 0, 1));
+        my int $half = $first > 5 ? 1 : ($first < 5 ? -1 : ($tail =~ /\A50*\z/ ? 0 : 1));
+        if ($how eq "half_up") { $up = $half >= 0 ? 1 : 0; }
+        elsif ($how eq "half_down") { $up = $half > 0 ? 1 : 0; }
+        elsif ($how eq "half_even") { $up = ($half > 0 || ($half == 0 && $head =~ /[13579]\z/)) ? 1 : 0; }
+        elsif ($how eq "up") { $up = 1; }
+        elsif ($how eq "ceiling") { $up = 1 - $d->{"neg"}; }
+        elsif ($how eq "floor") { $up = $d->{"neg"}; }
+        elsif ($how eq "none") { fail("the value has more than " . $n . " digits after the point"); }
+    }
+    if ($up) { $head = plus_one($head); }
+    if ($n < 0) { $head .= "0" x (0 - $n); $n = 0; }
+    if (length($head) < $n) { $head = ("0" x ($n - length($head))) . $head; }
+    my str $ni = substr($head, 0, length($head) - $n);
+    $ni =~ s/\A0+//;
+    return { "neg" => $d->{"neg"}, "int" => $ni eq "" ? "0" : $ni, "frac" => $n == 0 ? "" : substr($head, length($head) - $n, $n) };
+}
+
+private func times(scalar $d, int $k) scalar {         # $k from 2 to 9
+    my str $s = $d->{"int"} . $d->{"frac"};
+    my int $n = length($d->{"frac"});
+    my array @out = ();
+    my int $carry = 0;
+    foreach my str $c (reverse(split("", $s))) {
+        my int $x = int($c) * $k + $carry;
+        push(@out, $x % 10);
+        $carry = int($x / 10);
+    }
+    $s = $carry . join("", reverse(@out));
+    my str $i = substr($s, 0, length($s) - $n);
+    $i =~ s/\A0+//;
+    return { "neg" => $d->{"neg"}, "int" => $i eq "" ? "0" : $i, "frac" => substr($s, length($s) - $n, $n) };
+}
+
+private func how(scalar $h) str {
+    my str $s = text_of("rounding", $h // "half_up");
+    if ($s !~ /\A(half_up|half_even|half_down|up|down|ceiling|floor|none)\z/) { fail("no rounding '" . $s . "'"); }
+    return $s;
+}
+
+private func plain(scalar $d) str {
+    return (($d->{"neg"} && !is_zero($d)) ? "-" : "") . $d->{"int"} . ($d->{"frac"} eq "" ? "" : "." . $d->{"frac"});
+}
+
+private func count(str $what, scalar $v, int $min, int $max) int {
+    if (!defined($v) || ref($v) ne "" || ("" . $v) !~ /\A-?[0-9]{1,6}\z/ || $v < $min || $v > $max) { fail($what . " must be a whole number from " . $min . " to " . $max); }
+    return int($v);
+}
+
+func round(scalar $value, scalar $digits = 0, scalar $rounding = undef) str {
+    my scalar $d = decimal($value);
+    if (exists($d->{"special"})) { fail("cannot round infinity or 'not a number'"); }
+    my int $n = count("round: digits", $digits, 0 - NL_MAX, NL_MAX);
+    $d = cut($d, $n, how($rounding));
+    if ($n > length($d->{"frac"})) { $d->{"frac"} = $d->{"frac"} . ("0" x ($n - length($d->{"frac"}))); }
+    return plain($d);
+}
+
+# ---------------------------------------------------------------- writing
+
+# "prefix#,##0.00suffix" taken apart: [prefix, suffix, first group, other groups]
+private func pattern(str $p) scalar {
+    $p =~ /\A([^#0]*)([#0,]+)(?:\.[#0]*)?([^#0]*)\z/;
+    my str $a = "" . $1;
+    my str $n = "" . $2;
+    my str $b = "" . $3;
+    my array @g = split(",", $n);
+    my int $k = scalar(@g);
+    my int $one = $k > 1 ? length($g[$k - 1]) : 0;
+    return [$a, $b, $one, $k > 2 ? length($g[$k - 2]) : $one];
+}
+
+private func grouped(str $i, str $mark, int $one, int $more) str {
+    my int $n = length($i);
+    if ($one == 0 || $n <= $one) { return $i; }
+    my str $s = substr($i, $n - $one, $one);
+    $n -= $one;
+    while ($n > $more) { $s = substr($i, $n - $more, $more) . $mark . $s; $n -= $more; }
+    return substr($i, 0, $n) . $mark . $s;
+}
+
+# In CLDR's words: is the character next to the number neither a symbol nor a space?
+private func needs_space(str $c) int { return $c !~ /[\p{S}\p{Z}]/ ? 1 : 0; }
+
+const str NL_OPTIONS = "digits min_digits max_digits rounding grouping plus";
+
+private func write(scalar $self, scalar $d, str $pat, int $min, int $max, scalar $o, scalar $sym, int $cash, str $code = "") str {
+    my scalar $f = $self->{"f"};
+    if (defined($o->{"digits"})) {
+        if (defined($o->{"min_digits"}) || defined($o->{"max_digits"})) { fail("digits or min_digits and max_digits, not both"); }
+        $min = count("digits", $o->{"digits"}, 0, 100);
+        $max = $min;
+    } else {
+        if (defined($o->{"min_digits"})) { $min = count("min_digits", $o->{"min_digits"}, 0, 100); if ($max < $min) { $max = $min; } }
+        if (defined($o->{"max_digits"})) {
+            $max = count("max_digits", $o->{"max_digits"}, 0, 100);
+            if ($min > $max) { if (defined($o->{"min_digits"})) { fail("min_digits is greater than max_digits"); } $min = $max; }
+        }
+    }
+    my str $how = how($o->{"rounding"});
+    my str $grouping = "" . ($o->{"grouping"} // 1);
+    if ($grouping !~ /\A(0|1|always)\z/) { fail("grouping is 0, 1 or always"); }
+    my array @pp = split(";", $pat);
+    my scalar $p = pattern($pp[0]);
+    my str $num = "";
+    my int $neg = $d->{"neg"};
+    my int $zero = 0;
+    if (exists($d->{"special"})) { $num = $d->{"special"} eq "inf" ? $f->[5] : $f->[6]; }
+    else {
+        if ($cash > 1) {                               # to multiples of 5 or 50 in the last place
+            my int $back = $cash == 50 ? 2 : 1;
+            $d = times(cut(times($d, 2), $max - $back, $how), 5);
+            my str $x = shifted($d->{"int"}, $d->{"frac"}, -1);
+            $d = decimal(($d->{"neg"} ? "-" : "") . $x);
+            $d = cut($d, $max, $how);
+        } else { $d = cut($d, $max, $how); }
+        my str $frac = $d->{"frac"};
+        while (length($frac) > $min && substr($frac, length($frac) - 1, 1) eq "0") { $frac = substr($frac, 0, length($frac) - 1); }
+        if (length($frac) < $min) { $frac .= "0" x ($min - length($frac)); }
+        $zero = is_zero($d);
+        if ($zero) { $neg = 0; }
+        my str $mark = $f->[1];
+        my str $point = $f->[0];
+        if (defined($sym)) { ($point, $mark) = $self->money_marks($code); }
+        my str $i = $d->{"int"};
+        my int $least = $grouping eq "always" ? 1 : $self->{"least"};
+        if ($grouping ne "0" && length($i) >= $p->[2] + $least) { $i = grouped($i, "G", $p->[2], $p->[3]); }
+        $num = $i;
+        if ($self->{"digits"} ne "") {
+            $num = native($num, $self->{"digits"});
+            $frac = native($frac, $self->{"digits"});
+        }
+        if ($mark ne "G") { $num = str::replace($num, "G", $mark); }
+        if ($frac ne "") { $num .= $point . $frac; }
+    }
+    my int $plus = ($o->{"plus"} // 0) && !$neg && !$zero && ($d->{"special"} // "") ne "nan";
+    my str $pre = $p->[0];
+    my str $post = $p->[1];
+    if ($neg || $plus) {
+        my str $sign = $neg ? $f->[2] : $f->[3];
+        if (scalar(@pp) > 1 && ($neg || index($pp[1], "-") >= 0)) {
+            my scalar $q = pattern($pp[1]);
+            $pre = str::replace($q->[0], "-", $sign);
+            $post = str::replace($q->[1], "-", $sign);
+        } else { $pre = $sign . $pre; }
+    }
+    $pre = str::replace($pre, "%", $f->[4]);
+    $post = str::replace($post, "%", $f->[4]);
+    if (defined($sym) && $sym ne "") {
+        if ($pre =~ /\x{a4}\z/ && needs_space(substr($sym, length($sym) - 1, 1)) && !exists($d->{"special"})) { $pre .= "\x{a0}"; }
+        if ($post =~ /\A\x{a4}/ && needs_space(substr($sym, 0, 1)) && !exists($d->{"special"})) { $post = "\x{a0}" . $post; }
+        $pre = str::replace($pre, "\x{a4}", $sym);
+        $post = str::replace($post, "\x{a4}", $sym);
+    }
+    return $pre . $num . $post;
+}
+
+private func native(str $s, str $digits) str {
+    my str $out = "";
+    foreach my str $c (split("", $s)) { $out .= $c =~ /[0-9]/ ? substr($digits, int($c), 1) : $c; }
+    return $out;
+}
+
+func format(scalar $self, scalar $value, hash %opt) str {
+    check_options("format", \%opt, NL_OPTIONS);
+    return $self->write(decimal($value), $self->{"f"}->[9], 0, 3, \%opt, undef, 0);
+}
+
+func percent(scalar $self, scalar $value, hash %opt) str {
+    check_options("percent", \%opt, NL_OPTIONS);
+    my scalar $d = decimal($value);
+    if (!exists($d->{"special"})) { $d = decimal(($d->{"neg"} ? "-" : "") . shifted($d->{"int"}, $d->{"frac"}, 2)); }
+    return $self->write($d, $self->{"f"}->[10], 0, 0, \%opt, undef, 0);
+}
+
+func money(scalar $self, scalar $value, scalar $code, hash %opt) str {
+    check_options("money", \%opt, NL_OPTIONS . " as accounting cash");
+    my str $c = currency($code);
+    my scalar $f = $self->{"f"};
+    my str $as = text_of("as", $opt{"as"} // "symbol");
+    if ($as !~ /\A(symbol|narrow|code|none)\z/) { fail("as is symbol, narrow, code or none, not '" . $as . "'"); }
+    my str $sym = $as eq "code" ? $c : ($as eq "none" ? "" : $self->symbol($c, $as));
+    my int $at = ($opt{"accounting"} // 0) ? 13 : 11;
+    my str $p = $f->[$at];
+    if ($as eq "none") { $p = $f->[$at + 1]; }
+    my scalar $sp = $nl_special{$self->{"name"} . " " . $c};
+    if ($as ne "none" && defined($sp) && $sp->[1] ne "") { $p = $sp->[1]; }
+    my scalar $fr = $nl_fractions{$c};
+    my int $n = defined($fr) ? int($fr->[1]) : 2;
+    my int $cash = 0;
+    if ($opt{"cash"} // 0) {
+        $cash = 1;
+        if (defined($opt{"digits"} // $opt{"min_digits"} // $opt{"max_digits"})) { fail("cash has its own number of digits"); }
+        if (defined($fr)) { $n = int($fr->[2]); if ($fr->[3] > 1) { $cash = int($fr->[3]); } }
+    }
+    return $self->write(decimal($value), $p, $n, $n, \%opt, $sym, $cash, $c);
+}
+
+# ---------------------------------------------------------------- reading
+
+# One form for all spaces, apostrophes and minus signs; no direction marks
+private func simple(str $s) str {
+    $s =~ s/[\x{200b}\x{200e}\x{200f}\x{61c}\x{202a}-\x{202e}\x{2066}-\x{2069}]//g;
+    $s =~ s/[\p{Zs}\t\r\n]+/ /g;
+    $s =~ s/[\x{2019}\x{2bc}\x{2018}]/'/g;
+    $s =~ s/[\x{2212}\x{2010}-\x{2013}\x{fe63}\x{ff0d}]/-/g;
+    $s =~ s/\x{ff0b}/+/g;
+    return $s;
+}
+
+private func not_read(str $what, str $text) void { fail("'" . substr($text, 0, 60) . "' is not " . $what); }
+
+# The number in a text without anything around it, or undef
+private func number_in(scalar $self, str $s, int $money, str $code = "") scalar {
+    my scalar $f = $self->{"f"};
+    my str $read = $self->{"read"};
+    if ($read ne "" && $s =~ /[^\x00-\x7f]/) {
+        my str $t = "";
+        foreach my str $c (split("", $s)) {
+            my int $i = $c =~ /[\x00-\x7f]/ ? -1 : index($read, $c);
+            $t .= $i < 0 ? $c : "" . ($i % 10);
+        }
+        $s = $t;
+    }
+    my array @points = (simple($f->[0]));
+    my array @marks = (simple($f->[1]));
+    if ($money) {
+        my ($x, $y) = $self->money_marks($code);
+        push(@points, simple($x));
+        push(@marks, simple($y));
+    }
+    if ($self->{"sys"} ne "latn") {                    # typed with a keyboard that has only the usual marks
+        my str $l = words($nl_locales{$self->{"name"}}->[5]){"latn"} // "";
+        if ($l ne "") { push(@points, simple($nl_formats[int($l)]->[0])); push(@marks, simple($nl_formats[int($l)]->[1])); }
+    }
+    my scalar $p = pattern(split(";", $f->[$money ? 11 : 9])->[0]);
+    my int $all = scalar(@points) * scalar(@marks);
+    for (my int $k = 0; $k < $all; $k++) {
+        my str $x = $points[$k % scalar(@points)];
+        my str $y = $marks[int($k / scalar(@points))];
+        if ($x eq $y) { next; }
+        my str $a = core::quotemeta($x);
+        my str $g = core::quotemeta($y);
+        my str $i = "";
+        my str $r = "";
+        foreach my int $more (3, $p->[3]) {            # 12,34,567 where that is usual, and 1,234,567
+            my int $one = $more == 3 ? 3 : $p->[2];
+            if ($i . $r eq "" && $s =~ /\A([0-9]*|[0-9]{1,${more}}(?:${g}[0-9]{${more}})*${g}[0-9]{${one}})(?:${a}([0-9]+))?\z/) {
+                $i = "" . ($1 // "");
+                $r = "" . ($2 // "");
+            }
+        }
+        if ($i . $r eq "") { next; }
+        $i =~ s/[^0-9]//g;
+        $i =~ s/\A0+//;
+        return { "neg" => 0, "int" => $i eq "" ? "0" : $i, "frac" => $r };
+    }
+    return undef;
+}
+
+# Takes the sign off; -1, 1 or 0 for "more than one"
+private func sign_of(scalar $ref) int {
+    my str $s = ${$ref};
+    my int $sign = 1;
+    if ($s =~ /\A ?([+-]) ?(.*)\z/s || $s =~ /\A(.*?) ?([+-]) ?\z/s) {
+        my int $first = $1 eq "+" || $1 eq "-" ? 1 : 0;
+        my str $c = $first ? "" . $1 : "" . $2;
+        my str $rest = $first ? "" . $2 : "" . $1;
+        if ($rest =~ /[+-]/) { return 0; }
+        $sign = $c eq "-" ? -1 : 1;
+        $s = $rest;
+    }
+    $s =~ s/\A +| +\z//g;
+    ${$ref} = $s;
+    return $sign;
+}
+
+private func input(str $what, scalar $text) str {
+    my str $t = text_of($what, $text);
+    if (length($t) > NL_MAX * 2) { fail("a number of more than " . NL_MAX . " digits"); }
+    return simple($t);
+}
+
+func parse(scalar $self, scalar $text) str {
+    my str $s = input("parse: the number", $text);
+    my int $sign = sign_of(\$s);
+    my scalar $d = $sign == 0 ? undef : $self->number_in($s, 0);
+    if (!defined($d)) { not_read("a number in " . $self->{"name"}, $text); }
+    $d->{"neg"} = $sign < 0 ? 1 : 0;
+    return plain($d);
+}
+
+func parse_percent(scalar $self, scalar $text) str {
+    my str $s = input("parse_percent: the number", $text);
+    my str $sign = simple($self->{"f"}->[4]);
+    foreach my str $c ($sign, "%", "\x{66a}") {
+        my int $i = index($s, $c);
+        if ($i >= 0) { $s = substr($s, 0, $i) . " " . substr($s, $i + length($c), length($s)); last; }
+    }
+    $s =~ s/ +/ /g;
+    $s =~ s/\A +| +\z//g;
+    my int $neg = sign_of(\$s);
+    my scalar $d = $neg == 0 ? undef : $self->number_in($s, 0);
+    if (!defined($d)) { not_read("a percentage in " . $self->{"name"}, $text); }
+    my scalar $r = decimal(shifted($d->{"int"}, $d->{"frac"}, -2));
+    $r->{"neg"} = $neg < 0 ? 1 : 0;
+    $r->{"frac"} =~ s/0+\z//;
+    return plain($r);
+}
+
+func parse_money(scalar $self, scalar $text, scalar $code = undef) array {
+    my str $s = input("parse_money: the amount", $text);
+    my str $want = defined($code) ? currency($code) : "";
+    my str $what = "an amount" . ($want eq "" ? "" : " in " . $want) . " in " . $self->{"name"};
+    my int $paren = 0;
+    if ($s =~ /\A ?\((.*)\) ?\z/s) { $s = "" . $1; $paren = 1; }
+    # the currency is what stands before the first or after the last digit
+    my str $any = $self->{"read"} eq "" ? "0-9" : "0-9" . $self->{"read"};
+    if ($s !~ /\A([^${any}]*)([${any}](?:.*[${any}])?)([^${any}]*)\z/s) { not_read($what, $text); }
+    my str $a = "" . $1;
+    my str $n = "" . $2;
+    my str $b = "" . $3;
+    my int $sign = 1;
+    my int $signs = 0;
+    my str $dot = "";
+    # a decimal mark right before the digits belongs to them (",50")
+    my str $point = simple($self->{"f"}->[0]);
+    foreach my str $c ("-", "+") {
+        foreach my int $side (0, 1) {
+            my str $x = $side == 0 ? $a : $b;
+            my int $i = index($x, $c);
+            if ($i < 0) { next; }
+            $signs++;
+            if ($c eq "-") { $sign = -1; }
+            $x = substr($x, 0, $i) . " " . substr($x, $i + 1, length($x));
+            if ($side == 0) { $a = $x; } else { $b = $x; }
+        }
+    }
+    $a =~ s/ +/ /g; $a =~ s/\A | \z//g;
+    $b =~ s/ +/ /g; $b =~ s/\A | \z//g;
+    if ($signs > 1 || ($signs == 1 && $paren) || ($a ne "" && $b ne "" && $a ne $point)) { not_read($what, $text); }
+    my str $cur = $a eq "" ? $b : $a;
+    my str $found = $want;
+    if ($cur ne "") {
+        $found = $self->which_currency($cur, $want);
+        if ($found eq "" && substr($cur, length($cur) - length($point), length($point)) eq $point && $a ne "") {
+            $n = $point . $n;
+            $cur = substr($cur, 0, length($cur) - length($point));
+            $cur =~ s/ \z//;
+            if ($cur eq "") { $cur = $b; }
+            $found = $cur eq "" ? $want : $self->which_currency($cur, $want);
+        }
+        if ($found eq "") { fail("'" . substr($cur, 0, 30) . "' is " . ($want eq "" ? "no clear currency in " : "not " . $want . " in ") . $self->{"name"}); }
+    }
+    if ($found eq "") { fail("'" . substr($text, 0, 60) . "' has no currency"); }
+    my scalar $d = $self->number_in($n, 1, $found);
+    if (!defined($d)) { not_read($what, $text); }
+    $d->{"neg"} = ($sign < 0 || $paren) ? 1 : 0;
+    return (plain($d), $found);
+}
+
+# The code of the currency written as $c in this locale, or ""
+private func which_currency(scalar $self, str $c, str $want) str {
+    if ($want ne "") {
+        my scalar $s = symbols_of($self->{"name"}, $want);
+        return (uc($c) eq $want || $c eq simple($s->[0]) || ($s->[1] ne "" && $c eq simple($s->[1]))) ? $want : "";
+    }
+    if (is_currency(uc($c))) { return uc($c); }
+    my array @narrow = ();
+    foreach my str $k (sort(keys(%nl_codes))) {
+        my scalar $s = symbols_of($self->{"name"}, $k);
+        if (simple($s->[0]) eq $c) { return $k; }
+        if ($s->[1] ne "" && simple($s->[1]) eq $c) { push(@narrow, $k); }
+    }
+    return scalar(@narrow) == 1 ? $narrow[0] : "";
+}
